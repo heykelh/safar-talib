@@ -1,0 +1,23 @@
+[
+  {
+    "numero": 1,
+    "quete_fr": "Avant une action ordinaire de ta journée (travail, repas, trajet), prends un instant pour la faire avec une bonne intention.",
+    "quete_en": "Before an ordinary task today (work, a meal, a commute), take a moment to do it with a good intention.",
+    "statut": "brouillon",
+    "relu_par": null
+  },
+  {
+    "numero": 12,
+    "quete_fr": "Aujourd'hui, laisse passer une discussion ou un commentaire sur un sujet qui ne te concerne pas.",
+    "quete_en": "Today, let go of a conversation or a comment about something that does not concern you.",
+    "statut": "brouillon",
+    "relu_par": null
+  },
+  {
+    "numero": 42,
+    "quete_fr": "Prends un moment calme aujourd'hui pour invoquer Allah et Lui demander pardon.",
+    "quete_en": "Take a quiet moment today to call upon Allah and ask Him for forgiveness.",
+    "statut": "brouillon",
+    "relu_par": null
+  }
+]

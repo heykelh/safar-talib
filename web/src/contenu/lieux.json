@@ -1,0 +1,13 @@
+[
+  { "slug": "la-mecque", "lat": 21.4225, "lon": 39.8262 },
+  { "slug": "medine", "lat": 24.4686, "lon": 39.6142 },
+  { "slug": "jerusalem", "lat": 31.778, "lon": 35.235 },
+  { "slug": "damas", "lat": 33.5138, "lon": 36.2765 },
+  { "slug": "koufa", "lat": 32.03, "lon": 44.4 },
+  { "slug": "bagdad", "lat": 33.315, "lon": 44.366 },
+  { "slug": "le-caire", "lat": 30.0458, "lon": 31.2627 },
+  { "slug": "fes", "lat": 34.0331, "lon": -5.0003 },
+  { "slug": "cordoue", "lat": 37.8882, "lon": -4.7794 },
+  { "slug": "tombouctou", "lat": 16.7666, "lon": -3.0026 },
+  { "slug": "boukhara", "lat": 39.7747, "lon": 64.4286 }
+]
