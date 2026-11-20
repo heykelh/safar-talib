@@ -1,0 +1,37 @@
+{
+  "hadith-api": {
+    "description": "Recueils de hadiths en arabe et en traduction, au format JSON.",
+    "depot": "https://github.com/fawazahmed0/hadith-api",
+    "licence": "Unlicense (domaine public)",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/{commit}/editions/{edition}.json",
+    "editions": {
+      "ara-nawawi": "Les 40 hadiths de l'imam an-Nawawi, texte arabe vocalisé",
+      "fra-nawawi": "Les 40 hadiths de l'imam an-Nawawi, traduction française fournie par la source",
+      "eng-nawawi": "Les 40 hadiths de l'imam an-Nawawi, traduction anglaise fournie par la source"
+    }
+  },
+  "quran-api": {
+    "description": "Le Coran en arabe et ses traductions, au format JSON.",
+    "depot": "https://github.com/fawazahmed0/quran-api",
+    "licence": "Unlicense (domaine public) pour le dépôt ; chaque texte garde les conditions de son éditeur d'origine (voir README).",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{commit}/editions/{edition}.json",
+    "editions": {
+      "ara-quranuthmanihaf": "Texte affiché : mushaf de Médine, rasm uthmani, lecture Hafs, version 13 du Complexe du roi Fahd (qurancomplex.gov.sa)",
+      "ara-qurankhaledhosn": "Texte de contrôle : saisie indépendante de Khaled Hosny (github.com/khaledhosny/quran-data), utilisée seulement pour la contre-vérification",
+      "fra-muhammadhamidul": "Traduction du sens en français : Muhammad Hamidullah (via tanzil.net)",
+      "eng-ummmuhammad": "Traduction du sens en anglais : Saheeh International, Umm Muhammad (via tanzil.net)"
+    }
+  },
+  "quran-api-info": {
+    "description": "Noms des sourates et découpage en sections (ruku).",
+    "depot": "https://github.com/fawazahmed0/quran-api",
+    "licence": "Unlicense (domaine public)",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{commit}/{edition}.json",
+    "editions": {
+      "info": "Métadonnées : noms des sourates, nombre de versets, sections (ruku)"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "ara-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nawawi.json",
+    "sha256": "91f559b90422005b768bb449426d87d2e6fabbb43ac3a31e5c24c50ca77465e6",
+    "octets": 49340,
+    "telecharge_le": "2026-11-19T19:35:51+00:00"
+  },
+  "fra-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-nawawi.json",
+    "sha256": "26c9a30a49c886d5bd70760381711cca4a65d87e9d3e442351fe330fa4f361b0",
+    "octets": 32193,
+    "telecharge_le": "2026-11-19T19:35:51+00:00"
+  },
+  "eng-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-nawawi.json",
+    "sha256": "3c8124e3f633a576d1fb6e6a9cb352e162436781b15bc78188c28203ff08743d",
+    "octets": 36009,
+    "telecharge_le": "2026-11-20T09:00:00+00:00"
+  },
+  "ara-quranuthmanihaf": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/ara-quranuthmanihaf.json",
+    "sha256": "1102ef9e0bab89a28c90b513b5281687948dddc905dcef2e1af9206bb151b91f",
+    "octets": 1967727,
+    "telecharge_le": "2026-11-20T00:15:31+00:00"
+  },
+  "ara-qurankhaledhosn": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/ara-qurankhaledhosn.json",
+    "sha256": "ea1a3892297a06f2603ffb2644d660e0e9cb2145f6bb19ec2ee67e93091437df",
+    "octets": 1962368,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "fra-muhammadhamidul": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/fra-muhammadhamidul.json",
+    "sha256": "6ce50b9a0b0b1268153b3d6a54b5b4dc8595418d3bf8b91d1a52bd2a7b29d1de",
+    "octets": 1496823,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "eng-ummmuhammad": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/eng-ummmuhammad.json",
+    "sha256": "5ac5aab3e152dd76b615d8748e2198c428f88cd3bd19d240b3e8feb89de6f28c",
+    "octets": 1447900,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "info": {
+    "source": "quran-api-info",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/info.json",
+    "sha256": "99c654caeea7c63bf9634703167ea0f806d90c55f98d23e2e82d3e3d1b74075c",
+    "octets": 2322156,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  }
+}
