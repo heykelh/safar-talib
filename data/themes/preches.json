@@ -1,0 +1,56 @@
+{
+ "id": "preches",
+ "description": "Hadiths cités dans les prêches à retenir (section Prêche). Seule la sélection est éditoriale.",
+ "hadiths": [
+  {
+   "ref": "bukhari:1",
+   "sujet": {
+    "fr": "Les actions ne valent que par les intentions",
+    "en": "Deeds are judged by intentions"
+   },
+   "contient": [
+    "intention"
+   ]
+  },
+  {
+   "ref": "bukhari:1901",
+   "sujet": {
+    "fr": "Jeûner Ramadan avec foi et espoir de la récompense",
+    "en": "Fasting Ramadan with faith and hope of reward"
+   },
+   "contient": [
+    "previous sins"
+   ]
+  },
+  {
+   "ref": "bukhari:1903",
+   "sujet": {
+    "fr": "Le jeûne et le mensonge",
+    "en": "Fasting and false speech"
+   },
+   "contient": [
+    "forged speech"
+   ]
+  },
+  {
+   "ref": "muslim:1988",
+   "sujet": {
+    "fr": "Écouter le sermon du vendredi",
+    "en": "Listening to the Friday sermon"
+   },
+   "contient": [
+    "listened"
+   ]
+  },
+  {
+   "ref": "bukhari:881",
+   "sujet": {
+    "fr": "Arriver tôt le vendredi",
+    "en": "Arriving early on Friday"
+   },
+   "contient": [
+    "Friday"
+   ]
+  }
+ ]
+}

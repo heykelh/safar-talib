@@ -1,0 +1,69 @@
+{
+  "hadith-api": {
+    "description": "Recueils de hadiths en arabe et en traduction, au format JSON.",
+    "depot": "https://github.com/fawazahmed0/hadith-api",
+    "licence": "Unlicense (domaine public)",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/{commit}/editions/{edition}.json",
+    "editions": {
+      "ara-nawawi": "Les 40 hadiths de l'imam an-Nawawi, texte arabe vocalisé",
+      "fra-nawawi": "Les 40 hadiths de l'imam an-Nawawi, traduction française fournie par la source",
+      "eng-nawawi": "Les 40 hadiths de l'imam an-Nawawi, traduction anglaise fournie par la source"
+    }
+  },
+  "quran-api": {
+    "description": "Le Coran en arabe et ses traductions, au format JSON.",
+    "depot": "https://github.com/fawazahmed0/quran-api",
+    "licence": "Unlicense (domaine public) pour le dépôt ; chaque texte garde les conditions de son éditeur d'origine (voir README).",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{commit}/editions/{edition}.json",
+    "editions": {
+      "ara-quranuthmanihaf": "Texte affiché : mushaf de Médine, rasm uthmani, lecture Hafs, version 13 du Complexe du roi Fahd (qurancomplex.gov.sa)",
+      "ara-qurankhaledhosn": "Texte de contrôle : saisie indépendante de Khaled Hosny (github.com/khaledhosny/quran-data), utilisée seulement pour la contre-vérification",
+      "fra-muhammadhamidul": "Traduction du sens en français : Muhammad Hamidullah (via tanzil.net)",
+      "eng-ummmuhammad": "Traduction du sens en anglais : Saheeh International, Umm Muhammad (via tanzil.net)",
+      "ara-quranphoneticst": "Translittération publiée « Quran Phonetics », utilisée seulement pour contre-vérifier la phonétique calculée (jamais affichée)"
+    }
+  },
+  "quran-api-info": {
+    "description": "Noms des sourates et découpage en sections (ruku).",
+    "depot": "https://github.com/fawazahmed0/quran-api",
+    "licence": "Unlicense (domaine public)",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/quran-api/{commit}/{edition}.json",
+    "editions": {
+      "info": "Métadonnées : noms des sourates, nombre de versets, sections (ruku)"
+    }
+  },
+  "hadith-api-recueils": {
+    "description": "Grands recueils de hadiths (texte arabe, traductions anglaise et française), version minifiée. Sert aux contrôles et aux empreintes ; l'application lit ensuite les mêmes chapitres sur le CDN de la source, au même commit, et vérifie chaque empreinte.",
+    "depot": "https://github.com/fawazahmed0/hadith-api",
+    "licence": "Unlicense (domaine public) pour le dépôt ; chaque traduction garde les conditions de son auteur.",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url_modele": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/{commit}/editions/{edition}.min.json",
+    "editions": {
+      "ara-bukhari": "bukhari (ara), édition complète minifiée",
+      "eng-bukhari": "bukhari (eng), édition complète minifiée",
+      "fra-bukhari": "bukhari (fra), édition complète minifiée",
+      "ara-muslim": "muslim (ara), édition complète minifiée",
+      "eng-muslim": "muslim (eng), édition complète minifiée",
+      "fra-muslim": "muslim (fra), édition complète minifiée",
+      "ara-abudawud": "abudawud (ara), édition complète minifiée",
+      "eng-abudawud": "abudawud (eng), édition complète minifiée",
+      "fra-abudawud": "abudawud (fra), édition complète minifiée",
+      "ara-nasai": "nasai (ara), édition complète minifiée",
+      "eng-nasai": "nasai (eng), édition complète minifiée",
+      "fra-nasai": "nasai (fra), édition complète minifiée",
+      "ara-ibnmajah": "ibnmajah (ara), édition complète minifiée",
+      "eng-ibnmajah": "ibnmajah (eng), édition complète minifiée",
+      "fra-ibnmajah": "ibnmajah (fra), édition complète minifiée",
+      "ara-tirmidhi": "tirmidhi (ara), édition complète minifiée",
+      "eng-tirmidhi": "tirmidhi (eng), édition complète minifiée",
+      "ara-malik": "malik (ara), édition complète minifiée",
+      "eng-malik": "malik (eng), édition complète minifiée",
+      "ara-qudsi": "qudsi (ara), édition complète minifiée",
+      "eng-qudsi": "qudsi (eng), édition complète minifiée",
+      "fra-qudsi": "qudsi (fra), édition complète minifiée"
+    }
+  }
+}

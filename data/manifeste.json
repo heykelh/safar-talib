@@ -1,0 +1,250 @@
+{
+  "ara-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nawawi.json",
+    "sha256": "91f559b90422005b768bb449426d87d2e6fabbb43ac3a31e5c24c50ca77465e6",
+    "octets": 49340,
+    "telecharge_le": "2026-11-19T19:35:51+00:00"
+  },
+  "fra-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-nawawi.json",
+    "sha256": "26c9a30a49c886d5bd70760381711cca4a65d87e9d3e442351fe330fa4f361b0",
+    "octets": 32193,
+    "telecharge_le": "2026-11-19T19:35:51+00:00"
+  },
+  "eng-nawawi": {
+    "source": "hadith-api",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-nawawi.json",
+    "sha256": "3c8124e3f633a576d1fb6e6a9cb352e162436781b15bc78188c28203ff08743d",
+    "octets": 36009,
+    "telecharge_le": "2026-11-20T09:00:00+00:00"
+  },
+  "ara-quranuthmanihaf": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/ara-quranuthmanihaf.json",
+    "sha256": "1102ef9e0bab89a28c90b513b5281687948dddc905dcef2e1af9206bb151b91f",
+    "octets": 1967727,
+    "telecharge_le": "2026-11-20T00:15:31+00:00"
+  },
+  "ara-qurankhaledhosn": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/ara-qurankhaledhosn.json",
+    "sha256": "ea1a3892297a06f2603ffb2644d660e0e9cb2145f6bb19ec2ee67e93091437df",
+    "octets": 1962368,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "fra-muhammadhamidul": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/fra-muhammadhamidul.json",
+    "sha256": "6ce50b9a0b0b1268153b3d6a54b5b4dc8595418d3bf8b91d1a52bd2a7b29d1de",
+    "octets": 1496823,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "eng-ummmuhammad": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/eng-ummmuhammad.json",
+    "sha256": "5ac5aab3e152dd76b615d8748e2198c428f88cd3bd19d240b3e8feb89de6f28c",
+    "octets": 1447900,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "info": {
+    "source": "quran-api-info",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/info.json",
+    "sha256": "99c654caeea7c63bf9634703167ea0f806d90c55f98d23e2e82d3e3d1b74075c",
+    "octets": 2322156,
+    "telecharge_le": "2026-11-20T00:15:32+00:00"
+  },
+  "ara-quranphoneticst": {
+    "source": "quran-api",
+    "commit": "93e6f64925ae76273520d636fcaaf061129f2316",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/93e6f64925ae76273520d636fcaaf061129f2316/editions/ara-quranphoneticst.json",
+    "sha256": "d298bdcf4d296688e61c630b29fcf13fc4b57e35d2df80deb9c5215b1c5d23bb",
+    "octets": 1283605,
+    "telecharge_le": "2026-11-25T15:30:28+00:00"
+  },
+  "ara-bukhari": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-bukhari.min.json",
+    "sha256": "f887d8724f75fb6e1d5d29342a173af5346ad9b933173c85e6e3cb570063ea33",
+    "octets": 9409647,
+    "telecharge_le": "2026-11-25T15:34:36+00:00"
+  },
+  "eng-bukhari": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-bukhari.min.json",
+    "sha256": "60f8dfcf2cb8bcd2c8e281be68d912ee153e0fc4d02ad317d33c532d3814a04f",
+    "octets": 4821289,
+    "telecharge_le": "2026-11-25T15:34:36+00:00"
+  },
+  "fra-bukhari": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-bukhari.min.json",
+    "sha256": "d3480e7e66967f1939748741b0bb81e4004998967c18c99e00f0cf969147ebbf",
+    "octets": 5194821,
+    "telecharge_le": "2026-11-25T15:34:36+00:00"
+  },
+  "ara-muslim": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-muslim.min.json",
+    "sha256": "2cb296f3455ff8a3da9f6a0ca3de75da675788b2fb446ad316df297838e48217",
+    "octets": 8329204,
+    "telecharge_le": "2026-11-25T15:34:37+00:00"
+  },
+  "eng-muslim": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-muslim.min.json",
+    "sha256": "b5a04a66206b2cfaab18e2439ed2efeb824c6e179627e36a883dc060c03d4960",
+    "octets": 3940216,
+    "telecharge_le": "2026-11-25T15:34:37+00:00"
+  },
+  "fra-muslim": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-muslim.min.json",
+    "sha256": "c690d5d25bdbe501e2461c6287bdc4f0aed017120e873b2c89e03505da055c3b",
+    "octets": 4040214,
+    "telecharge_le": "2026-11-25T15:34:37+00:00"
+  },
+  "ara-abudawud": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-abudawud.min.json",
+    "sha256": "30dd3792ea65abe7fd0be8d568809d4eac04e38cbbd588b9c6055218fe43675f",
+    "octets": 6623115,
+    "telecharge_le": "2026-11-25T15:34:38+00:00"
+  },
+  "eng-abudawud": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-abudawud.min.json",
+    "sha256": "81f711c6240f517b3fce6f97ecb019c1831775297e25f1797e5785c11f61c6d8",
+    "octets": 3589001,
+    "telecharge_le": "2026-11-25T15:34:38+00:00"
+  },
+  "fra-abudawud": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-abudawud.min.json",
+    "sha256": "018cd22f3f4028117e594d88f1561e7d1ab035441c6fa5d96a6f87ef363e3aed",
+    "octets": 3904153,
+    "telecharge_le": "2026-11-25T15:34:39+00:00"
+  },
+  "ara-nasai": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-nasai.min.json",
+    "sha256": "18294d8da9ec9a735719f26709858ac30657c1122f6a39d179f128bfc59ecb80",
+    "octets": 6447219,
+    "telecharge_le": "2026-11-25T15:34:39+00:00"
+  },
+  "eng-nasai": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-nasai.min.json",
+    "sha256": "07f020084ecd21e647e4efd5b63e2866ab83143d68b470993eec1556e4fe8502",
+    "octets": 3328851,
+    "telecharge_le": "2026-11-25T15:34:39+00:00"
+  },
+  "fra-nasai": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-nasai.min.json",
+    "sha256": "b347e607b7a835b2e9aebbf2d342cc1e5fdb33582625ba318ce8a053e797e7d1",
+    "octets": 3463540,
+    "telecharge_le": "2026-11-25T15:34:40+00:00"
+  },
+  "ara-ibnmajah": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-ibnmajah.min.json",
+    "sha256": "495fcccdea5f2d157794d2b1bd1eaa0e0a5ff5aeb6be2d7817de8f25e3b3349c",
+    "octets": 4971752,
+    "telecharge_le": "2026-11-25T15:34:40+00:00"
+  },
+  "eng-ibnmajah": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-ibnmajah.min.json",
+    "sha256": "c6966c9a02460817fec348945407b8407fcb9f0b0425022ce625792d0c22078b",
+    "octets": 2629738,
+    "telecharge_le": "2026-11-25T15:34:41+00:00"
+  },
+  "fra-ibnmajah": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-ibnmajah.min.json",
+    "sha256": "8f26086af60da1886e6f61cfede259aa9574f6d10edc1cf8ae8ca4cb7c16ec4b",
+    "octets": 2683231,
+    "telecharge_le": "2026-11-25T15:34:41+00:00"
+  },
+  "ara-tirmidhi": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-tirmidhi.min.json",
+    "sha256": "22b7ffbbca9beb5d4f108cc0389a3cd16917876b3ceb32993c46e1554afd871b",
+    "octets": 6583667,
+    "telecharge_le": "2026-11-25T15:34:41+00:00"
+  },
+  "eng-tirmidhi": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-tirmidhi.min.json",
+    "sha256": "cf16ae15f7f6f23faab1c348d3962b49ac96e0e25cac7930b3725773bb6887f3",
+    "octets": 2587658,
+    "telecharge_le": "2026-11-25T15:34:42+00:00"
+  },
+  "ara-malik": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-malik.min.json",
+    "sha256": "8bcc8001df35cfff1697f792d99d9fa5a865e7d89734ff8a77bd49d12f7465b7",
+    "octets": 2008602,
+    "telecharge_le": "2026-11-25T15:34:42+00:00"
+  },
+  "eng-malik": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-malik.min.json",
+    "sha256": "7be4f9739169d7569e0972a914f52558641ac846248ba886031a934e45c74974",
+    "octets": 1473225,
+    "telecharge_le": "2026-11-25T15:34:42+00:00"
+  },
+  "ara-qudsi": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/ara-qudsi.min.json",
+    "sha256": "7fa382e8ec275f9c53ad820ac9c75f2479bbc63485a8804cab95b7ba78926fea",
+    "octets": 53273,
+    "telecharge_le": "2026-11-25T15:34:42+00:00"
+  },
+  "eng-qudsi": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/eng-qudsi.min.json",
+    "sha256": "5b9f0bd843e37cab0fee7000edfcb803be444baa84580a6961b49c4af25451fc",
+    "octets": 39414,
+    "telecharge_le": "2026-11-25T15:34:42+00:00"
+  },
+  "fra-qudsi": {
+    "source": "hadith-api-recueils",
+    "commit": "df57907be35291c91ad6a6691180e22ca9920784",
+    "url": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/df57907be35291c91ad6a6691180e22ca9920784/editions/fra-qudsi.min.json",
+    "sha256": "cbddcd613452fcd987af7cfa2033a2a713a9daa9efc8a3358e6becc2ff810fb0",
+    "octets": 34447,
+    "telecharge_le": "2026-11-25T15:34:43+00:00"
+  }
+}

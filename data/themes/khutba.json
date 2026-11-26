@@ -1,0 +1,76 @@
+{
+ "id": "khutba",
+ "description": "Sélection éditoriale : seuls le choix et le sujet sont rédigés par l'équipe ; le texte est recopié depuis la source par pipeline/bibliotheque.py.",
+ "hadiths": [
+  {
+   "ref": "nasai:1404",
+   "sujet": {
+    "fr": "Le sermon du besoin (khutbat al-haja)",
+    "en": "The sermon of need (khutbat al-haja)"
+   },
+   "contient": [
+    "Khutbat Al-Hajah"
+   ]
+  },
+  {
+   "ref": "muslim:2005",
+   "sujet": {
+    "fr": "Comment le Prophète ﷺ prêchait",
+    "en": "How the Prophet ﷺ preached"
+   },
+   "contient": [
+    "sermon"
+   ]
+  },
+  {
+   "ref": "bukhari:928",
+   "sujet": {
+    "fr": "Deux sermons, avec une pause assise",
+    "en": "Two sermons with a pause seated"
+   },
+   "contient": [
+    "two Khutbas"
+   ]
+  },
+  {
+   "ref": "muslim:2009",
+   "sujet": {
+    "fr": "Un sermon court et une prière longue",
+    "en": "A short sermon and a long prayer"
+   },
+   "contient": [
+    "short"
+   ]
+  },
+  {
+   "ref": "bukhari:934",
+   "sujet": {
+    "fr": "Se taire pendant le sermon",
+    "en": "Keeping silent during the sermon"
+   },
+   "contient": [
+    "keep quiet"
+   ]
+  },
+  {
+   "ref": "muslim:1988",
+   "sujet": {
+    "fr": "Écouter le sermon du vendredi",
+    "en": "Listening to the Friday sermon"
+   },
+   "contient": [
+    "listened"
+   ]
+  },
+  {
+   "ref": "bukhari:881",
+   "sujet": {
+    "fr": "Arriver tôt le vendredi",
+    "en": "Arriving early on Friday"
+   },
+   "contient": [
+    "Friday"
+   ]
+  }
+ ]
+}

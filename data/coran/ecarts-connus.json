@@ -1,0 +1,101 @@
+{
+  "description": "Écarts connus entre le texte affiché (Complexe du roi Fahd) et le texte de contrôle (Khaled Hosny), après les équivalences d'encodage. Chaque construction doit retrouver exactement cette liste, sinon rien n'est publié.",
+  "ecarts": [
+    {
+      "verset": "7:206",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "13:15",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "16:49",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "17:107",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "19:58",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "22:18",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "22:77",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "25:60",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "27:25",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "32:15",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "38:24",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "41:37",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "53:62",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "84:21",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "96:19",
+      "cause": "Ligne de prosternation (sajda) du mushaf, encodée par une madda dans le texte du Complexe : repère graphique, pas une différence de lecture."
+    },
+    {
+      "verset": "15:7",
+      "cause": "Espacement des mots (rasm) différent entre les deux saisies : même lecture."
+    },
+    {
+      "verset": "27:20",
+      "cause": "Espacement des mots (rasm) différent entre les deux saisies : même lecture."
+    },
+    {
+      "verset": "36:22",
+      "cause": "Espacement des mots (rasm) différent entre les deux saisies : même lecture."
+    },
+    {
+      "verset": "2:72",
+      "cause": "Texte de contrôle : soukoun supplémentaire sur le ra."
+    },
+    {
+      "verset": "17:7",
+      "cause": "Texte de contrôle : madda et petit waw supplémentaires."
+    },
+    {
+      "verset": "33:1",
+      "cause": "Texte de contrôle : fatha manquante sur le dernier mot."
+    },
+    {
+      "verset": "52:37",
+      "cause": "Texte de contrôle : petit sin souscrit absent du texte affiché."
+    },
+    {
+      "verset": "95:1",
+      "cause": "Texte de contrôle : basmala de tête écrite avec une chadda, non retirée automatiquement."
+    },
+    {
+      "verset": "97:1",
+      "cause": "Texte de contrôle : basmala de tête écrite avec une chadda, non retirée automatiquement."
+    }
+  ]
+}

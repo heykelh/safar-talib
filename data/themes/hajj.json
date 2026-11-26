@@ -1,0 +1,106 @@
+{
+ "id": "hajj",
+ "description": "Sélection éditoriale : seuls le choix et le sujet sont rédigés par l'équipe ; le texte est recopié depuis la source par pipeline/bibliotheque.py.",
+ "hadiths": [
+  {
+   "ref": "bukhari:1521",
+   "sujet": {
+    "fr": "Le Hajj accompli sans faute",
+    "en": "A Hajj performed without wrongdoing"
+   },
+   "contient": [
+    "born anew"
+   ]
+  },
+  {
+   "ref": "bukhari:1773",
+   "sujet": {
+    "fr": "La 'umra et le Hajj accepté (mabrur)",
+    "en": "'Umra and the accepted Hajj (mabrur)"
+   },
+   "contient": [
+    "Mabrur"
+   ]
+  },
+  {
+   "ref": "bukhari:1524",
+   "sujet": {
+    "fr": "Les lieux d'entrée en état sacré (miqat)",
+    "en": "The places for entering ihram (miqat)"
+   },
+   "contient": [
+    "Miqat"
+   ]
+  },
+  {
+   "ref": "bukhari:1549",
+   "sujet": {
+    "fr": "La talbiya",
+    "en": "The talbiya"
+   },
+   "contient": [
+    "Labbaika"
+   ]
+  },
+  {
+   "ref": "bukhari:1603",
+   "sujet": {
+    "fr": "Le tawaf et la pierre noire",
+    "en": "Tawaf and the Black Stone"
+   },
+   "contient": [
+    "ramal"
+   ]
+  },
+  {
+   "ref": "bukhari:1597",
+   "sujet": {
+    "fr": "'Umar et la pierre noire",
+    "en": "'Umar and the Black Stone"
+   },
+   "contient": [
+    "stone"
+   ]
+  },
+  {
+   "ref": "muslim:2951",
+   "sujet": {
+    "fr": "Le récit de Jabir : le Hajj du Prophète ﷺ",
+    "en": "Jabir's account: the Prophet's ﷺ Hajj"
+   },
+   "contient": [
+    "Jabir"
+   ]
+  },
+  {
+   "ref": "nasai:3016",
+   "sujet": {
+    "fr": "« Le Hajj, c'est 'Arafat »",
+    "en": "\"Hajj is Arafat\""
+   },
+   "contient": [
+    "Hajj is Arafat"
+   ]
+  },
+  {
+   "ref": "bukhari:1782",
+   "sujet": {
+    "fr": "La 'umra pendant Ramadan",
+    "en": "'Umra during Ramadan"
+   },
+   "contient": [
+    "Ramadan"
+   ]
+  },
+  {
+   "ref": "bukhari:969",
+   "sujet": {
+    "fr": "Les dix premiers jours de Dhoul-Hijja",
+    "en": "The first ten days of Dhul-Hijja"
+   },
+   "contient": [
+    "Dhul Hijja"
+   ]
+  }
+ ]
+}

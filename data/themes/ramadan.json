@@ -1,0 +1,156 @@
+{
+ "id": "ramadan",
+ "description": "Sélection éditoriale : seuls le choix et le sujet sont rédigés par l'équipe ; le texte est recopié depuis la source par pipeline/bibliotheque.py.",
+ "hadiths": [
+  {
+   "ref": "bukhari:1898",
+   "sujet": {
+    "fr": "L'ouverture des portes du Paradis en Ramadan",
+    "en": "The gates of Paradise open in Ramadan"
+   },
+   "contient": [
+    "gates of Paradise"
+   ]
+  },
+  {
+   "ref": "bukhari:1901",
+   "sujet": {
+    "fr": "Jeûner Ramadan avec foi et espoir de la récompense",
+    "en": "Fasting Ramadan with faith and hope of reward"
+   },
+   "contient": [
+    "previous sins"
+   ]
+  },
+  {
+   "ref": "bukhari:1904",
+   "sujet": {
+    "fr": "Le jeûne est pour Allah",
+    "en": "Fasting is for Allah"
+   },
+   "contient": [
+    "for Me"
+   ]
+  },
+  {
+   "ref": "bukhari:1894",
+   "sujet": {
+    "fr": "Le jeûne est une protection",
+    "en": "Fasting is a shield"
+   },
+   "contient": [
+    "shield"
+   ]
+  },
+  {
+   "ref": "bukhari:1896",
+   "sujet": {
+    "fr": "La porte ar-Rayyan",
+    "en": "The gate of ar-Rayyan"
+   },
+   "contient": [
+    "Raiyan"
+   ]
+  },
+  {
+   "ref": "bukhari:1903",
+   "sujet": {
+    "fr": "Le jeûne et le mensonge",
+    "en": "Fasting and false speech"
+   },
+   "contient": [
+    "forged speech"
+   ]
+  },
+  {
+   "ref": "bukhari:1923",
+   "sujet": {
+    "fr": "La bénédiction du repas de l'aube (suhur)",
+    "en": "The blessing of the pre-dawn meal (suhur)"
+   },
+   "contient": [
+    "Suhur"
+   ]
+  },
+  {
+   "ref": "bukhari:1957",
+   "sujet": {
+    "fr": "Ne pas tarder à rompre le jeûne",
+    "en": "Hastening to break the fast"
+   },
+   "contient": [
+    "hasten"
+   ]
+  },
+  {
+   "ref": "bukhari:1933",
+   "sujet": {
+    "fr": "Manger ou boire par oubli",
+    "en": "Eating or drinking by mistake"
+   },
+   "contient": [
+    "forgetfully"
+   ]
+  },
+  {
+   "ref": "bukhari:1902",
+   "sujet": {
+    "fr": "La générosité du Prophète ﷺ en Ramadan",
+    "en": "The Prophet's ﷺ generosity in Ramadan"
+   },
+   "contient": [
+    "generous"
+   ]
+  },
+  {
+   "ref": "bukhari:2008",
+   "sujet": {
+    "fr": "La prière de nuit en Ramadan (tarawih)",
+    "en": "Night prayer in Ramadan (tarawih)"
+   },
+   "contient": [
+    "prayed at night"
+   ]
+  },
+  {
+   "ref": "bukhari:2017",
+   "sujet": {
+    "fr": "Chercher la Nuit du Destin",
+    "en": "Seeking the Night of Decree"
+   },
+   "contient": [
+    "odd nights"
+   ]
+  },
+  {
+   "ref": "bukhari:2024",
+   "sujet": {
+    "fr": "L'effort des dix dernières nuits",
+    "en": "Striving in the last ten nights"
+   },
+   "contient": [
+    "last ten days"
+   ]
+  },
+  {
+   "ref": "tirmidhi:3513",
+   "sujet": {
+    "fr": "L'invocation de la Nuit du Destin",
+    "en": "The supplication of the Night of Decree"
+   },
+   "contient": [
+    "pardon"
+   ]
+  },
+  {
+   "ref": "bukhari:1782",
+   "sujet": {
+    "fr": "La 'umra pendant Ramadan",
+    "en": "'Umra during Ramadan"
+   },
+   "contient": [
+    "Ramadan"
+   ]
+  }
+ ]
+}

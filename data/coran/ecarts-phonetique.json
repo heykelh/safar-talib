@@ -1,0 +1,405 @@
+{
+ "description": "Versets où la phonétique calculée diffère de la translittération publiée « Quran Phonetics » (consonnes stables). Chaque écart a été examiné : dans tous les cas, la phonétique calculée suit le mushaf de Médine.",
+ "ecarts": [
+  {
+   "verset": "2:206",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "2:233",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "2:256",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "3:194",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "4:20",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "4:89",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "5:89",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "5:110",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "6:94",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "7:44",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "7:176",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "8:42",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "8:56",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "9:1",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "9:4",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "9:5",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "9:7",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "9:43",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "9:117",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "11:30",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "11:34",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "11:42",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "12:47",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "12:51",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "13:9",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "14:22",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "15:61",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "15:93",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "16:91",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "17:8",
+   "raison": "Deux écarts déjà expliqués : ʿayn initial omis par la translittération publiée, et assimilation (idgham) marquée par le mushaf."
+  },
+  {
+   "verset": "17:74",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "18:51",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "18:79",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "19:33",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "23:92",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "26:22",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "26:35",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "26:194",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "27:23",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "27:24",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "29:35",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "29:38",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "36:4",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "37:44",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "37:182",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "40:8",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "41:21",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "42:2",
+   "raison": "Lettres isolées en début de sourate : la translittération publiée les écrit en anglais (« Ain, Sin, Qaf »)."
+  },
+  {
+   "verset": "43:24",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "43:39",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "53:5",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "53:14",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "53:15",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "54:15",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "55:2",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "55:4",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "56:15",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "56:37",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "56:61",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "60:7",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "61:5",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "64:18",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "66:5",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "68:13",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "68:32",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "70:41",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "72:26",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "74:10",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "74:30",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "74:41",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "76:6",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "76:18",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "76:21",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "77:6",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "77:20",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  },
+  {
+   "verset": "78:1",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "78:2",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "80:1",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "81:14",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "82:5",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "83:23",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "83:28",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "83:35",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "84:2",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:3",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:5",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:6",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:8",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:10",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:12",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:14",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:15",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:19",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "84:25",
+   "raison": "La translittération publiée contient des caractères corrompus (problème d'encodage) dans ce verset."
+  },
+  {
+   "verset": "88:3",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "88:22",
+   "raison": "Le mushaf de Médine écrit ce mot avec un ṣad, sans petit sin : il se lit « ṣ ». La translittération publiée écrit « s »."
+  },
+  {
+   "verset": "90:20",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "96:5",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "96:10",
+   "raison": "La translittération publiée omet le ʿayn en début de mot (majuscule) ; le texte arabe le porte bien."
+  },
+  {
+   "verset": "109:4",
+   "raison": "Le mushaf marque une assimilation (idgham) : la lettre n'est pas prononcée. La translittération publiée l'écrit quand même."
+  }
+ ]
+}

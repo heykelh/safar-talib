@@ -1,0 +1,22 @@
+# Données brutes : retéléchargeables à l'identique (source épinglée + empreinte dans data/manifeste.json)
+data/bronze/
+
+# Python
+.venv/
+__pycache__/
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/*.tsbuildinfo
+
+# Divers
+.env*
+.DS_Store
+Thumbs.db
+
+# Applications mobiles (générées par « npx cap add android / ios »)
+web/android/app/build/
+web/ios/App/Pods/
