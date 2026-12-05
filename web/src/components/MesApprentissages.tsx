@@ -26,6 +26,9 @@ export function MesApprentissages({ langue }: { langue: Langue }) {
     { icone: "🏔️", libelle: t.pelHajj, valeur: `${HAJJ.filter((e) => etapes.includes(e.id)).length}/${HAJJ.length}`, href: "/omra-hajj/" },
     { icone: "🌙", libelle: t.mesRamadan, valeur: `${Object.values(suivi).filter((c) => c.length >= 3).length}/30`, href: "/ramadan/" },
     { icone: "🎙️", libelle: t.mesPreches, valeur: `${PRECHES.filter((p) => (activites.faites.preche ?? []).includes(p.id)).length}/${PRECHES.length}`, href: "/preche/" },
+    { icone: "🤲", libelle: t.invTitre, valeur: String(nb("invocation")), href: "/invocations/" },
+    { icone: "📿", libelle: t.dhikrTitre, valeur: String(nb("dhikr")), href: "/dhikr/" },
+    { icone: "🌿", libelle: t.appMedecineTitre, valeur: String((activites.faites.fiche ?? []).filter((f) => f.startsWith("medecine:")).length), href: "/medecine-prophetique/" },
     { icone: "🎯", libelle: t.mesDefis, valeur: String(nb("defi")), href: "/" },
   ];
   return (

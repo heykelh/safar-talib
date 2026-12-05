@@ -17,6 +17,10 @@ export default async function PageApprendre({ params }: { params: Promise<{ lang
   const cartes = [
     { href: "/ramadan/", icone: "🌙", titre: t.ramTitre, texte: t.appRamadan, degrade: "from-nuit-claire to-nuit", grande: true },
     { href: "/omra-hajj/", icone: "🕋", titre: t.pelTitre, texte: t.appPelerinage, degrade: "from-[#b07f1c] to-[#6e4f0d]", grande: true },
+    { href: "/invocations/", icone: "🤲", titre: t.invTitre, texte: t.appInvocations, degrade: "from-[#0f766e] to-[#134e4a]", grande: true },
+    { href: "/dhikr/", icone: "📿", titre: t.dhikrTitre, texte: t.appDhikr, degrade: "from-[#b45309] to-[#78350f]" },
+    { href: "/sadaqa-jariya/", icone: "💧", titre: "Sadaqa jariya", texte: t.appJariya, degrade: "from-[#1d6fa5] to-[#0f3f62]" },
+    { href: "/medecine-prophetique/", icone: "🌿", titre: t.appMedecineTitre, texte: t.appMedecine, degrade: "from-[#4d7c0f] to-[#365314]", grande: true },
     { href: "/hadiths/", icone: "📚", titre: t.bibTitre, texte: t.appBibliotheque, degrade: "from-emeraude to-[#0b4f4a]" },
     { href: "/preche/", icone: "🎙️", titre: t.prechTitre, texte: t.appPreche, degrade: "from-[#7a58b0] to-[#432d6b]" },
     { href: "/nawawi/", icone: "📜", titre: t.nawawiTitre, texte: t.appNawawi, degrade: "from-[#c25e33] to-[#7c3416]" },

@@ -48,6 +48,13 @@ La Quête est un jeu de questions sans fin. Ses règles :
 - Les parcours de la 'umra, du Hajj et du Ramadan s'en tiennent aux étapes sur lesquelles les écoles s'accordent, signalent les divergences (par exemple le nombre de rak'at des tarawih) et renvoient vers les savants pour les détails.
 - Les rappels du téléphone sont programmés sur l'appareil : aucune donnée n'est envoyée.
 
+## 3 quinquies. Invocations, dhikr, sadaqa jariya, médecine prophétique
+
+- Les invocations suivent l'organisation et les références de la Citadelle du musulman (Hisn al-Muslim), mais les textes affichés viennent uniquement des recueils de hadiths vérifiés et du Coran. L'extrait arabe est découpé automatiquement dans le hadith source par le pipeline, qui échoue s'il ne le trouve pas.
+- La phonétique des invocations est calculée par le même moteur que celle du Coran (mode « écriture standard ») ; elle peut contenir des erreurs et ne remplace pas l'apprentissage auprès d'un enseignant.
+- Le guide des puits résume des sources techniques citées (WaterAid, OMS, FAO). Il ne remplace ni une étude du terrain ni des puisatiers qualifiés.
+- La médecine prophétique présente les hadiths, puis ce que disent les autorités de santé (EMA, EFSA, CDC, FDA, TGA). Aucune dose n'est donnée. Aucun tutoriel d'incision pour la hijama : seulement le déroulé d'une séance sérieuse, les contre-indications, l'hygiène et le cadre légal. Rien ici ne remplace un médecin ou un pharmacien.
+
 ## 4. Aucune fatwa
 
 Safar at-Talib aide à apprendre et à pratiquer. L'application ne tranche pas les questions de jurisprudence. Quand les savants divergent, elle présente les avis avec leurs sources, sans choisir, et renvoie vers les gens de science.

@@ -1,0 +1,135 @@
+{
+ "id": "adhkar",
+ "description": "Formules de rappel (dhikr) tirées mot pour mot des recueils. Le nombre de répétitions proposé suit le hadith quand il en donne un ; sinon c'est un objectif d'entraînement.",
+ "hadiths": [
+  {
+   "id": "subhanallah-bihamdihi",
+   "ref": "bukhari:6405",
+   "sujet": {
+    "fr": "Gloire et louange à Allah, cent fois par jour",
+    "en": "Glory and praise to Allah, a hundred times a day"
+   },
+   "contient": [
+    "hundred"
+   ],
+   "extrait": {
+    "debut": "سبحان الله وبحمده",
+    "fin": "وبحمده"
+   },
+   "repetitions": 100
+  },
+  {
+   "id": "deux-paroles",
+   "ref": "bukhari:6682",
+   "sujet": {
+    "fr": "Deux paroles légères sur la langue, lourdes dans la balance",
+    "en": "Two words light on the tongue, heavy in the balance"
+   },
+   "contient": [
+    "two words"
+   ],
+   "extrait": {
+    "debut": "سبحان الله وبحمده سبحان الله العظيم",
+    "fin": "العظيم"
+   },
+   "repetitions": 33
+  },
+  {
+   "id": "tahlil",
+   "ref": "bukhari:6403",
+   "sujet": {
+    "fr": "L'attestation de l'unicité, cent fois par jour",
+    "en": "The declaration of oneness, a hundred times a day"
+   },
+   "contient": [
+    "hundred"
+   ],
+   "extrait": {
+    "debut": "لا إله إلا الله وحده",
+    "fin": "قدير"
+   },
+   "repetitions": 100
+  },
+  {
+   "id": "apres-priere",
+   "ref": "bukhari:843",
+   "sujet": {
+    "fr": "Après chaque prière",
+    "en": "After every prayer"
+   },
+   "contient": [
+    "thirty three"
+   ],
+   "extrait": {
+    "debut": "سبحان الله والحمد لله والله أكبر",
+    "fin": "أكبر"
+   },
+   "repetitions": 33
+  },
+  {
+   "id": "quatre-paroles",
+   "ref": "muslim:5601",
+   "sujet": {
+    "fr": "Les quatre paroles préférées d'Allah",
+    "en": "The four words most beloved to Allah"
+   },
+   "contient": [
+    "dearest"
+   ],
+   "extrait": {
+    "debut": "سبحان الله والحمد لله ولا إله إلا الله والله أكبر",
+    "fin": "أكبر"
+   },
+   "repetitions": 33
+  },
+  {
+   "id": "istighfar",
+   "ref": "bukhari:6307",
+   "sujet": {
+    "fr": "Demander pardon chaque jour",
+    "en": "Seeking forgiveness every day"
+   },
+   "contient": [
+    "seventy"
+   ],
+   "extrait": {
+    "debut": "أستغفر الله وأتوب إليه",
+    "fin": "إليه"
+   },
+   "repetitions": 70
+  },
+  {
+   "id": "hawqala",
+   "ref": "bukhari:6384",
+   "sujet": {
+    "fr": "Un trésor du Paradis",
+    "en": "A treasure of Paradise"
+   },
+   "contient": [
+    "treasure"
+   ],
+   "extrait": {
+    "debut": "لا حول ولا قوة إلا بالله",
+    "fin": "بالله"
+   },
+   "repetitions": 33
+  },
+  {
+   "id": "salat-nabi",
+   "ref": "bukhari:3370",
+   "sujet": {
+    "fr": "La prière sur le Prophète ﷺ",
+    "en": "Blessings upon the Prophet ﷺ"
+   },
+   "contient": [
+    "Abraham"
+   ],
+   "extrait": {
+    "debut": "اللهم صل على محمد",
+    "fin": "حميد مجيد",
+    "finOccurrence": 2
+   },
+   "repetitions": 10
+  }
+ ]
+}

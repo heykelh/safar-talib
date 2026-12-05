@@ -17,6 +17,10 @@ export interface HadithTheme {
   en: string;
   degres: { name: string; grade: string }[];
   sujet: { fr: string; en: string };
+  id?: string;
+  categorie?: string;
+  repetitions?: number;
+  extrait?: { ar: string; fr: string; en: string };
 }
 
 /** Sélection de hadiths sur un thème : on ouvre chaque hadith comme une carte à découvrir. */

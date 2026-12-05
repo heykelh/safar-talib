@@ -1,0 +1,1139 @@
+{
+ "id": "invocations",
+ "hadiths": [
+  {
+   "ref": "bukhari:6312",
+   "livre": "bukhari",
+   "numero": "6312",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا قَبِيصَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَوَى إِلَى فِرَاشِهِ قَالَ ‏\"‏ بِاسْمِكَ أَمُوتُ وَأَحْيَا ‏\"‏‏.‏ وَإِذَا قَامَ قَالَ ‏\"‏ الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ ‏\"‏‏.‏ تُنْشِرُهَا: تُخْرِجُهَا",
+   "en": "Narrated Hudhaifa:When the Prophet (ﷺ) went to bed, he would say: \"Bismika amutu wa ahya.\" and when he got up he would say:\" Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur",
+   "fr": "Rapporté par Hudhaifa : Quand le Prophète (ﷺ) allait se coucher, il disait : « Bismika amutu wa ahya. » Et quand il se réveillait, il disait : « Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Au réveil",
+    "en": "Upon waking up"
+   },
+   "id": "reveil",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+    "fr": "Al-ḥamdou lillâhil-ladhî aḥyânâ baʿda mâ amâtanâ wa'ilayhi n-nouchoûr",
+    "en": "Al-ḥamdu lillāhil-ladhī aḥyānā baʿda mā amātanā wa'ilayhi n-nushūr"
+   }
+  },
+  {
+   "ref": "bukhari:6312",
+   "livre": "bukhari",
+   "numero": "6312",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا قَبِيصَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَوَى إِلَى فِرَاشِهِ قَالَ ‏\"‏ بِاسْمِكَ أَمُوتُ وَأَحْيَا ‏\"‏‏.‏ وَإِذَا قَامَ قَالَ ‏\"‏ الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ ‏\"‏‏.‏ تُنْشِرُهَا: تُخْرِجُهَا",
+   "en": "Narrated Hudhaifa:When the Prophet (ﷺ) went to bed, he would say: \"Bismika amutu wa ahya.\" and when he got up he would say:\" Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur",
+   "fr": "Rapporté par Hudhaifa : Quand le Prophète (ﷺ) allait se coucher, il disait : « Bismika amutu wa ahya. » Et quand il se réveillait, il disait : « Al-hamdu li l-lahil-ladhi ahyana ba'da ma amatana wa ilaihin-nushur. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Avant de dormir",
+    "en": "Before sleeping"
+   },
+   "id": "dormir",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "بِاسْمِكَ أَمُوتُ وَأَحْيَا",
+    "fr": "Bismika amoûtou wa'aḥyâ",
+    "en": "Bismika amūtu wa'aḥyā"
+   }
+  },
+  {
+   "ref": "bukhari:6320",
+   "livre": "bukhari",
+   "numero": "6320",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ الْمَقْبُرِيُّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ إِذَا أَوَى أَحَدُكُمْ إِلَى فِرَاشِهِ فَلْيَنْفُضْ فِرَاشَهُ بِدَاخِلَةِ إِزَارِهِ، فَإِنَّهُ لاَ يَدْرِي مَا خَلَفَهُ عَلَيْهِ، ثُمَّ يَقُولُ بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ ‏\"‏‏.‏ تَابَعَهُ أَبُو ضَمْرَةَ وَإِسْمَاعِيلُ بْنُ زَكَرِيَّاءَ عَنْ عُبَيْدِ اللَّهِ‏.‏ وَقَالَ يَحْيَى وَبِشْرٌ عَنْ عُبَيْدِ اللَّهِ عَنْ سَعِيدٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَرَوَاهُ مَالِكٌ وَابْنُ عَجْلاَنَ عَنْ سَعِيدٍ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
+   "en": "Narrated Abu Huraira:The Prophet (ﷺ) said, \"When anyone of you go to bed, he should shake out his bed with the inside of his waist sheet, for he does not know what has come on to it after him, and then he should say: 'Bismika Rabbi Wada`tu Janbi wa bika arfa'uhu, In amsakta nafsi farhamha wa in arsaltaha fahfazha bima tahfazu bihi ibadakas-salihin",
+   "fr": "Rapporté par Abu Huraira : Le Prophète (ﷺ) a dit : « Quand l’un de vous va se coucher, il doit secouer son lit avec l’intérieur de son vêtement, car il ne sait pas ce qui a pu s’y poser après lui, puis il doit dire : “Bismika Rabbi Wada`tu Janbi wa bika arfa'uhu, In amsakta nafsi farhamha wa in arsaltaha fahfazha bima tahfazu bihi ibadakas-salihin.” »",
+   "degres": [],
+   "sujet": {
+    "fr": "En se couchant dans son lit",
+    "en": "Lying down in bed"
+   },
+   "id": "dormir-lit",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+    "fr": "Bismika rabbi waḍaʿtou djanbî wabika arfaʿouhou in amsakta nafsî farḥamhâ wa'in arsaltahâ faḥfaẓhâ bimâ taḥfaẓou bihi ʿibâdaka ṣ-ṣâliḥîn",
+    "en": "Bismika rabbi waḍaʿtu janbī wabika arfaʿuhu in amsakta nafsī farḥamhā wa'in arsaltahā faḥfaẓhā bimā taḥfaẓu bihi ʿibādaka ṣ-ṣāliḥīn"
+   }
+  },
+  {
+   "ref": "bukhari:5017",
+   "livre": "bukhari",
+   "numero": "5017",
+   "chapitre": 66,
+   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا الْمُفَضَّلُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ ثُمَّ نَفَثَ فِيهِمَا فَقَرَأَ فِيهِمَا ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ وَ‏{‏قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ‏}‏ وَ‏{‏قُلْ أَعُوذُ بِرَبِّ النَّاسِ‏}‏ ثُمَّ يَمْسَحُ بِهِمَا مَا اسْتَطَاعَ مِنْ جَسَدِهِ يَبْدَأُ بِهِمَا عَلَى رَأْسِهِ وَوَجْهِهِ وَمَا أَقْبَلَ مِنْ جَسَدِهِ يَفْعَلُ ذَلِكَ ثَلاَثَ مَرَّاتٍ‏.‏",
+   "en": "Narrated 'Aisha: Whenever the Prophet (ﷺ) went to bed every night, he used to cup his hands together and blow over it after reciting Surat Al-Ikhlas, Surat Al-Falaq and Surat An-Nas, and then rub his hands over whatever parts of his body he was able to rub, starting with his head, face and front of his body. He used to do that three times",
+   "fr": "Rapporté par `Aisha : Chaque fois que le Prophète (ﷺ) allait se coucher la nuit, il joignait ses mains, soufflait dessus après avoir récité Sourate Al-Ikhlas, Sourate Al-Falaq et Sourate An-Nas, puis il passait ses mains sur les parties de son corps qu’il pouvait atteindre, en commençant par la tête, le visage et le devant du corps. Il faisait cela trois fois",
+   "degres": [],
+   "sujet": {
+    "fr": "Les trois dernières sourates avant de dormir",
+    "en": "The last three surahs before sleeping"
+   },
+   "id": "dormir-sourates",
+   "categorie": "quotidien"
+  },
+  {
+   "ref": "bukhari:142",
+   "livre": "bukhari",
+   "numero": "142",
+   "chapitre": 4,
+   "ar": "حَدَّثَنَا آدَمُ، قَالَ حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، قَالَ سَمِعْتُ أَنَسًا، يَقُولُ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا دَخَلَ الْخَلاَءَ قَالَ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ ‏\"‏‏.‏ تَابَعَهُ ابْنُ عَرْعَرَةَ عَنْ شُعْبَةَ‏.‏ وَقَالَ غُنْدَرٌ عَنْ شُعْبَةَ إِذَا أَتَى الْخَلاَءَ‏.‏ وَقَالَ مُوسَى عَنْ حَمَّادٍ إِذَا دَخَلَ‏.‏ وَقَالَ سَعِيدُ بْنُ زَيْدٍ حَدَّثَنَا عَبْدُ الْعَزِيزِ إِذَا أَرَادَ أَنْ يَدْخُلَ‏.‏",
+   "en": "Narrated Anas:Whenever the Prophet (ﷺ) went to answer the call of nature, he used to say, \"Allah-umma inni a`udhu bika minal khubuthi wal khaba'ith i.e. O Allah, I seek Refuge with You from all offensive and wicked things (evil deeds and evil spirits)",
+   "fr": "Rapporté par Anas : Chaque fois que le Prophète (ﷺ) allait aux toilettes, il disait : « Allahumma inni a`udhu bika minal khubuthi wal khaba’ith », c’est-à-dire : « Ô Allah, je cherche refuge auprès de Toi contre tout ce qui est mauvais et impur (mauvaises actions et mauvais esprits). »",
+   "degres": [],
+   "sujet": {
+    "fr": "En entrant aux toilettes",
+    "en": "Entering the toilet"
+   },
+   "id": "toilettes-entree",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "fr": "Allâhoumma innî aʿoûdhou bika mina l-khoubouthi wal-khabâ'ith",
+    "en": "Allāhumma innī aʿūdhu bika mina l-khubuthi wal-khabā'ith"
+   }
+  },
+  {
+   "ref": "abudawud:30",
+   "livre": "abudawud",
+   "numero": "30",
+   "chapitre": 1,
+   "ar": "حَدَّثَنَا عَمْرُو بْنُ مُحَمَّدٍ النَّاقِدُ، حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِيهِ، حَدَّثَتْنِي عَائِشَةُ، رضى الله عنها أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا خَرَجَ مِنَ الْغَائِطِ قَالَ ‏ \"‏ غُفْرَانَكَ ‏\"‏ ‏.‏",
+   "en": "Narrated Aisha, Ummul Mu'minin: When the Prophet (ﷺ) came out of the privy, he used to say: \"Grant me Thy forgiveness",
+   "fr": "Rapporté par Aishah (la mère des croyants) رضي الله عنها : Quand le Prophète ﷺ sortait des toilettes, il disait : « Accorde-moi Ton pardon »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "En sortant des toilettes",
+    "en": "Leaving the toilet"
+   },
+   "id": "toilettes-sortie",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "غُفْرَانَكَ",
+    "fr": "Ghoufrânak",
+    "en": "Ghufrānak"
+   }
+  },
+  {
+   "ref": "abudawud:4023",
+   "livre": "abudawud",
+   "numero": "4023",
+   "chapitre": 34,
+   "ar": "حَدَّثَنَا نُصَيْرُ بْنُ الْفَرَجِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، حَدَّثَنَا سَعِيدٌ، - يَعْنِي ابْنَ أَبِي أَيُّوبَ - عَنْ أَبِي مَرْحُومٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَكَلَ طَعَامًا ثُمَّ قَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ وَمَنْ لَبِسَ ثَوْبًا فَقَالَ الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ ‏\"‏ ‏.‏",
+   "en": "Narrated Mu'adh ibn Anas: The Prophet (ﷺ) said: If anyone eats food and then says: \"Praise be to Allah Who has fed me with this food and provided me with it through no might and power on my part,\" he will be forgiven his former and later sins. If anyone puts on a garment and says: \"Praise be to Allah Who has clothed me with this and provided me with it through no might and power on my part,\" he will be forgiven his former and later sins",
+   "fr": "Rapporté par Mu’adh ibn Anas رضي الله عنه : Le Prophète ﷺ a dit : « Si quelqu’un mange de la nourriture puis dit : “Louange à Allah qui m’a nourri de cette nourriture et me l’a donnée sans force ni puissance de ma part”, ses péchés passés et futurs lui seront pardonnés. Si quelqu’un met un vêtement et dit : “Louange à Allah qui m’a habillé de cela et me l’a donné sans force ni puissance de ma part”, ses péchés passés et futurs lui seront pardonnés. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "En s'habillant",
+    "en": "Getting dressed"
+   },
+   "id": "vetement",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+    "fr": "Al-ḥamdou lillâhil-ladhî kasânî hâdha th-thawba warazaqanîhi min ghayri ḥawlin minnî walâ qouwwah",
+    "en": "Al-ḥamdu lillāhil-ladhī kasānī hādha th-thawba warazaqanīhi min ghayri ḥawlin minnī walā quwwah"
+   }
+  },
+  {
+   "ref": "abudawud:5095",
+   "livre": "abudawud",
+   "numero": "5095",
+   "chapitre": 43,
+   "ar": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْحَسَنِ الْخَثْعَمِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا خَرَجَ الرَّجُلُ مِنْ بَيْتِهِ فَقَالَ بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏\"‏ ‏.‏ قَالَ ‏\"‏ يُقَالُ حِينَئِذٍ هُدِيتَ وَكُفِيتَ وَوُقِيتَ فَتَتَنَحَّى لَهُ الشَّيَاطِينُ فَيَقُولُ لَهُ شَيْطَانٌ آخَرُ كَيْفَ لَكَ بِرَجُلٍ قَدْ هُدِيَ وَكُفِيَ وَوُقِيَ ‏\"‏ ‏.‏",
+   "en": "Narrated Anas ibn Malik: The Prophet (ﷺ) said: When a man goes out of his house and says: \"In the name of Allah, I trust in Allah; there is no might and no power but in Allah,\" the following will be said to him at that time: \"You are guided, defended and protected.\" The devils will go far from him and another devil will say: How can you deal with a man who has been guided, defended and protected?",
+   "fr": "Rapporté par Anas ibn Malik رضي الله عنه : Le Prophète ﷺ a dit : « Quand un homme sort de chez lui et dit : “Au nom d’Allah, je place ma confiance en Allah ; il n’y a de force ni de puissance qu’en Allah”, il lui sera dit à ce moment-là : “Tu es guidé, protégé et préservé.” Les diables s’éloigneront de lui et un autre diable dira : “Que peux-tu faire contre un homme qui a été guidé, protégé et préservé ?” »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "En sortant de chez soi",
+    "en": "Leaving home"
+   },
+   "id": "sortir",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ",
+    "fr": "Bismil-lâhi tawakkaltou ʿalal-lâhi lâ ḥawla walâ qouwwata illâ billâh",
+    "en": "Bismil-lāhi tawakkaltu ʿalal-lāhi lā ḥawla walā quwwata illā billāh"
+   }
+  },
+  {
+   "ref": "abudawud:3767",
+   "livre": "abudawud",
+   "numero": "3767",
+   "chapitre": 28,
+   "ar": "حَدَّثَنَا مُؤَمَّلُ بْنُ هِشَامٍ، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ هِشَامٍ، - يَعْنِي ابْنَ أَبِي عَبْدِ اللَّهِ الدَّسْتَوَائِيَّ - عَنْ بُدَيْلٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدٍ، عَنِ امْرَأَةٍ، مِنْهُمْ يُقَالُ لَهَا أُمُّ كُلْثُومٍ عَنْ عَائِشَةَ، - رضى الله عنها - أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى فَإِنْ نَسِيَ أَنْ يَذْكُرَ اسْمَ اللَّهِ تَعَالَى فِي أَوَّلِهِ فَلْيَقُلْ بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ ‏\"‏ ‏.‏",
+   "en": "Narrated Aisha, Ummul Mu'minin: The Messenger of Allah (ﷺ) said: When one of you eats, he should mention Allah's name; if he forgets to mention Allah's name at the beginning, he should say: \"In the name of Allah at the beginning and at the end of it",
+   "fr": "Rapporté par Aisha (la mère des croyants) رضي الله عنها : Le Messager d’Allah ﷺ a dit : « Quand l’un de vous mange, qu’il mentionne le nom d’Allah ; s’il l’oublie au début, qu’il dise : “Au nom d’Allah au début et à la fin.” »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Sahih Lighairihi"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "Si l'on a oublié de dire « Bismillah » en mangeant",
+    "en": "If you forgot to say Bismillah when eating"
+   },
+   "id": "manger-oubli",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+    "fr": "Bismil-lâhi awwalahou wa'âkhirah",
+    "en": "Bismil-lāhi awwalahu wa'ākhirah"
+   }
+  },
+  {
+   "ref": "abudawud:4023",
+   "livre": "abudawud",
+   "numero": "4023",
+   "chapitre": 34,
+   "ar": "حَدَّثَنَا نُصَيْرُ بْنُ الْفَرَجِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، حَدَّثَنَا سَعِيدٌ، - يَعْنِي ابْنَ أَبِي أَيُّوبَ - عَنْ أَبِي مَرْحُومٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَكَلَ طَعَامًا ثُمَّ قَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ وَمَنْ لَبِسَ ثَوْبًا فَقَالَ الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ وَمَا تَأَخَّرَ ‏\"‏ ‏.‏",
+   "en": "Narrated Mu'adh ibn Anas: The Prophet (ﷺ) said: If anyone eats food and then says: \"Praise be to Allah Who has fed me with this food and provided me with it through no might and power on my part,\" he will be forgiven his former and later sins. If anyone puts on a garment and says: \"Praise be to Allah Who has clothed me with this and provided me with it through no might and power on my part,\" he will be forgiven his former and later sins",
+   "fr": "Rapporté par Mu’adh ibn Anas رضي الله عنه : Le Prophète ﷺ a dit : « Si quelqu’un mange de la nourriture puis dit : “Louange à Allah qui m’a nourri de cette nourriture et me l’a donnée sans force ni puissance de ma part”, ses péchés passés et futurs lui seront pardonnés. Si quelqu’un met un vêtement et dit : “Louange à Allah qui m’a habillé de cela et me l’a donné sans force ni puissance de ma part”, ses péchés passés et futurs lui seront pardonnés. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "Après avoir mangé",
+    "en": "After eating"
+   },
+   "id": "manger-apres",
+   "categorie": "quotidien",
+   "extrait": {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+    "fr": "Al-ḥamdou lillâhil-ladhî aṭʿamanî hâdha ṭ-ṭaʿâma warazaqanîhi min ghayri ḥawlin minnî walâ qouwwah",
+    "en": "Al-ḥamdu lillāhil-ladhī aṭʿamanī hādha ṭ-ṭaʿāma warazaqanīhi min ghayri ḥawlin minnī walā quwwah"
+   }
+  },
+  {
+   "ref": "muslim:1652",
+   "livre": "muslim",
+   "numero": "1652",
+   "chapitre": 6,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ الْمَلِكِ بْنِ سَعِيدٍ، عَنْ أَبِي حُمَيْدٍ، - أَوْ عَنْ أَبِي أُسَيْدٍ، - قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَقُلِ اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ ‏.‏ وَإِذَا خَرَجَ فَلْيَقُلِ اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ ‏\"‏ ‏.‏ قَالَ مُسْلِمٌ سَمِعْتُ يَحْيَى بْنَ يَحْيَى يَقُولُ كَتَبْتُ هَذَا الْحَدِيثَ مِنْ كِتَابِ سُلَيْمَانَ بْنِ بِلاَلٍ ‏.‏ قَالَ بَلَغَنِي أَنَّ يَحْيَى الْحِمَّانِيَّ يَقُولُ وَأَبِي أُسَيْدٍ ‏.‏",
+   "en": "Abu Usaid reported that the Messenger of Allah (ﷺ) said:When any one of you enters the mosque, he should say:\" O Allah! open for me the doors of Thy mercy\" ; and when he steps out he should say: 'O Allah! I beg of Thee Thy Grace.\" (Imam Muslim said: I heard Yahya saying: I transcribed this hadith from the compilation of Sulaiman b. Bilal)",
+   "fr": "Rapporté par Abu Usaid : Le Messager d’Allah ﷺ a dit : « Quand l’un d’entre vous entre dans la mosquée, qu’il dise : “Ô Allah ! ouvre-moi les portes de Ta miséricorde.” Et quand il en sort, qu’il dise : “Ô Allah ! je Te demande Ta grâce.” » (Imam Muslim a dit : J’ai entendu Yahya dire : J’ai copié ce hadith de la compilation de Sulaiman b. Bilal)",
+   "degres": [],
+   "sujet": {
+    "fr": "En entrant à la mosquée",
+    "en": "Entering the mosque"
+   },
+   "id": "mosquee-entree",
+   "categorie": "priere",
+   "extrait": {
+    "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "fr": "Allâhoumma ftaḥ lî abwâba raḥmatik",
+    "en": "Allāhumma ftaḥ lī abwāba raḥmatik"
+   }
+  },
+  {
+   "ref": "muslim:1652",
+   "livre": "muslim",
+   "numero": "1652",
+   "chapitre": 6,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ الْمَلِكِ بْنِ سَعِيدٍ، عَنْ أَبِي حُمَيْدٍ، - أَوْ عَنْ أَبِي أُسَيْدٍ، - قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا دَخَلَ أَحَدُكُمُ الْمَسْجِدَ فَلْيَقُلِ اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ ‏.‏ وَإِذَا خَرَجَ فَلْيَقُلِ اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ ‏\"‏ ‏.‏ قَالَ مُسْلِمٌ سَمِعْتُ يَحْيَى بْنَ يَحْيَى يَقُولُ كَتَبْتُ هَذَا الْحَدِيثَ مِنْ كِتَابِ سُلَيْمَانَ بْنِ بِلاَلٍ ‏.‏ قَالَ بَلَغَنِي أَنَّ يَحْيَى الْحِمَّانِيَّ يَقُولُ وَأَبِي أُسَيْدٍ ‏.‏",
+   "en": "Abu Usaid reported that the Messenger of Allah (ﷺ) said:When any one of you enters the mosque, he should say:\" O Allah! open for me the doors of Thy mercy\" ; and when he steps out he should say: 'O Allah! I beg of Thee Thy Grace.\" (Imam Muslim said: I heard Yahya saying: I transcribed this hadith from the compilation of Sulaiman b. Bilal)",
+   "fr": "Rapporté par Abu Usaid : Le Messager d’Allah ﷺ a dit : « Quand l’un d’entre vous entre dans la mosquée, qu’il dise : “Ô Allah ! ouvre-moi les portes de Ta miséricorde.” Et quand il en sort, qu’il dise : “Ô Allah ! je Te demande Ta grâce.” » (Imam Muslim a dit : J’ai entendu Yahya dire : J’ai copié ce hadith de la compilation de Sulaiman b. Bilal)",
+   "degres": [],
+   "sujet": {
+    "fr": "En sortant de la mosquée",
+    "en": "Leaving the mosque"
+   },
+   "id": "mosquee-sortie",
+   "categorie": "priere",
+   "extrait": {
+    "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "fr": "Allâhoumma innî as'alouka min faḍlik",
+    "en": "Allāhumma innī as'aluka min faḍlik"
+   }
+  },
+  {
+   "ref": "bukhari:611",
+   "livre": "bukhari",
+   "numero": "611",
+   "chapitre": 10,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا سَمِعْتُمُ النِّدَاءَ فَقُولُوا مِثْلَ ما يَقُولُ الْمُؤَذِّنُ ‏\"‏‏.‏",
+   "en": "Narrated Abu Sa`id Al-Khudri:Allah's Messenger (ﷺ) said, \"Whenever you hear the Adhan, say what the Mu'adh-dhin is saying",
+   "fr": "Rapporté par Abu Sa`id Al-Khudri : Le Messager d’Allah (ﷺ) a dit : « Chaque fois que vous entendez l’Adhan, répétez ce que dit le muezzin. »",
+   "degres": [],
+   "sujet": {
+    "fr": "En entendant l'appel à la prière",
+    "en": "Hearing the call to prayer"
+   },
+   "id": "adhan",
+   "categorie": "priere"
+  },
+  {
+   "ref": "bukhari:614",
+   "livre": "bukhari",
+   "numero": "614",
+   "chapitre": 10,
+   "ar": "حَدَّثَنَا عَلِيُّ بْنُ عَيَّاشٍ، قَالَ حَدَّثَنَا شُعَيْبُ بْنُ أَبِي حَمْزَةَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَالَ حِينَ يَسْمَعُ النِّدَاءَ اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ، حَلَّتْ لَهُ شَفَاعَتِي يَوْمَ الْقِيَامَةِ ‏\"‏‏.‏",
+   "en": "Narrated Jabir bin `Abdullah:Allah's Messenger (ﷺ) said, \"Whoever after listening to the Adhan says, 'Allahumma Rabba hadhihi-dda` watit-tammah, was-salatil qa'imah, ati Muhammadan al-wasilata wal-fadilah, wa b`ath-hu maqaman mahmudan-il-ladhi wa`adtahu' [O Allah! Lord of this perfect call (perfect by not ascribing partners to You) and of the regular prayer which is going to be established, give Muhammad the right of intercession and illustriousness, and resurrect him to the best and the highest place in Paradise that You promised him (of)], then my intercession for him will be allowed on the Day of Resurrection",
+   "fr": "Rapporté par Jabir bin `Abdullah : Le Messager d’Allah (ﷺ) a dit : « Quiconque, après avoir entendu l’Adhan, dit : “Allahumma Rabba hadhihi-dda`watit-tammah, was-salatil qa’imah, ati Muhammadan al-wasilata wal-fadilah, wab`ath-hu maqaman mahmudan-il-ladhi wa`adtahu” [Ô Allah ! Seigneur de cet appel parfait (parfait car on ne T’associe rien) et de la prière qui va être accomplie, accorde à Muhammad l’intercession et la place d’honneur, et ressuscite-le à la meilleure et la plus haute place au Paradis que Tu lui as promise], alors mon intercession lui sera accordée le Jour de la Résurrection. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Après l'appel à la prière",
+    "en": "After the call to prayer"
+   },
+   "id": "apres-adhan",
+   "categorie": "priere",
+   "extrait": {
+    "ar": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ وَالصَّلاَةِ الْقَائِمَةِ آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+    "fr": "Allâhoumma rabba hâdhihi d-daʿwati t-tâmmati waṣ-ṣalâti l-qâ'imati âti mouḥammadani l-wasîlata wal-faḍîlata wabʿath·hou maqâman maḥmoûdal-ladhî waʿadtah",
+    "en": "Allāhumma rabba hādhihi d-daʿwati t-tāmmati waṣ-ṣalāti l-qā'imati āti muḥammadani l-wasīlata wal-faḍīlata wabʿath·hu maqāman maḥmūdal-ladhī waʿadtah"
+   }
+  },
+  {
+   "ref": "muslim:1352",
+   "livre": "muslim",
+   "numero": "1352",
+   "chapitre": 5,
+   "ar": "حَدَّثَنِي عَبْدُ الْحَمِيدِ بْنُ بَيَانٍ الْوَاسِطِيُّ، أَخْبَرَنَا خَالِدُ بْنُ عَبْدِ اللَّهِ، عَنْ سُهَيْلٍ، عَنْ أَبِي عُبَيْدٍ الْمَذْحِجِيِّ، - قَالَ مُسْلِمٌ أَبُو عُبَيْدٍ مَوْلَى سُلَيْمَانَ بْنِ عَبْدِ الْمَلِكِ - عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ سَبَّحَ اللَّهَ فِي دُبُرِ كُلِّ صَلاَةٍ ثَلاَثًا وَثَلاَثِينَ وَحَمِدَ اللَّهَ ثَلاَثًا وَثَلاَثِينَ وَكَبَّرَ اللَّهَ ثَلاَثًا وَثَلاَثِينَ فَتِلْكَ تِسْعَةٌ وَتِسْعُونَ وَقَالَ تَمَامَ الْمِائَةِ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ غُفِرَتْ خَطَايَاهُ وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ ‏\"‏ ‏.‏",
+   "en": "Abu Huraira reported Allah's Messenger (ﷺ) as saying:If anyone extols Allah after every prayer thirty-three times, and praises Allah thirty-three times, and declares His Greatness thirty-three times, ninety-nine times in all, and says to complete a hundred:\" There is no god but Allah, having no partner with Him, to Him belongs sovereignty and to Him is praise due, and He is Potent over everything,\" his sins will be forgiven even If these are as abundant as the foam of the sea",
+   "fr": "Rapporté par Abu Huraira : Le Messager d’Allah ﷺ a dit : « Si quelqu’un glorifie Allah après chaque prière trente-trois fois, Le loue trente-trois fois et proclame Sa grandeur trente-trois fois, soit quatre-vingt-dix-neuf fois en tout, puis complète à cent en disant : ‘Il n’y a de dieu qu’Allah, sans associé, à Lui la royauté et à Lui la louange, et Il est capable de toute chose’, ses péchés seront pardonnés, même s’ils sont aussi nombreux que l’écume de la mer. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Après la prière : tasbih, tahmid, takbir",
+    "en": "After the prayer: tasbih, tahmid, takbir"
+   },
+   "id": "apres-priere",
+   "categorie": "priere"
+  },
+  {
+   "ref": "bukhari:1166",
+   "livre": "bukhari",
+   "numero": "1166",
+   "chapitre": 19,
+   "ar": "حَدَّثَنَا قُتَيْبَةُ، قَالَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي الْمَوَالِي، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ـ رضى الله عنهما ـ قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُعَلِّمُنَا الاِسْتِخَارَةَ فِي الأُمُورِ كَمَا يُعَلِّمُنَا السُّورَةَ مِنَ الْقُرْآنِ يَقُولُ ‏ \"‏ إِذَا هَمَّ أَحَدُكُمْ بِالأَمْرِ فَلْيَرْكَعْ رَكْعَتَيْنِ مِنْ غَيْرِ الْفَرِيضَةِ ثُمَّ لِيَقُلِ اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلاَ أَقْدِرُ وَتَعْلَمُ وَلاَ أَعْلَمُ وَأَنْتَ عَلاَّمُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ عَاجِلِ أَمْرِي وَآجِلِهِ ـ فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي ـ أَوْ قَالَ فِي عَاجِلِ أَمْرِي وَآجِلِهِ ـ فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِي الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ ـ قَالَ ـ وَيُسَمِّي حَاجَتَهُ ‏\"‏‏.‏",
+   "en": "Narrated Jabir bin `Abdullah:The Prophet (ﷺ) used to teach us the way of doing Istikhara (Istikhara means to ask Allah to guide one to the right sort of action concerning any job or a deed), in all matters as he taught us the Suras of the Qur'an. He said, \"If anyone of you thinks of doing any job he should offer a two rak`at prayer other than the compulsory ones and say (after the prayer): -- 'Allahumma inni astakhiruka bi'ilmika, Wa astaqdiruka bi-qudratika, Wa as'alaka min fadlika Al-`azlm Fa-innaka taqdiru Wala aqdiru, Wa ta'lamu Wala a'lamu, Wa anta 'allamu l-ghuyub. Allahumma, in kunta ta'lam anna hadha-lamra Khairun li fi dini wa ma'ashi wa'aqibati `Amri (or 'ajili `Amri wa'ajilihi) Faqdirhu wa yas-sirhu li thumma barik li Fihi, Wa in kunta ta'lamu anna hadha-lamra shar-run li fi dini wa ma'ashi wa'aqibati `Amri (or fi'ajili `Amri wa ajilihi) Fasrifhu anni was-rifni anhu. Waqdir li al-khaira haithu kana Thumma ardini bihi.' (O Allah! I ask guidance from Your knowledge, And Power from Your Might and I ask for Your great blessings. You are capable and I am not. You know and I do not and You know the unseen. O Allah! If You know that this job is good for my religion and my subsistence and in my Hereafter--(or said: If it is better for my present and later needs)--Then You ordain it for me and make it easy for me to get, And then bless me in it, and if You know that this job is harmful to me In my religion and subsistence and in the Hereafter--(or said: If it is worse for my present and later needs)--Then keep it away from me and let me be away from it. And ordain for me whatever is good for me, And make me satisfied with it). The Prophet (ﷺ) added that then the person should name (mention) his need",
+   "fr": "Rapporté par Jabir bin `Abdullah : Le Prophète (ﷺ) nous enseignait la façon de faire la prière d’Istikhara (c’est-à-dire demander à Allah de nous guider dans un choix) pour toutes les affaires, comme il nous enseignait les sourates du Coran. Il disait : « Si l’un de vous pense à faire quelque chose, qu’il fasse deux rak`at de prière autres que les prières obligatoires, puis qu’il dise après la prière : ‘Allahumma inni astakhiruka bi’ilmika, wa astaqdiruka bi-qudratika, wa as’aluka min fadlika al-‘azim, fa-innaka taqdiru wa la aqdiru, wa ta‘lamu wa la a‘lamu, wa anta ‘allamu l-ghuyub. Allahumma, in kunta ta‘lam anna hadha-l-amra khayrun li fi dini wa ma‘ashi wa ‘aqibati amri (ou : fi ‘ajili amri wa ajilihi) faqdirhu li wa yassirhu li thumma barik li fihi, wa in kunta ta‘lam anna hadha-l-amra sharrun li fi dini wa ma‘ashi wa ‘aqibati amri (ou : fi ‘ajili amri wa ajilihi) fasrifhu ‘anni was-rifni ‘anhu, waqdir li al-khayra haythu kana thumma ardini bihi.’ (Ô Allah ! Je Te demande de me guider par Ta science, de me donner la force par Ta puissance, et je Te demande de Ta grande générosité. Tu es capable et je ne le suis pas, Tu sais et je ne sais pas, et Tu es le Connaisseur de l’invisible. Ô Allah ! Si Tu sais que cette affaire est bonne pour ma religion, ma vie et la suite de mon affaire (ou : pour mon présent et mon avenir), alors destine-la-moi, facilite-la-moi et bénis-la-moi. Et si Tu sais que cette affaire est mauvaise pour ma religion, ma vie et la suite de mon affaire (ou : pour mon présent et mon avenir), alors éloigne-la de moi et éloigne-moi d’elle, et destine-moi le bien où qu’il soit, puis rends-moi satisfait de cela). » Le Prophète (ﷺ) ajoutait qu’ensuite la personne devait préciser sa demande",
+   "degres": [],
+   "sujet": {
+    "fr": "Pour demander conseil à Allah (istikhara)",
+    "en": "Seeking Allah's guidance (istikhara)"
+   },
+   "id": "istikhara",
+   "categorie": "priere"
+  },
+  {
+   "ref": "abudawud:5088",
+   "livre": "abudawud",
+   "numero": "5088",
+   "chapitre": 43,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ، حَدَّثَنَا أَبُو مَوْدُودٍ، عَمَّنْ سَمِعَ أَبَانَ بْنَ عُثْمَانَ، يَقُولُ سَمِعْتُ عُثْمَانَ، - يَعْنِي ابْنَ عَفَّانَ - يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ قَالَ بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُصْبِحَ وَمَنْ قَالَهَا حِينَ يُصْبِحُ ثَلاَثَ مَرَّاتٍ لَمْ تُصِبْهُ فَجْأَةُ بَلاَءٍ حَتَّى يُمْسِيَ ‏\"‏ ‏.‏ قَالَ فَأَصَابَ أَبَانَ بْنَ عُثْمَانَ الْفَالِجُ فَجَعَلَ الرَّجُلُ الَّذِي سَمِعَ مِنْهُ الْحَدِيثَ يَنْظُرُ إِلَيْهِ فَقَالَ لَهُ مَا لَكَ تَنْظُرُ إِلَىَّ فَوَاللَّهِ مَا كَذَبْتُ عَلَى عُثْمَانَ وَلاَ كَذَبَ عُثْمَانُ عَلَى النَّبِيِّ صلى الله عليه وسلم وَلَكِنَّ الْيَوْمَ الَّذِي أَصَابَنِي فِيهِ مَا أَصَابَنِي غَضِبْتُ فَنَسِيتُ أَنْ أَقُولَهَا ‏.‏",
+   "en": "Narrated Uthman ibn Affan: Aban ibn Uthman said: I heard Uthman ibn Affan (his father) say: I heard the Messenger of Allah (ﷺ) say: If anyone says three times: \"In the name of Allah, when Whose name is mentioned nothing on Earth or in Heaven can cause harm, and He is the Hearer, the Knower\" he will not suffer sudden affliction till the morning, and if anyone says this in the morning, he will not suffer sudden affliction till the evening. Aban was afflicted by some paralysis and when a man who heard the tradition began to look at him, he said to him: Why are you looking at me? I swear by Allah, I did not tell a lie about Uthman, nor did Uthman tell a lie about the Prophet (ﷺ), but that day when I was afflicted by it, I became angry and forgot to say them",
+   "fr": "Rapporté par Uthman ibn Affan رضي الله عنه : Aban ibn Uthman a dit : J’ai entendu Uthman ibn Affan (son père) dire : J’ai entendu le Messager d’Allah ﷺ dire : « Si quelqu’un dit trois fois : “Au nom d’Allah, avec la mention duquel rien sur terre ni au ciel ne peut nuire, et Il est l’Audient, l’Omniscient”, il ne subira aucun mal soudain jusqu’au matin ; et si quelqu’un dit cela le matin, il ne subira aucun mal soudain jusqu’au soir. » Aban a été atteint d’une paralysie, et quand un homme qui avait entendu ce hadith a commencé à le regarder, il lui a dit : « Pourquoi me regardes-tu ? Par Allah, je n’ai pas menti sur Uthman, ni Uthman sur le Prophète ﷺ, mais ce jour-là où j’ai été touché, j’étais en colère et j’ai oublié de les dire. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "Matin et soir : la protection",
+    "en": "Morning and evening: protection"
+   },
+   "id": "matin-soir-bismillah",
+   "categorie": "matin-soir",
+   "extrait": {
+    "ar": "بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+    "fr": "Bismil-lâhil-ladhî lâ yaḍourrou maʿa smihi cha'oun fi l-arḍi walâ fi s-samâ'i wahouwa s-samîʿou l-ʿalîm",
+    "en": "Bismil-lāhil-ladhī lā yaḍurru maʿa smihi sha'un fi l-arḍi walā fi s-samā'i wahuwa s-samīʿu l-ʿalīm"
+   }
+  },
+  {
+   "ref": "abudawud:5068",
+   "livre": "abudawud",
+   "numero": "5068",
+   "chapitre": 43,
+   "ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا سُهَيْلٌ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ يَقُولُ إِذَا أَصْبَحَ ‏\"‏ اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ ‏\"‏ ‏.‏ وَإِذَا أَمْسَى قَالَ ‏\"‏ اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ ‏\"‏ ‏.‏",
+   "en": "Narrated AbuHurayrah: The Prophet (ﷺ) used to say in the morning: \"O Allah, by Thee we come to the morning, by Thee we come to the evening, by Thee are we resurrected.\" In the evening he would say: \"O Allah, by Thee we come to the evening, by Thee we die, and to Thee are we resurrected",
+   "fr": "Rapporté par Abu Huraira رضي الله عنه : Le Prophète ﷺ avait l’habitude de dire le matin : « Ô Allah, c’est par Toi que nous arrivons au matin, par Toi que nous arrivons au soir, et par Toi que nous serons ressuscités. » Et le soir, il disait : « Ô Allah, c’est par Toi que nous arrivons au soir, par Toi que nous mourons, et vers Toi que nous serons ressuscités. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "Matin et soir : « Par Toi nous entrons dans le matin »",
+    "en": "Morning and evening: \"By You we enter the morning\""
+   },
+   "id": "matin-soir-bika",
+   "categorie": "matin-soir",
+   "extrait": {
+    "ar": "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",
+    "fr": "Allâhoumma bika aṣbaḥnâ wabika amsaynâ wabika naḥyâ wabika namoûtou wa'ilayka n-nouchoûr",
+    "en": "Allāhumma bika aṣbaḥnā wabika amsaynā wabika naḥyā wabika namūtu wa'ilayka n-nushūr"
+   }
+  },
+  {
+   "ref": "bukhari:6306",
+   "livre": "bukhari",
+   "numero": "6306",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا أَبُو مَعْمَرٍ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا الْحُسَيْنُ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ بُشَيْرِ بْنِ كَعْبٍ الْعَدَوِيِّ، قَالَ حَدَّثَنِي شَدَّادُ بْنُ أَوْسٍ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ سَيِّدُ الاِسْتِغْفَارِ أَنْ تَقُولَ اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ ‏\"‏‏.‏ قَالَ ‏\"‏ وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الْجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهْوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهْوَ مِنْ أَهْلِ الْجَنَّةِ ‏\"‏‏.‏",
+   "en": "Narrated Shaddad bin Aus:The Prophet (ﷺ) said \"The most superior way of asking for forgiveness from Allah is: 'Allahumma anta Rabbi la ilaha illa anta, Khalaqtani wa ana `Abduka, wa ana `ala `ahdika wa wa`dika mastata`tu, A`udhu bika min Sharri ma sana`tu, abu'u Laka bini`matika `alaiya, wa abu'u laka bidhanbi faghfir lee fa innahu la yaghfiru adhdhunuba illa anta.\" The Prophet (ﷺ) added. \"If somebody recites it during the day with firm faith in it, and dies on the same day before the evening, he will be from the people of Paradise; and if somebody recites it at night with firm faith in it, and dies before the morning, he will be from the people of Paradise",
+   "fr": "Rapporté par Shaddad bin Aus : Le Prophète (ﷺ) a dit : « La meilleure façon de demander pardon à Allah est : ‘Allahumma anta Rabbi la ilaha illa anta, Khalaqtani wa ana `Abduka, wa ana `ala `ahdika wa wa`dika mastata`tu, A`udhu bika min Sharri ma sana`tu, abu'u Laka bini`matika `alaiya, wa abu'u laka bidhanbi faghfir lee fa innahu la yaghfiru adhdhunuba illa anta.’ » Le Prophète (ﷺ) a ajouté : « Si quelqu’un récite cette invocation dans la journée avec une foi sincère et meurt le même jour avant le soir, il fera partie des gens du Paradis ; et si quelqu’un la récite la nuit avec une foi sincère et meurt avant le matin, il fera aussi partie des gens du Paradis. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Le maître de la demande de pardon",
+    "en": "The master of seeking forgiveness"
+   },
+   "id": "sayyid-istighfar",
+   "categorie": "matin-soir",
+   "extrait": {
+    "ar": "اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ",
+    "fr": "Allâhoumma anta rabbî lâ ilâha illâ anta khalaqtanî wa'anâ ʿabdouka wa'anâ ʿalâ ʿahdika wawaʿdika ma staṭaʿtou aʿoûdhou bika min charri mâ ṣanaʿtou aboû'ou laka biniʿmatika ʿala wa'aboû'ou laka bidhanbî faghfir lî fa'innahou lâ yaghfirou dh-dhounoûba illâ ant",
+    "en": "Allāhumma anta rabbī lā ilāha illā anta khalaqtanī wa'anā ʿabduka wa'anā ʿalā ʿahdika wawaʿdika ma staṭaʿtu aʿūdhu bika min sharri mā ṣanaʿtu abū'u laka biniʿmatika ʿala wa'abū'u laka bidhanbī faghfir lī fa'innahu lā yaghfiru dh-dhunūba illā ant"
+   }
+  },
+  {
+   "ref": "bukhari:5010",
+   "livre": "bukhari",
+   "numero": "5010",
+   "chapitre": 66,
+   "ar": "وَقَالَ عُثْمَانُ بْنُ الْهَيْثَمِ حَدَّثَنَا عَوْفٌ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ وَكَّلَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم بِحِفْظِ زَكَاةِ رَمَضَانَ فَأَتَانِي آتٍ فَجَعَلَ يَحْثُو مِنَ الطَّعَامِ فَأَخَذْتُهُ فَقُلْتُ لأَرْفَعَنَّكَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَصَّ الْحَدِيثَ فَقَالَ إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ لَنْ يَزَالَ مَعَكَ مِنَ اللَّهِ حَافِظٌ وَلاَ يَقْرَبُكَ شَيْطَانٌ حَتَّى تُصْبِحَ‏.‏ وَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ صَدَقَكَ وَهْوَ كَذُوبٌ ذَاكَ شَيْطَانٌ ‏\"‏‏.‏",
+   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) ordered me to guard the Zakat revenue of Ramadan. Then somebody came to me and started stealing from the foodstuff. I caught him and said, \"I will take you to Allah's Messenger (ﷺ)!\" Then Abu Huraira described the whole narration and said: That person said (to me), \"(Please don't take me to Allah's Messenger (ﷺ) and I will tell you a few words by which Allah will benefit you.) When you go to your bed, recite Ayat-al-Kursi, (2.255) for then there will be a guard from Allah who will protect you all night long, and Satan will not be able to come near you till dawn.\" (When the Prophet (ﷺ) heard the story) he said (to me), \"He (who came to you at night) told you the truth although he is a liar; and it was Satan",
+   "fr": "Rapporté par Abu Huraira : Le Messager d’Allah (ﷺ) m’a demandé de surveiller la zakat du Ramadan. Quelqu’un est alors venu et a commencé à voler de la nourriture. Je l’ai attrapé et j’ai dit : « Je vais t’emmener chez le Messager d’Allah (ﷺ) ! » Puis Abu Huraira a raconté toute l’histoire et a dit : Cette personne m’a dit : « (S’il te plaît, ne m’emmène pas chez le Messager d’Allah (ﷺ) et je vais te dire quelques mots qui te seront utiles.) Quand tu vas te coucher, récite Ayat al-Kursi (2.255), car alors un gardien d’Allah te protégera toute la nuit, et Satan ne pourra pas s’approcher de toi jusqu’à l’aube. » (Quand le Prophète (ﷺ) a entendu cette histoire), il m’a dit : « Celui qui est venu te voir cette nuit t’a dit la vérité, même s’il est un menteur ; c’était Satan. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Le verset du Trône avant de dormir",
+    "en": "The Verse of the Throne before sleeping"
+   },
+   "id": "ayat-kursi",
+   "categorie": "matin-soir"
+  },
+  {
+   "ref": "bukhari:6369",
+   "livre": "bukhari",
+   "numero": "6369",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا سُلَيْمَانُ، قَالَ حَدَّثَنِي عَمْرُو بْنُ أَبِي عَمْرٍو، قَالَ سَمِعْتُ أَنَسًا، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ ‏\"‏‏.‏",
+   "en": "Narrated Anas bin Malik:The Prophet (ﷺ) used to say, \"O Allah! I seek refuge with You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from being heavily in debt and from being overpowered by (other) men.\" (See Hadith No)",
+   "fr": "Rapporté par Anas bin Malik : Le Prophète (ﷺ) disait : « Ô Allah ! Je cherche protection auprès de Toi contre l’inquiétude et la tristesse, contre l’incapacité et la paresse, contre la lâcheté et l’avarice, contre le poids des dettes et contre le fait d’être dominé par d’autres hommes. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Contre les soucis et la tristesse",
+    "en": "Against worry and grief"
+   },
+   "id": "angoisse",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+    "fr": "Allâhoumma innî aʿoûdhou bika mina l-hammi wal-ḥazani wal-ʿadjzi wal-kasali wal-djoubni wal-boukhli waḍalaʿi d-dayni waghalabati r-ridjâl",
+    "en": "Allāhumma innī aʿūdhu bika mina l-hammi wal-ḥazani wal-ʿajzi wal-kasali wal-jubni wal-bukhli waḍalaʿi d-dayni waghalabati r-rijāl"
+   }
+  },
+  {
+   "ref": "bukhari:6346",
+   "livre": "bukhari",
+   "numero": "6346",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا يَحْيَى، عَنْ هِشَامِ بْنِ أَبِي عَبْدِ اللَّهِ، عَنْ قَتَادَةَ، عَنْ أَبِي الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَقُولُ عِنْدَ الْكَرْبِ ‏ \"‏ لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ، وَرَبُّ الأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ ‏\"‏‏.‏ وَقَالَ وَهْبٌ حَدَّثَنَا شُعْبَةُ عَنْ قَتَادَةَ مِثْلَهُ‏.‏",
+   "en": "Narrated Ibn `Abbas:Allah's Messenger (ﷺ) used to say at a time of distress, \"La ilaha illal-lahu Rabbul-l-'arsh il-'azim, La ilaha illallahu Rabbu-s-samawati wa Rabbu-l-ard, Rabbu-l-'arsh-il-Karim",
+   "fr": "Rapporté par Ibn `Abbas : Le Messager d'Allah ﷺ disait lors d’un moment de détresse : « La ilaha illal-lahu Rabbul-l-'arsh il-'azim, La ilaha illallahu Rabbu-s-samawati wa Rabbu-l-ard, Rabbu-l-'arsh-il-Karim. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Dans la détresse",
+    "en": "In distress"
+   },
+   "id": "detresse",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ الْحَلِيمُ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لاَ إِلَهَ إِلاَّ اللَّهُ رَبُّ السَّمَوَاتِ، وَرَبُّ الأَرْضِ، وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+    "fr": "Lâ ilâha illal-lâhou l-ʿaẓîmou l-ḥalîmou lâ ilâha illal-lâhou rabbou l-ʿarchi l-ʿaẓîmi lâ ilâha illal-lâhou rabbou s-samawâti warabbou l-arḍi warabbou l-ʿarchi l-karîm",
+    "en": "Lā ilāha illal-lāhu l-ʿaẓīmu l-ḥalīmu lā ilāha illal-lāhu rabbu l-ʿarshi l-ʿaẓīmi lā ilāha illal-lāhu rabbu s-samawāti warabbu l-arḍi warabbu l-ʿarshi l-karīm"
+   }
+  },
+  {
+   "ref": "muslim:2126",
+   "livre": "muslim",
+   "numero": "2126",
+   "chapitre": 11,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ، حُجْرٍ جَمِيعًا عَنْ إِسْمَاعِيلَ بْنِ جَعْفَرٍ، - قَالَ ابْنُ أَيُّوبَ حَدَّثَنَا إِسْمَاعِيلُ، - أَخْبَرَنِي سَعْدُ بْنُ سَعِيدٍ، عَنْ عُمَرَ بْنِ كَثِيرِ بْنِ أَفْلَحَ، عَنِ ابْنِ، سَفِينَةَ عَنْ أُمِّ سَلَمَةَ، أَنَّهَا قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ مَا مِنْ مُسْلِمٍ تُصِيبُهُ مُصِيبَةٌ فَيَقُولُ مَا أَمَرَهُ اللَّهُ إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا ‏.‏ إِلاَّ أَخْلَفَ اللَّهُ لَهُ خَيْرًا مِنْهَا ‏\"‏ ‏.‏ قَالَتْ فَلَمَّا مَاتَ أَبُو سَلَمَةَ قُلْتُ أَىُّ الْمُسْلِمِينَ خَيْرٌ مِنْ أَبِي سَلَمَةَ أَوَّلُ بَيْتٍ هَاجَرَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏ ثُمَّ إِنِّي قُلْتُهَا فَأَخْلَفَ اللَّهُ لِي رَسُولَ اللَّهِ صلى الله عليه وسلم ‏.‏ قَالَتْ أَرْسَلَ إِلَىَّ رَسُولُ اللَّهِ صلى الله عليه وسلم حَاطِبَ بْنَ أَبِي بَلْتَعَةَ يَخْطُبُنِي لَهُ فَقُلْتُ إِنَّ لِي بِنْتًا وَأَنَا غَيُورٌ ‏.‏ فَقَالَ ‏\"‏ أَمَّا ابْنَتُهَا فَنَدْعُو اللَّهَ أَنْ يُغْنِيَهَا عَنْهَا وَأَدْعُو اللَّهَ أَنْ يَذْهَبَ بِالْغَيْرَةِ ‏\"‏ ‏.‏",
+   "en": "Umm Salama reported Allah's Messenger (ﷺ) as saying:If any Muslim who suffers some calamity says, what Allah has commanded him,\" We belong to Allah and to Him shall we return; O Allah, reward me for my affliction and give me something better than it in exchange for it,\" Allah will give him something better than it in exchange. When Abu Salama died she said: What Muslim is better than Abu Salama whose family was the first to emigrate to the Messenger of Allah (ﷺ). I then said the words, and Allah gave me God's Messenger (ﷺ) in exchange. She said: The Messenger of Allah (ﷺ) sent Hatib b. Abu Balta'a to deliver me the message of marriage with him. I said to him: I have a daughter (as my dependant) and I am of jealous temperament. He (the Holy Prophet) said: So far as her daughter is concerned, we would supplicate Allah, that He may free her (of her responsibility) and I would also supplicate Allah to do away with (her) jealous (temperament)",
+   "fr": "Rapporté par Umm Salama : Le Messager d’Allah ﷺ a dit : « Si un musulman qui subit une épreuve dit ce qu’Allah lui a ordonné : “Nous appartenons à Allah et c’est vers Lui que nous retournerons. Ô Allah, récompense-moi pour mon malheur et accorde-moi quelque chose de meilleur en échange”, Allah lui donnera quelque chose de meilleur en échange. » Quand Abu Salama est décédé, elle a dit : « Quel musulman est meilleur qu’Abu Salama, dont la famille a été la première à émigrer vers le Messager d’Allah ﷺ ? » Puis elle a prononcé ces paroles, et Allah lui a donné en échange le Messager d’Allah ﷺ. Elle a dit : Le Messager d’Allah ﷺ a envoyé Hatib b. Abu Balta’a pour me proposer le mariage. J’ai dit : « J’ai une fille à charge et je suis de nature jalouse. » Il (le Prophète) a dit : « Pour ta fille, nous invoquerons Allah afin qu’Il la libère de cette responsabilité, et j’invoquerai aussi Allah pour qu’Il enlève ta jalousie. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Quand un malheur arrive",
+    "en": "When struck by a calamity"
+   },
+   "id": "calamite",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+    "fr": "Innâ lillâhi wa'innâ ilayhi râdjiʿoûnal-lâhoumma djournî fî mouṣîbatî wa'akhlif lî khayran minhâ",
+    "en": "Innā lillāhi wa'innā ilayhi rājiʿūnal-lāhumma jurnī fī muṣībatī wa'akhlif lī khayran minhā"
+   }
+  },
+  {
+   "ref": "bukhari:3282",
+   "livre": "bukhari",
+   "numero": "3282",
+   "chapitre": 59,
+   "ar": "حَدَّثَنَا عَبْدَانُ، عَنْ أَبِي حَمْزَةَ، عَنِ الأَعْمَشِ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ سُلَيْمَانَ بْنِ صُرَدٍ، قَالَ كُنْتُ جَالِسًا مَعَ النَّبِيِّ صلى الله عليه وسلم وَرَجُلاَنِ يَسْتَبَّانِ، فَأَحَدُهُمَا احْمَرَّ وَجْهُهُ وَانْتَفَخَتْ أَوْدَاجُهُ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا ذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ‏.‏ ذَهَبَ عَنْهُ مَا يَجِدُ ‏\"‏‏.‏ فَقَالُوا لَهُ إِنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ تَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ ‏\"‏‏.‏ فَقَالَ وَهَلْ بِي جُنُونٌ",
+   "en": "Narrated Sulaiman bin Surad:While I was sitting in the company of the Prophet, two men abused each other and the face of one of them became red with anger, and his jugular veins swelled (i.e. he became furious). On that the Prophet said, \"I know a word, the saying of which will cause him to relax, if he does say it. If he says: 'I seek Refuge with Allah from Satan.' then all his anger will go away.\" Somebody said to him, \"The Prophet has said, 'Seek refuge with Allah from Satan.\"' The angry man said, \"Am I mad?",
+   "fr": "Rapporté par Sulaiman bin Surd : Alors que j’étais assis en compagnie du Prophète, deux hommes se sont insultés et le visage de l’un d’eux est devenu rouge de colère, ses veines du cou ont gonflé (il était furieux). À ce moment, le Prophète a dit : « Je connais un mot qui, s’il le dit, le calmera. S’il dit : ‘Je cherche protection auprès d’Allah contre Satan’, alors toute sa colère disparaîtra. » Quelqu’un lui a dit : « Le Prophète a dit : ‘Cherche protection auprès d’Allah contre Satan.’ » L’homme en colère a répondu : « Suis-je fou ? »",
+   "degres": [],
+   "sujet": {
+    "fr": "Contre la colère",
+    "en": "Against anger"
+   },
+   "id": "colere",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ",
+    "fr": "Aʿoûdhou billâhi mina ch-chayṭân",
+    "en": "Aʿūdhu billāhi mina sh-shayṭān"
+   }
+  },
+  {
+   "ref": "muslim:5737",
+   "livre": "muslim",
+   "numero": "5737",
+   "chapitre": 39,
+   "ar": "حَدَّثَنِي أَبُو الطَّاهِرِ، وَحَرْمَلَةُ بْنُ يَحْيَى، قَالاَ أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي نَافِعُ بْنُ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ عُثْمَانَ بْنِ أَبِي الْعَاصِ الثَّقَفِيِّ، أَنَّهُ شَكَا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم وَجَعًا يَجِدُهُ فِي جَسَدِهِ مُنْذُ أَسْلَمَ ‏.‏ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ ضَعْ يَدَكَ عَلَى الَّذِي تَأَلَّمَ مِنْ جَسَدِكَ وَقُلْ بِاسْمِ اللَّهِ ‏.‏ ثَلاَثًا ‏.‏ وَقُلْ سَبْعَ مَرَّاتٍ أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ ‏\"‏ ‏.‏",
+   "en": "Uthman b. Abu al-'As Al-Thaqafi reported that he made a complaint of pain to Allah's Messenger (ﷺ) that he felt in his body at the time he had become Muslim. Thereupon Allah's Messenger (ﷺ) said:Place your hand at the place where you feel pain in your body and say Bismillah (in the name of Allah) three times and seven times A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhiru (I seek refuge with Allah and with His Power from the evil that I find and that I fear)",
+   "fr": "Rapporté par Uthman ibn Abu al-‘As Al-Thaqafi رضي الله عنه : Il se plaignait d’une douleur dans son corps après être devenu musulman. Le Messager d’Allah ﷺ lui dit : « Pose ta main à l’endroit où tu ressens la douleur et dis “Bismillah” (au nom d’Allah) trois fois, puis répète sept fois : “A’udhu billahi wa qudratihi min sharri ma ajidu wa uhadhiru” (Je cherche refuge auprès d’Allah et de Sa puissance contre le mal que je ressens et que je crains). »",
+   "degres": [],
+   "sujet": {
+    "fr": "Quand on a mal quelque part",
+    "en": "When feeling pain"
+   },
+   "id": "douleur",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ",
+    "fr": "Aʿoûdhou billâhi waqoudratihi min charri mâ adjidou wa'ouḥâdhir",
+    "en": "Aʿūdhu billāhi waqudratihi min sharri mā ajidu wa'uḥādhir"
+   }
+  },
+  {
+   "ref": "tirmidhi:3563",
+   "livre": "tirmidhi",
+   "numero": "3563",
+   "chapitre": 48,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ إِسْحَاقَ، عَنْ سَيَّارٍ، عَنْ أَبِي وَائِلٍ، عَنْ عَلِيٍّ، رضى الله عنه أَنَّ مُكَاتَبًا، جَاءَهُ فَقَالَ إِنِّي قَدْ عَجَزْتُ عَنْ كِتَابَتِي فَأَعِنِّي ‏.‏ قَالَ أَلاَ أُعَلِّمُكَ كَلِمَاتٍ عَلَّمَنِيهِنَّ رَسُولُ اللَّهِ صلى الله عليه وسلم لَوْ كَانَ عَلَيْكَ مِثْلُ جَبَلِ صِيرٍ دَيْنًا أَدَّاهُ اللَّهُ عَنْكَ قَالَ ‏ \"‏ قُلِ اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ ‏.‏",
+   "en": "Ali [may Allah be pleased with him] narrated:that a Mukatib came to him and said: “Indeed I am not capable of my Kitabah so aid me.” He said: “Should I not teach you words that the Messenger of Allah (ﷺ) taught me? If you had a debt upon you similar to the mountain of Sir, Allah would fulfill it for you. He said: ‘Say: O Allah, suffice me with Your lawful against Your prohibited, and make me independent of all those besides You (Allāhummakfinī biḥalālika `an ḥarāmika, wa aghninī bi faḍlika `amman siwāka).’”",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Bashar Awad Maarouf",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "Pour une dette",
+    "en": "For a debt"
+   },
+   "id": "dette",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+    "fr": "Allâhoumma kfinî biḥalâlika ʿan ḥarâmika wa'aghninî bifaḍlika ʿamman siwâk",
+    "en": "Allāhumma kfinī biḥalālika ʿan ḥarāmika wa'aghninī bifaḍlika ʿamman siwāk"
+   }
+  },
+  {
+   "ref": "abudawud:3893",
+   "livre": "abudawud",
+   "numero": "3893",
+   "chapitre": 29,
+   "ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادٌ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُعَلِّمُهُمْ مِنَ الْفَزَعِ كَلِمَاتٍ ‏ \"‏ أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ ‏\"‏ ‏.‏ وَكَانَ عَبْدُ اللَّهِ بْنُ عَمْرٍو يُعَلِّمُهُنَّ مَنْ عَقَلَ مِنْ بَنِيهِ وَمَنْ لَمْ يَعْقِلْ كَتَبَهُ فَأَعْلَقَهُ عَلَيْهِ ‏.‏",
+   "en": "Narrated Abdullah ibn Amr ibn al-'As: The Messenger of Allah (ﷺ) sued to teach them the following words in the case of alarm: I seek refuge in Allah's perfect words from His anger, the evil of His servants, the evil suggestions of the devils and their presence. Abdullah ibn Amr used to teach them to those of his children who had reached puberty, and he wrote them down (on some material) and hung on the child who had not reached puberty",
+   "fr": "Rapporté par Abdullah ibn Amr ibn al-‘As رضي الله عنه : Le Messager d’Allah ﷺ leur enseignait ces paroles en cas de peur : « Je cherche refuge dans les paroles parfaites d’Allah contre Sa colère, le mal de Ses serviteurs, les mauvaises suggestions des diables et leur présence. » Abdullah ibn Amr les enseignait à ses enfants qui avaient atteint la puberté, et il les écrivait et les accrochait à ceux qui ne l’avaient pas encore atteinte",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Daif"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "Quand on a peur la nuit",
+    "en": "When frightened at night"
+   },
+   "id": "frayeur",
+   "categorie": "epreuves",
+   "extrait": {
+    "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ غَضَبِهِ وَشَرِّ عِبَادِهِ وَمِنْ هَمَزَاتِ الشَّيَاطِينِ وَأَنْ يَحْضُرُونِ",
+    "fr": "Aʿoûdhou bikalimâtil-lâhi t-tâmmati min ghaḍabihi wacharri ʿibâdihi wamin hamazâti ch-chayâṭîni wa'an yaḥḍouroûn",
+    "en": "Aʿūdhu bikalimātil-lāhi t-tāmmati min ghaḍabihi washarri ʿibādihi wamin hamazāti sh-shayāṭīni wa'an yaḥḍurūn"
+   }
+  },
+  {
+   "ref": "bukhari:5675",
+   "livre": "bukhari",
+   "numero": "5675",
+   "chapitre": 75,
+   "ar": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ ـ رضى الله عنها أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا أَتَى مَرِيضًا ـ أَوْ أُتِيَ بِهِ ـ قَالَ ‏ \"‏ أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا ‏\"‏‏.‏ قَالَ عَمْرُو بْنُ أَبِي قَيْسٍ وَإِبْرَاهِيمُ بْنُ طَهْمَانَ عَنْ مَنْصُورٍ عَنْ إِبْرَاهِيمَ وَأَبِي الضُّحَى إِذَا أُتِيَ بِالْمَرِيضِ، وَقَالَ جَرِيرٌ عَنْ مَنْصُورٍ عَنْ أَبِي الضُّحَى وَحْدَهُ، وَقَالَ إِذَا أَتَى مَرِيضًا‏.‏",
+   "en": "Narrated `Aisha:Whenever Allah's Messenger (ﷺ) paid a visit to a patient, or a patient was brought to him, he used to invoke Allah, saying, \"Take away the disease, O the Lord of the people! Cure him as You are the One Who cures. There is no cure but Yours, a cure that leaves no disease",
+   "fr": "Rapporté par `Aisha : Chaque fois que le Messager d'Allah (ﷺ) rendait visite à un malade, ou qu'on lui amenait un malade, il invoquait Allah en disant : « Ô Seigneur des gens, enlève la maladie ! Guéris-le, car c’est Toi le Guérisseur. Il n’y a de guérison que la Tienne, une guérison qui ne laisse aucune maladie. »",
+   "degres": [],
+   "sujet": {
+    "fr": "En rendant visite à un malade",
+    "en": "Visiting a sick person"
+   },
+   "id": "malade",
+   "categorie": "social",
+   "extrait": {
+    "ar": "أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، اشْفِ وَأَنْتَ الشَّافِي لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ، شِفَاءً لاَ يُغَادِرُ سَقَمًا",
+    "fr": "Adh·hibi l-bâsa rabba n-nâsi chfi wa'anta ch-châfî lâ chifâ'a illâ chifâ'ouka chifâ'an lâ youghâdirou saqamâ",
+    "en": "Adh·hibi l-bāsa rabba n-nāsi shfi wa'anta sh-shāfī lā shifā'a illā shifā'uka shifā'an lā yughādiru saqamā"
+   }
+  },
+  {
+   "ref": "tirmidhi:3432",
+   "livre": "tirmidhi",
+   "numero": "3432",
+   "chapitre": 48,
+   "ar": "حَدَّثَنَا أَبُو جَعْفَرٍ السِّمْنَانِيُّ، وَغَيْرُ، وَاحِدٍ، قَالُوا حَدَّثَنَا مُطَرِّفُ بْنُ عَبْدِ اللَّهِ الْمَدَنِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ الْعُمَرِيُّ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ رَأَى مُبْتَلًى فَقَالَ الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلاَكَ بِهِ وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلاً لَمْ يُصِبْهُ ذَلِكَ الْبَلاَءُ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ ‏.‏",
+   "en": "Abu Hurairah narrated that:The Messenger of Allah (ﷺ) said: “Whoever sees an afflicted person then says: ‘All praise is due to Allah who saved me from that which He has afflicted you with, and blessed me greatly over many of those whom He has created, (Al-ḥamdulillāhi alladhī `āfānī mimmabtalāka bihī wa faḍḍalanī `alā kathīrin mimman khalaqa tafḍīla)’ he shall not be struck by that affliction.”",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "En voyant quelqu'un dans l'épreuve",
+    "en": "Seeing someone afflicted"
+   },
+   "id": "afflige",
+   "categorie": "social",
+   "extrait": {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي مِمَّا ابْتَلاَكَ بِهِ وَفَضَّلَنِي عَلَى كَثِيرٍ مِمَّنْ خَلَقَ تَفْضِيلاً",
+    "fr": "Al-ḥamdou lillâhil-ladhî ʿâfânî mimma btalâka bihi wafaḍḍalanî ʿalâ kathîrin mimman khalaqa tafḍîlâ",
+    "en": "Al-ḥamdu lillāhil-ladhī ʿāfānī mimma btalāka bihi wafaḍḍalanī ʿalā kathīrin mimman khalaqa tafḍīlā"
+   }
+  },
+  {
+   "ref": "bukhari:6224",
+   "livre": "bukhari",
+   "numero": "6224",
+   "chapitre": 78,
+   "ar": "حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلِ الْحَمْدُ لِلَّهِ‏.‏ وَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ يَرْحَمُكَ اللَّهُ‏.‏ فَإِذَا قَالَ لَهُ يَرْحَمُكَ اللَّهُ‏.‏ فَلْيَقُلْ يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ ‏\"‏‏.‏",
+   "en": "Narrated Abu Huraira:The Prophet (ﷺ) said, \" If anyone of you sneezes, he should say 'Al-Hamduli l-lah' (Praise be to Allah), and his (Muslim) brother or companion should say to him, 'Yar-hamuka-l-lah' (May Allah bestow his Mercy on you). When the latter says 'Yar-hamuka-llah\", the former should say, 'Yahdikumul-lah wa Yuslih balakum' (May Allah give you guidance and improve your condition)",
+   "fr": "Rapporté par Abu Huraira : Le Prophète (ﷺ) a dit : « Si l’un d’entre vous éternue, il doit dire : “Al-Hamduli l-lah” (Louange à Allah), et son frère musulman ou son compagnon doit lui répondre : “Yar-hamuka-l-lah” (Qu’Allah te fasse miséricorde). Quand ce dernier dit : “Yar-hamuka-l-lah”, le premier doit répondre : “Yahdikumul-lah wa Yuslih balakum” (Qu’Allah vous guide et améliore votre situation). »",
+   "degres": [],
+   "sujet": {
+    "fr": "Quand on éternue",
+    "en": "When sneezing"
+   },
+   "id": "eternuement",
+   "categorie": "social"
+  },
+  {
+   "ref": "tirmidhi:1091",
+   "livre": "tirmidhi",
+   "numero": "1091",
+   "chapitre": 11,
+   "ar": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا رَفَّأَ الإِنْسَانَ إِذَا تَزَوَّجَ قَالَ ‏ \"‏ بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ ‏\"‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَقِيلِ بْنِ أَبِي طَالِبٍ ‏.‏ قَالَ أَبُو عِيسَى حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+   "en": "Abu Hurairah narrated that:When supplicating for the newlywed, the Prophet would say: (Barak Allahu laka wa baraka alaik, wa jama'a bainakuma fi khair.) \"May Allah bless you and send blessings upon you, and bring goodness between you",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Bashar Awad Maarouf",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "Pour féliciter des mariés",
+    "en": "Congratulating newlyweds"
+   },
+   "id": "mariage",
+   "categorie": "social",
+   "extrait": {
+    "ar": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+    "fr": "Bârakal-lâhou laka wabâraka ʿalayka wadjamaʿa baynakoumâ fî khayr",
+    "en": "Bārakal-lāhu laka wabāraka ʿalayka wajamaʿa baynakumā fī khayr"
+   }
+  },
+  {
+   "ref": "tirmidhi:2035",
+   "livre": "tirmidhi",
+   "numero": "2035",
+   "chapitre": 27,
+   "ar": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، بِمَكَّةَ وَإِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ قَالاَ حَدَّثَنَا الأَحْوَصُ بْنُ جَوَّابٍ، عَنْ سُعَيْرِ بْنِ الْخِمْسِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ صُنِعَ إِلَيْهِ مَعْرُوفٌ فَقَالَ لِفَاعِلِهِ جَزَاكَ اللَّهُ خَيْرًا فَقَدْ أَبْلَغَ فِي الثَّنَاءِ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ جَيِّدٌ غَرِيبٌ لاَ نَعْرِفُهُ مِنْ حَدِيثِ أُسَامَةَ بْنِ زَيْدٍ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ وَقَدْ رُوِيَ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم بِمِثْلِهِ وَسَأَلْتُ مُحَمَّدًا فَلَمْ يَعْرِفْهُ ‏.‏ حَدَّثَنِي عَبْدُ الرَّحِيمِ بْنُ حَازِمٍ الْبَلْخِيُّ قَالَ سَمِعْتُ الْمَكِّيَّ بْنَ إِبْرَاهِيمَ يَقُولُ كُنَّا عِنْدَ ابْنِ جُرَيْجٍ الْمَكِّيِّ فَجَاءَ سَائِلٌ فَسَأَلَهُ فَقَالَ ابْنُ جُرَيْجٍ لِخَازِنِهِ أَعْطِهِ دِينَارًا ‏.‏ فَقَالَ مَا عِنْدِي إِلاَّ دِينَارٌ إِنْ أَعْطَيْتُهُ لَجُعْتَ وَعِيَالَكَ ‏.‏ قَالَ فَغَضِبَ وَقَالَ أَعْطِهِ ‏.‏ قَالَ الْمَكِّيُّ فَنَحْنُ عِنْدَ ابْنِ جُرَيْجٍ إِذْ جَاءَهُ رَجُلٌ بِكِتَابٍ وَصُرَّةٍ وَقَدْ بَعَثَ إِلَيْهِ بَعْضُ إِخْوَانِهِ وَفِي الْكِتَابِ إِنِّي قَدْ بَعَثْتُ خَمْسِينَ دِينَارًا ‏.‏ قَالَ فَحَلَّ ابْنُ جُرَيْجٍ الصُّرَّةَ فَعَدَّهَا فَإِذَا هِيَ أَحَدٌ وَخَمْسُونَ دِينَارًا ‏.‏ قَالَ فَقَالَ ابْنُ جُرَيْجٍ لِخَازِنِهِ قَدْ أَعْطَيْتَ وَاحِدًا فَرَدَّهُ اللَّهُ عَلَيْكَ وَزَادَكَ خَمْسِينَ دِينَارًا ‏.‏",
+   "en": "Usamah bin Zaid narrated that the Messenger of Allah (s.a.w) said:\"Whoever some good was done to him, and he says: 'May Allah reward you in goodness' then he has done the most that he can of praise",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Bashar Awad Maarouf",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "Pour remercier quelqu'un",
+    "en": "Thanking someone"
+   },
+   "id": "remerciement",
+   "categorie": "social",
+   "extrait": {
+    "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+    "fr": "Djazâkal-lâhou khayrâ",
+    "en": "Jazākal-lāhu khayrā"
+   }
+  },
+  {
+   "ref": "tirmidhi:3433",
+   "livre": "tirmidhi",
+   "numero": "3433",
+   "chapitre": 48,
+   "ar": "حَدَّثَنَا أَبُو عُبَيْدَةَ بْنُ أَبِي السَّفَرِ الْكُوفِيُّ، - وَاسْمُهُ أَحْمَدُ بْنُ عَبْدِ اللَّهِ الْهَمْدَانِيُّ حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، قَالَ قَالَ ابْنُ جُرَيْجٍ أَخْبَرَنِي مُوسَى بْنُ عُقْبَةَ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ جَلَسَ فِي مَجْلِسٍ فَكَثُرَ فِيهِ لَغَطُهُ فَقَالَ قَبْلَ أَنْ يَقُومَ مِنْ مَجْلِسِهِ ذَلِكَ سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ ‏.‏ إِلاَّ غُفِرَ لَهُ مَا كَانَ فِي مَجْلِسِهِ ذَلِكَ ‏\"‏ ‏.‏ وَفِي الْبَابِ عَنْ أَبِي بَرْزَةَ وَعَائِشَةَ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ صَحِيحٌ مِنْ هَذَا الْوَجْهِ لاَ نَعْرِفُهُ مِنْ حَدِيثِ سُهَيْلٍ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏",
+   "en": "Abu Hurairah narrated that:The Messenger of Allah (ﷺ) said: “Whoever sits in a sitting and engages in much empty, meaningless speech and then says before getting from that sitting of his: ‘Glory is to You, O Allah, and praise, I bear witness that there is none worthy of worship except You, I seek You forgiveness, and I repent to You, (Subḥānaka Allāhumma wa biḥamdika, ashhadu an lā ilāha illā anta, astaghfiruka wa atūbu ilaik)’ whatever occurred in that sitting would be forgiven to him.”",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Bashar Awad Maarouf",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "À la fin d'une réunion",
+    "en": "At the end of a gathering"
+   },
+   "id": "fin-seance",
+   "categorie": "social",
+   "extrait": {
+    "ar": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+    "fr": "Soubḥânakal-lâhoumma wabiḥamdika ach·hadou an lâ ilâha illâ anta astaghfirouka wa'atoûbou ilayk",
+    "en": "Subḥānakal-lāhumma wabiḥamdika ash·hadu an lā ilāha illā anta astaghfiruka wa'atūbu ilayk"
+   }
+  },
+  {
+   "ref": "bukhari:3371",
+   "livre": "bukhari",
+   "numero": "3371",
+   "chapitre": 60,
+   "ar": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنِ الْمِنْهَالِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يُعَوِّذُ الْحَسَنَ وَالْحُسَيْنَ وَيَقُولُ ‏ \"‏ إِنَّ أَبَاكُمَا كَانَ يُعَوِّذُ بِهَا إِسْمَاعِيلَ وَإِسْحَاقَ، أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ ‏\"‏‏.‏",
+   "en": "Narrated Ibn `Abbas:The Prophet (ﷺ) used to seek Refuge with Allah for Al-Hasan and Al-Husain and say: \"Your forefather (i.e. Abraham) used to seek Refuge with Allah for Ishmael and Isaac by reciting the following: 'O Allah! I seek Refuge with Your Perfect Words from every devil and from poisonous pests and from every evil, harmful, envious eye",
+   "fr": "Rapporté par Ibn `Abbas : Le Prophète (ﷺ) avait l’habitude de demander la protection d’Allah pour Al-Hasan et Al-Husain et disait : « Votre ancêtre (c’est-à-dire Abraham) demandait la protection d’Allah pour Ismaël et Isaac en récitant ceci : ‘Ô Allah ! Je cherche protection auprès de Tes paroles parfaites contre tout démon, contre les bêtes nuisibles et contre tout mauvais œil envieux.’ »",
+   "degres": [],
+   "sujet": {
+    "fr": "Pour protéger ses enfants",
+    "en": "Protecting one's children"
+   },
+   "id": "enfants",
+   "categorie": "social",
+   "extrait": {
+    "ar": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ كُلِّ شَيْطَانٍ وَهَامَّةٍ، وَمِنْ كُلِّ عَيْنٍ لاَمَّةٍ",
+    "fr": "Aʿoûdhou bikalimâtil-lâhi t-tâmmati min koulli chayṭânin wahâmmatin wamin koulli ʿaynin lâmmah",
+    "en": "Aʿūdhu bikalimātil-lāhi t-tāmmati min kulli shayṭānin wahāmmatin wamin kulli ʿaynin lāmmah"
+   }
+  },
+  {
+   "ref": "muslim:2232",
+   "livre": "muslim",
+   "numero": "2232",
+   "chapitre": 0,
+   "ar": "وَحَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الأَيْلِيُّ، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ حَبِيبِ بْنِ عُبَيْدٍ، عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، سَمِعَهُ يَقُولُ سَمِعْتُ عَوْفَ بْنَ مَالِكٍ، يَقُولُ صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى جَنَازَةٍ فَحَفِظْتُ مِنْ دُعَائِهِ وَهُوَ يَقُولُ ‏ \"‏ اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ وَأَكْرِمْ نُزُلَهُ وَوَسِّعْ مُدْخَلَهُ وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الأَبْيَضَ مِنَ الدَّنَسِ وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلاً خَيْرًا مِنْ أَهْلِهِ وَزَوْجًا خَيْرًا مِنْ زَوْجِهِ وَأَدْخِلْهُ الْجَنَّةَ وَأَعِذْهُ مِنْ عَذَابِ الْقَبْرِ أَوْ مِنْ عَذَابِ النَّارِ ‏\"‏ ‏.‏ قَالَ حَتَّى تَمَنَّيْتُ أَنْ أَكُونَ أَنَا ذَلِكَ الْمَيِّتَ ‏.‏ قَالَ وَحَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ جُبَيْرٍ حَدَّثَهُ عَنْ أَبِيهِ عَنْ عَوْفِ بْنِ مَالِكٍ عَنِ النَّبِيِّ صلى الله عليه وسلم بِنَحْوِ هَذَا الْحَدِيثِ أَيْضًا ‏.‏",
+   "en": "Jubair b. Nufair says:I heard it from 'Auf b. Malik that the Prophet (ﷺ) said prayer on the dead body, and I remembered his prayer:\" O Allah! forgive him, have mercy upon him, give him peace and absolve him. Receive him with honour and make his grave spacious; wash him with water, snow and hail. Cleanse him from faults as Thou wouldst cleanse a white garment from impurity. Requite him with an abode more excellent than his abode, with a family better than his family, and with a mate better than his mate. Admit him to the Garden, and protect him from the torment of the grave and the torment of the Fire.\" ('Auf bin Malik) said: I earnestly desired that I were this dead body",
+   "fr": "",
+   "degres": [],
+   "sujet": {
+    "fr": "Prière pour un défunt",
+    "en": "Prayer for the deceased"
+   },
+   "id": "defunt",
+   "categorie": "social",
+   "extrait": {
+    "ar": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ",
+    "fr": "Allâhoumma ghfir lahou warḥamhou waʿâfihi waʿfou ʿanh",
+    "en": "Allāhumma ghfir lahu warḥamhu waʿāfihi waʿfu ʿanh"
+   }
+  },
+  {
+   "ref": "muslim:584",
+   "livre": "muslim",
+   "numero": "584",
+   "chapitre": 2,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَسُرَيْجُ بْنُ يُونُسَ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، وَعَلِيُّ بْنُ حُجْرٍ، جَمِيعًا عَنْ إِسْمَاعِيلَ بْنِ جَعْفَرٍ، - قَالَ ابْنُ أَيُّوبَ حَدَّثَنَا إِسْمَاعِيلُ، - أَخْبَرَنِي الْعَلاَءُ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَتَى الْمَقْبُرَةَ فَقَالَ ‏\"‏ السَّلاَمُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ وَدِدْتُ أَنَّا قَدْ رَأَيْنَا إِخْوَانَنَا ‏\"‏ ‏.‏ قَالُوا أَوَلَسْنَا إِخْوَانَكَ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ أَنْتُمْ أَصْحَابِي وَإِخْوَانُنَا الَّذِينَ لَمْ يَأْتُوا بَعْدُ ‏\"‏ ‏.‏ فَقَالُوا كَيْفَ تَعْرِفُ مَنْ لَمْ يَأْتِ بَعْدُ مِنْ أُمَّتِكَ يَا رَسُولَ اللَّهِ فَقَالَ ‏\"‏ أَرَأَيْتَ لَوْ أَنَّ رَجُلاً لَهُ خَيْلٌ غُرٌّ مُحَجَّلَةٌ بَيْنَ ظَهْرَىْ خَيْلٍ دُهْمٍ بُهْمٍ أَلاَ يَعْرِفُ خَيْلَهُ ‏\"‏ ‏.‏ قَالُوا بَلَى يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏\"‏ فَإِنَّهُمْ يَأْتُونَ غُرًّا مُحَجَّلِينَ مِنَ الْوُضُوءِ وَأَنَا فَرَطُهُمْ عَلَى الْحَوْضِ أَلاَ لَيُذَادَنَّ رِجَالٌ عَنْ حَوْضِي كَمَا يُذَادُ الْبَعِيرُ الضَّالُّ أُنَادِيهِمْ أَلاَ هَلُمَّ ‏.‏ فَيُقَالُ إِنَّهُمْ قَدْ بَدَّلُوا بَعْدَكَ ‏.‏ فَأَقُولُ سُحْقًا سُحْقًا ‏\"‏ ‏.‏",
+   "en": "Abu Huraira reported:The Messenger of Allah (ﷺ) came to the graveyard and said: \"Peace be upon you! The abode of the believing people and we, if God so wills, are about to join you. I love to see my brothers.\" They (the hearers) said: Aren't we your brothers, O Messenger of Allah? He said: You are my companions, and our brothers are those who have, so far, not come into the world. They said: Messenger of Allah, how would you recognise those persons of your Ummah who have not yet been born? He said: Supposing a man had horses with white blazes on foreheads and legs among horses which were all black, tell me, would he not recognise his own horses? They said: Certainly, O Messenger of Allah. He said: They would come with white faces and arms and legs owing to ablution, and I would arrive at the Cistern before them. Some people would be driven away from my Cistern as the stray camel is driven away. I would call out: Come, come. Then it would be said (to me): These people changed themselves after you, and I would say: Be off, be off",
+   "fr": "Rapporté par Abu Huraira رضي الله عنه : Le Messager d’Allah ﷺ se rendit au cimetière et dit : « Que la paix soit sur vous, demeure des croyants. Et si Allah le veut, nous allons bientôt vous rejoindre. J’aimerais voir mes frères. » Ils dirent : « Ne sommes-nous pas tes frères, ô Messager d’Allah ? » Il répondit : « Vous êtes mes compagnons, et nos frères sont ceux qui ne sont pas encore venus au monde. » Ils demandèrent : « Ô Messager d’Allah, comment reconnaîtras-tu ceux de ta communauté qui ne sont pas encore nés ? » Il dit : « Suppose qu’un homme ait des chevaux avec des marques blanches sur le front et les jambes parmi d’autres chevaux tous noirs, dites-moi, ne reconnaîtrait-il pas ses propres chevaux ? » Ils dirent : « Bien sûr, ô Messager d’Allah. » Il dit : « Ils viendront avec des visages, des bras et des jambes blancs grâce aux ablutions, et j’arriverai au Bassin avant eux. Certaines personnes seront repoussées de mon Bassin comme on chasse un chameau égaré. J’appellerai : “Venez, venez !” Mais il me sera dit : “Ces gens ont changé après toi.” Et je dirai : “Éloignez-vous, éloignez-vous.” »",
+   "degres": [],
+   "sujet": {
+    "fr": "En visitant les tombes",
+    "en": "Visiting the graves"
+   },
+   "id": "cimetiere",
+   "categorie": "social",
+   "extrait": {
+    "ar": "السَّلاَمُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ",
+    "fr": "As-salâmou ʿalaykoum dâra qawmin mou'minîna wa'innâ in châ'al-lâhou bikoum lâḥiqoûn",
+    "en": "As-salāmu ʿalaykum dāra qawmin mu'minīna wa'innā in shā'al-lāhu bikum lāḥiqūn"
+   }
+  },
+  {
+   "ref": "abudawud:2599",
+   "livre": "abudawud",
+   "numero": "2599",
+   "chapitre": 15,
+   "ar": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، أَنَّ عَلِيًّا الأَزْدِيَّ، أَخْبَرَهُ أَنَّ ابْنَ عُمَرَ عَلَّمَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا اسْتَوَى عَلَى بَعِيرِهِ خَارِجًا إِلَى سَفَرٍ كَبَّرَ ثَلاَثًا ثُمَّ قَالَ ‏\"‏ ‏{‏ سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ * وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ ‏}‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا اللَّهُمَّ اطْوِ لَنَا الْبُعْدَ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ وَالْمَالِ ‏\"‏ ‏.‏ وَإِذَا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ ‏\"‏ آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ ‏\"‏ ‏.‏ وَكَانَ النَّبِيُّ صلى الله عليه وسلم وَجُيُوشُهُ إِذَا عَلَوُا الثَّنَايَا كَبَّرُوا وَإِذَا هَبَطُوا سَبَّحُوا فَوُضِعَتِ الصَّلاَةُ عَلَى ذَلِكَ ‏.‏",
+   "en": "Narrated Abdullah ibn Umar: When the Messenger of Allah (ﷺ) sat on his camel to go out on a journey, he said: \"Allah is Most Great\" three times. Then he said: \"Glory be to Him Who has made subservient to us, for we had not the strength for it, and to our Lord do we return. O Allah, we ask Thee in this journey of ours, uprightness, piety and such deeds as are pleasing to Thee. O Allah, make easy for us this journey of ours and make its length short for us. O Allah, Thou art the Companion in the journey, and the One Who looks after the family and property in our absence.\" When he returned, he said these words adding: \"Returning, repentant, serving and praising our Lord.\" The Prophet (ﷺ) and his armies said: \"Allah is Most Great\" when they went up to high ground; and when armies said: \"Allah is most Great\" when they went up to high ground; and when they descended, they said: \"Glory be to Allah.\" So the prayer was patterned on that",
+   "fr": "Rapporté par Abdullah ibn Umar رضي الله عنه : Quand le Messager d’Allah ﷺ montait sur son chameau pour partir en voyage, il disait : « Allah est le plus Grand » trois fois. Puis il disait : « Gloire à Celui qui nous a soumis cela, alors que nous n’en étions pas capables, et c’est vers notre Seigneur que nous retournerons. Ô Allah, nous Te demandons dans ce voyage la droiture, la piété et des actes qui Te plaisent. Ô Allah, facilite-nous ce voyage et rends-le court pour nous. Ô Allah, Tu es le Compagnon pendant le voyage, et Celui qui veille sur la famille et les biens en notre absence. » À son retour, il disait ces paroles en ajoutant : « Nous revenons repentants, en servant et en louant notre Seigneur. » Le Prophète ﷺ et ses compagnons disaient : « Allah est le plus Grand » quand ils montaient sur une hauteur ; et quand ils descendaient, ils disaient : « Gloire à Allah. » Ainsi la prière a été organisée de cette façon",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Sahih Muslim (1342)"
+    }
+   ],
+   "sujet": {
+    "fr": "Au départ d'un voyage",
+    "en": "Setting out on a journey"
+   },
+   "id": "voyage",
+   "categorie": "voyage",
+   "extrait": {
+    "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ * وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ",
+    "fr": "Soubḥânal-ladhî sakhkhara lanâ hâdhâ wamâ kounnâ lahou mouqrinîna wa'innâ ilâ rabbinâ lamounqaliboûn",
+    "en": "Subḥānal-ladhī sakhkhara lanā hādhā wamā kunnā lahu muqrinīna wa'innā ilā rabbinā lamunqalibūn"
+   }
+  },
+  {
+   "ref": "bukhari:6385",
+   "livre": "bukhari",
+   "numero": "6385",
+   "chapitre": 80,
+   "ar": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ـ رضى الله عنهما ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا قَفَلَ مِنْ غَزْوٍ أَوْ حَجٍّ أَوْ عُمْرَةٍ يُكَبِّرُ عَلَى كُلِّ شَرَفٍ مِنَ الأَرْضِ ثَلاَثَ تَكْبِيرَاتٍ، ثُمَّ يَقُولُ ‏ \"‏ لاَ إِلَهَ إِلاَّ اللَّهُ، وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ، عَابِدُونَ لِرَبِّنَا، حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الأَحْزَابَ وَحْدَهُ ‏\"‏‏.‏",
+   "en": "Narrated Ibn `Umar:Whenever Allah's Messenger (ﷺ) returned from a Ghazwa or Hajj or `Umra, he used to say, \"Allahu Akbar,\" three times; whenever he went up a high place, he used to say, \"La ilaha illal-lahu wahdahu la sharika lahu, lahu-l-mulk wa lahu-l-hamd, wa huwa'ala kulli Shai 'in qadir. Ayibuna ta'ibuna 'abiduna lirabbina hamidun. Sadaqa-l-lahu wa'dahu, wa nasara`Abdahu wa hazama-l-ahzaba wahdahu",
+   "fr": "Rapporté par Ibn `Umar : Chaque fois que le Messager d’Allah (ﷺ) revenait d’une expédition, du Hajj ou de la `Umra, il disait « Allahu Akbar » trois fois ; chaque fois qu’il montait sur une hauteur, il disait : « La ilaha illal-lahu wahdahu la sharika lahu, lahu-l-mulk wa lahu-l-hamd, wa huwa ‘ala kulli Shai’in qadir. Ayibuna ta'ibuna 'abiduna lirabbina hamidun. Sadaqa-l-lahu wa'dahu, wa nasara `Abdahu wa hazama-l-ahzaba wahdahu. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Au retour de voyage",
+    "en": "Returning from a journey"
+   },
+   "id": "retour",
+   "categorie": "voyage",
+   "extrait": {
+    "ar": "آيِبُونَ تَائِبُونَ، عَابِدُونَ لِرَبِّنَا، حَامِدُونَ",
+    "fr": "Âyiboûna tâ'iboûna ʿâbidoûna lirabbinâ ḥâmidoûn",
+    "en": "Āyibūna tā'ibūna ʿābidūna lirabbinā ḥāmidūn"
+   }
+  },
+  {
+   "ref": "bukhari:1032",
+   "livre": "bukhari",
+   "numero": "1032",
+   "chapitre": 15,
+   "ar": "حَدَّثَنَا مُحَمَّدٌ ـ هُوَ ابْنُ مُقَاتِلٍ أَبُو الْحَسَنِ الْمَرْوَزِيُّ ـ قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ، قَالَ أَخْبَرَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا رَأَى الْمَطَرَ قَالَ ‏ \"‏ صَيِّبًا نَافِعًا ‏\"‏‏.‏ تَابَعَهُ الْقَاسِمُ بْنُ يَحْيَى عَنْ عُبَيْدِ اللَّهِ‏.‏ وَرَوَاهُ الأَوْزَاعِيُّ وَعُقَيْلٌ عَنْ نَافِعٍ‏.‏",
+   "en": "Narrated Aisha:Whenever Allah's Messenger (ﷺ) saw the rain, he used to say, \"O Allah! Let it be a strong fruitful rain",
+   "fr": "Rapporté par Aisha : Chaque fois que le Messager d’Allah (ﷺ) voyait la pluie, il disait : « Ô Allah ! Fais que ce soit une pluie abondante et bénéfique. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Quand il pleut",
+    "en": "When it rains"
+   },
+   "id": "pluie",
+   "categorie": "nature",
+   "extrait": {
+    "ar": "صَيِّبًا نَافِعًا",
+    "fr": "Ṣayyiban nâfiʿâ",
+    "en": "Ṣayyiban nāfiʿā"
+   }
+  },
+  {
+   "ref": "abudawud:5097",
+   "livre": "abudawud",
+   "numero": "5097",
+   "chapitre": 43,
+   "ar": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ الْمَرْوَزِيُّ، وَسَلَمَةُ، - يَعْنِي ابْنَ شَبِيبٍ - قَالاَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، قَالَ حَدَّثَنِي ثَابِتُ بْنُ قَيْسٍ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ الرِّيحُ مِنْ رَوْحِ اللَّهِ ‏\"‏ ‏.‏ قَالَ سَلَمَةُ فَرَوْحُ اللَّهِ تَأْتِي بِالرَّحْمَةِ وَتَأْتِي بِالْعَذَابِ فَإِذَا رَأَيْتُمُوهَا فَلاَ تَسُبُّوهَا وَسَلُوا اللَّهَ خَيْرَهَا وَاسْتَعِيذُوا بِاللَّهِ مِنْ شَرِّهَا ‏\"‏ ‏.‏",
+   "en": "Narrated AbuHurayrah: I heard the Messenger of Allah (ﷺ) say: The wind comes from Allah's mercy. Salamah's version has: It is Allah's mercy; it (sometimes) brings blessing and (sometimes) brings punishment. So when you see it, do not revile it, but ask Allah for some of its good, and seek refuge in Allah from its evil",
+   "fr": "Rapporté par Abu Huraira رضي الله عنه : J’ai entendu le Messager d’Allah ﷺ dire : « Le vent vient de la miséricorde d’Allah. » Dans la version de Salamah : « C’est la miséricorde d’Allah ; parfois elle apporte la bénédiction, parfois le châtiment. Donc, quand vous la voyez, ne la blâmez pas, mais demandez à Allah d’en recevoir le bien et cherchez refuge auprès d’Allah contre son mal. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "Quand le vent souffle",
+    "en": "When the wind blows"
+   },
+   "id": "vent",
+   "categorie": "nature"
+  },
+  {
+   "ref": "tirmidhi:3451",
+   "livre": "tirmidhi",
+   "numero": "3451",
+   "chapitre": 48,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، حَدَّثَنَا سُلَيْمَانُ بْنُ سُفْيَانَ الْمَدَنِيُّ، حَدَّثَنِي بِلاَلُ بْنُ يَحْيَى بْنِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا رَأَى الْهِلاَلَ قَالَ ‏ \"‏ اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالإِيمَانِ وَالسَّلاَمَةِ وَالإِسْلاَمِ رَبِّي وَرَبُّكَ اللَّهُ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ ‏.‏",
+   "en": "Bilal bin Yahya bin Talhah bin `Ubaidullah narrated :from his father, from his grandfather Talhah bin `Ubaidullah that when the Prophet (ﷺ) would see a crescent moon, he would say: “O Allah, bring it over us with blessing and faith, and security and Islam. My Lord and your Lord is Allah (Allāhumma ahlilhu `alainā bil-yumni wal-Īmān, was-salāmati wal-Islām, rabbī wa rabbuk Allāh).”",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "En voyant le croissant de lune",
+    "en": "Seeing the new crescent"
+   },
+   "id": "croissant",
+   "categorie": "nature",
+   "extrait": {
+    "ar": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالإِيمَانِ وَالسَّلاَمَةِ وَالإِسْلاَمِ رَبِّي وَرَبُّكَ اللَّهُ",
+    "fr": "Allâhoumma ahlilhou ʿalaynâ bil-youmni wal-îmâni was-salâmati wal-islâmi rabbî warabboukal-lâh",
+    "en": "Allāhumma ahlilhu ʿalaynā bil-yumni wal-īmāni was-salāmati wal-islāmi rabbī warabbukal-lāh"
+   }
+  },
+  {
+   "ref": "abudawud:2357",
+   "livre": "abudawud",
+   "numero": "2357",
+   "chapitre": 14,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ يَحْيَى أَبُو مُحَمَّدٍ، حَدَّثَنَا عَلِيُّ بْنُ الْحَسَنِ، أَخْبَرَنِي الْحُسَيْنُ بْنُ وَاقِدٍ، حَدَّثَنَا مَرْوَانُ، - يَعْنِي ابْنَ سَالِمٍ - الْمُقَفَّعُ - قَالَ رَأَيْتُ ابْنَ عُمَرَ يَقْبِضُ عَلَى لِحْيَتِهِ فَيَقْطَعُ مَا زَادَ عَلَى الْكَفِّ وَقَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَفْطَرَ قَالَ ‏ \"‏ ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ ‏\"‏ ‏.‏",
+   "en": "Marwan ibn Salim al-Muqaffa' said: I saw Ibn Umar holding his beard with his hand and cutting what exceeded the handful of it. He (Ibn Umar) said that the Prophet (ﷺ) said when he broke his fast: Thirst has gone, the arteries are moist, and the reward is sure, if Allah wills",
+   "fr": "Marwan ibn Salim al-Muqaffa' a dit : J’ai vu Ibn Umar رضي الله عنه prendre sa barbe dans sa main et couper ce qui dépassait une poignée. Il (Ibn Umar) a dit que le Prophète ﷺ disait lorsqu’il rompait son jeûne : « La soif est partie, les veines sont humidifiées, et la récompense est assurée, si Allah le veut. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "En rompant le jeûne",
+    "en": "Breaking the fast"
+   },
+   "id": "iftar",
+   "categorie": "ramadan",
+   "extrait": {
+    "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+    "fr": "Dhahaba ẓ-ẓama'ou wabtallati l-ʿouroûqou wathabata l-adjrou in châ'al-lâh",
+    "en": "Dhahaba ẓ-ẓama'u wabtallati l-ʿurūqu wathabata l-ajru in shā'al-lāh"
+   }
+  },
+  {
+   "ref": "tirmidhi:3513",
+   "livre": "tirmidhi",
+   "numero": "3513",
+   "chapitre": 48,
+   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ كَهْمَسِ بْنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ عَائِشَةَ، قَالَتْ قُلْتُ يَا رَسُولَ اللَّهِ أَرَأَيْتَ إِنْ عَلِمْتُ أَىُّ لَيْلَةٍ لَيْلَةُ الْقَدْرِ مَا أَقُولُ فِيهَا قَالَ ‏ \"‏ قُولِي اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي ‏\"‏ ‏.‏ قَالَ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+   "en": "Aishah narrated:“I said: ‘O Messenger of Allah, what is your view if I know when the Night of Al-Qadr is, then what should I say in it?” He said: ‘Say: “O Allah, indeed You are Pardoning, [Generous,] You love pardon, so pardon me (Allāhumma innaka `Afuwwun [Karīmun], tuḥibbul-`afwa fa`fu `annī).’”",
+   "fr": "",
+   "degres": [
+    {
+     "name": "Ahmad Muhammad Shakir",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Bashar Awad Maarouf",
+     "grade": "Hasan Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "La Nuit du Destin",
+    "en": "The Night of Decree"
+   },
+   "id": "qadr",
+   "categorie": "ramadan",
+   "extrait": {
+    "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+    "fr": "Allâhoumma innaka ʿafouwwoun karîmoun touḥibbou l-ʿafwa faʿfou ʿannî",
+    "en": "Allāhumma innaka ʿafuwwun karīmun tuḥibbu l-ʿafwa faʿfu ʿannī"
+   }
+  }
+ ]
+}

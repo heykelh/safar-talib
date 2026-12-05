@@ -64,6 +64,15 @@ export default async function LayoutLangue({ children, params }: { children: Rea
               <Link href={chemin(lang, "/omra-hajj/")} className="hover:text-emeraude">
                 {textes(lang).pelTitre}
               </Link>
+              <Link href={chemin(lang, "/invocations/")} className="hover:text-emeraude">
+                {textes(lang).invTitre}
+              </Link>
+              <Link href={chemin(lang, "/sadaqa-jariya/")} className="hover:text-emeraude">
+                Sadaqa jariya
+              </Link>
+              <Link href={chemin(lang, "/medecine-prophetique/")} className="hover:text-emeraude">
+                {lang === "fr" ? "Médecine prophétique" : "Prophetic medicine"}
+              </Link>
               <Link href={chemin(lang, "/rappels/")} className="hover:text-emeraude">
                 {textes(lang).rapTitre}
               </Link>

@@ -44,6 +44,26 @@ LIVRES = [
 # La traduction française d'al-Muwatta' n'a pas la même numérotation que le texte arabe (1899 numéros
 # contre 1858) : elle est écartée, l'application affiche l'arabe et l'anglais.
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phonetique import phonetique_standard  # noqa: E402
+
+SIGNES = "[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]*"
+
+
+def sans_signes(texte: str) -> str:
+    return re.sub(SIGNES, "", texte)
+
+
+def trouver_arabe(texte: str, motif: str, depuis: int = 0) -> tuple[int, int] | None:
+    """Position du motif dans le texte en ignorant les signes (voyelles, shadda...) et les espaces du motif."""
+    lettres = [c for c in sans_signes(motif) if not c.isspace()]
+    if not lettres:
+        return None
+    modele = (SIGNES + r"[\s\u060C\u200F]*").join(re.escape(c) for c in lettres) + SIGNES
+    m = re.compile(modele).search(texte, depuis)
+    return (m.start(), m.end()) if m else None
+
+
 ARABE = re.compile("[\N{ARABIC LETTER ALEF}-\N{ARABIC LETTER YEH}]")
 
 
@@ -147,6 +167,19 @@ def main() -> int:
                     "degres": h_ar.get("grades") or textes[(livre, "eng")][num].get("grades") or [],
                     "sujet": ref["sujet"],
                 }
+                for cle in ("id", "categorie", "repetitions"):
+                    if cle in ref:
+                        entree[cle] = ref[cle]
+                if "extrait" in ref:
+                    debut = trouver_arabe(h_ar["text"], ref["extrait"]["debut"])
+                    verifier(debut is not None, f"thème {fichier.name} : {ref.get('id', ref['ref'])} début d'extrait introuvable")
+                    fin = trouver_arabe(h_ar["text"], ref["extrait"]["fin"], debut[0])
+                    for _ in range(ref["extrait"].get("finOccurrence", 1) - 1):
+                        fin = trouver_arabe(h_ar["text"], ref["extrait"]["fin"], fin[1]) if fin else None
+                    verifier(fin is not None, f"thème {fichier.name} : {ref.get('id', ref['ref'])} fin d'extrait introuvable")
+                    arabe = h_ar["text"][debut[0] : fin[1]].strip()
+                    verifier(len(arabe) < 900, f"thème {fichier.name} : {ref.get('id', ref['ref'])} extrait trop long")
+                    entree["extrait"] = {"ar": arabe, **phonetique_standard(arabe)}
                 verifier(bool(entree["ar"].strip() and entree["en"].strip()), f"thème {fichier.name} : {ref['ref']} sans texte")
                 for mot in ref.get("contient", []):
                     verifier(mot.lower() in entree["en"].lower(), f"thème {fichier.name} : {ref['ref']} ne contient pas « {mot} » (mauvais numéro ?)")

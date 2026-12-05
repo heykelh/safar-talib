@@ -1,0 +1,140 @@
+{
+ "id": "jariya",
+ "hadiths": [
+  {
+   "ref": "muslim:4223",
+   "livre": "muslim",
+   "numero": "4223",
+   "chapitre": 25,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، - يَعْنِي ابْنَ سَعِيدٍ - وَابْنُ حُجْرٍ قَالُوا حَدَّثَنَا إِسْمَاعِيلُ، - هُوَ ابْنُ جَعْفَرٍ - عَنِ الْعَلاَءِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ إِلاَّ مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ ‏\"‏ ‏.‏",
+   "en": "Abu Huraira (Allah be pleased with him) reported Allah's Messenger (ﷺ) as saying:When a man dies, his acts come to an end, but three, recurring charity, or knowledge (by which people) benefit, or a pious son, who prays for him (for the deceased)",
+   "fr": "Rapporté par Abu Huraira رضي الله عنه : Le Messager d’Allah ﷺ a dit : « Quand une personne meurt, ses actions s’arrêtent, sauf pour trois choses : une aumône continue, un savoir dont les gens profitent, ou un enfant pieux qui prie pour lui (le défunt). »",
+   "degres": [],
+   "sujet": {
+    "fr": "Trois choses qui continuent après la mort",
+    "en": "Three things that continue after death"
+   },
+   "id": "trois-actes"
+  },
+  {
+   "ref": "ibnmajah:242",
+   "livre": "ibnmajah",
+   "numero": "242",
+   "chapitre": 0,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ وَهْبِ بْنِ عَطِيَّةَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا مَرْزُوقُ بْنُ أَبِي الْهُذَيْلِ، حَدَّثَنِي الزُّهْرِيُّ، حَدَّثَنِي أَبُو عَبْدِ اللَّهِ الأَغَرُّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِمَّا يَلْحَقُ الْمُؤْمِنَ مِنْ عَمَلِهِ وَحَسَنَاتِهِ بَعْدَ مَوْتِهِ عِلْمًا عَلَّمَهُ وَنَشَرَهُ وَوَلَدًا صَالِحًا تَرَكَهُ وَمُصْحَفًا وَرَّثَهُ أَوْ مَسْجِدًا بَنَاهُ أَوْ بَيْتًا لاِبْنِ السَّبِيلِ بَنَاهُ أَوْ نَهْرًا أَجْرَاهُ أَوْ صَدَقَةً أَخْرَجَهَا مِنْ مَالِهِ فِي صِحَّتِهِ وَحَيَاتِهِ يَلْحَقُهُ مِنْ بَعْدِ مَوْتِهِ ‏\"‏ ‏.‏",
+   "en": "It was narrated that Abu Hurairah said:\"The Messenger of Allah said: 'The rewards of the good deeds that will reach a believer after his death are: Knowledge which he taught and spread; a righteous son whom he leaves behind; a copy of the Qur'an that he leaves as a legacy; a mosque that he built; a house that he built for wayfarers; a canal that he dug; or charity that he gave during his lifetime when he was in good health. These deeds will reach him after his death",
+   "fr": "Rapporté par Abu Hurairah : Le Messager d’Allah ﷺ a dit : « Les récompenses des bonnes actions qui atteignent un croyant après sa mort sont : le savoir qu’il a enseigné et transmis, un fils pieux qu’il laisse derrière lui, un exemplaire du Coran qu’il lègue, une mosquée qu’il a construite, une maison qu’il a bâtie pour les voyageurs, un canal qu’il a creusé, ou une aumône qu’il a donnée de son vivant alors qu’il était en bonne santé. Ces actions continueront à lui profiter après sa mort. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Fouad Abd al-Baqi",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "Ce qui atteint le croyant après sa mort",
+    "en": "What reaches the believer after death"
+   },
+   "id": "sept-actes"
+  },
+  {
+   "ref": "abudawud:1681",
+   "livre": "abudawud",
+   "numero": "1681",
+   "chapitre": 9,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، أَخْبَرَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ رَجُلٍ، عَنْ سَعْدِ بْنِ عُبَادَةَ، أَنَّهُ قَالَ يَا رَسُولَ اللَّهِ إِنَّ أُمَّ سَعْدٍ مَاتَتْ فَأَىُّ الصَّدَقَةِ أَفْضَلُ قَالَ ‏ \"‏ الْمَاءُ ‏\"‏ ‏.‏ قَالَ فَحَفَرَ بِئْرًا وَقَالَ هَذِهِ لأُمِّ سَعْدٍ ‏.‏",
+   "en": "Narrated Sa'd ibn Ubadah: Sa'd asked: Messenger of Allah, Umm Sa'd has died; what form of sadaqah is best? He replied: Water (is best). He dug a well and said: It is for Umm Sa'd",
+   "fr": "Rapporté par Sa’d ibn Ubadah رضي الله عنه : Sa’d a demandé : « Messager d’Allah, Umm Sa’d est décédée ; quelle forme d’aumône est la meilleure ? » Il a répondu : « L’eau (est la meilleure). » Il a alors creusé un puits et a dit : « C’est pour Umm Sa’d. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Daif"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "La meilleure aumône : l'eau",
+    "en": "The best charity: water"
+   },
+   "id": "eau"
+  },
+  {
+   "ref": "bukhari:2363",
+   "livre": "bukhari",
+   "numero": "2363",
+   "chapitre": 42,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، أَخْبَرَنَا مَالِكٌ، عَنْ سُمَىٍّ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ بَيْنَا رَجُلٌ يَمْشِي فَاشْتَدَّ عَلَيْهِ الْعَطَشُ، فَنَزَلَ بِئْرًا فَشَرِبَ مِنْهَا، ثُمَّ خَرَجَ فَإِذَا هُوَ بِكَلْبٍ يَلْهَثُ، يَأْكُلُ الثَّرَى مِنَ الْعَطَشِ، فَقَالَ لَقَدْ بَلَغَ هَذَا مِثْلُ الَّذِي بَلَغَ بِي فَمَلأَ خُفَّهُ ثُمَّ أَمْسَكَهُ بِفِيهِ، ثُمَّ رَقِيَ، فَسَقَى الْكَلْبَ فَشَكَرَ اللَّهُ لَهُ، فَغَفَرَ لَهُ ‏\"‏‏.‏ قَالُوا يَا رَسُولَ اللَّهِ، وَإِنَّ لَنَا فِي الْبَهَائِمِ أَجْرًا قَالَ ‏\"‏ فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ ‏\"‏‏.‏ تَابَعَهُ حَمَّادُ بْنُ سَلَمَةَ وَالرَّبِيعُ بْنُ مُسْلِمٍ عَنْ مُحَمَّدِ بْنِ زِيَادٍ‏.‏",
+   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"While a man was walking he felt thirsty and went down a well and drank water from it. On coming out of it, he saw a dog panting and eating mud because of excessive thirst. The man said, 'This (dog) is suffering from the same problem as that of mine. So he (went down the well), filled his shoe with water, caught hold of it with his teeth and climbed up and watered the dog. Allah thanked him for his (good) deed and forgave him.\" The people asked, \"O Allah's Messenger (ﷺ)! Is there a reward for us in serving (the) animals?\" He replied, \"Yes, there is a reward for serving any animate",
+   "fr": "Rapporté par Abu Huraira : Le Messager d’Allah (ﷺ) a dit : « Alors qu’un homme marchait, il a eu soif et est descendu dans un puits pour boire de l’eau. En remontant, il a vu un chien haletant qui mangeait de la terre à cause de la soif. L’homme s’est dit : ‘Ce chien souffre comme moi de la soif.’ Il est donc redescendu dans le puits, a rempli sa chaussure d’eau, l’a tenue avec ses dents, est remonté et a donné de l’eau au chien. Allah l’a remercié pour cette bonne action et lui a pardonné. » Les gens ont demandé : « Ô Messager d’Allah (ﷺ) ! Y a-t-il une récompense pour nous si nous aidons les animaux ? » Il a répondu : « Oui, il y a une récompense pour toute créature vivante. »",
+   "degres": [],
+   "sujet": {
+    "fr": "L'homme qui donna à boire à un chien",
+    "en": "The man who gave water to a dog"
+   },
+   "id": "chien"
+  },
+  {
+   "ref": "bukhari:2320",
+   "livre": "bukhari",
+   "numero": "2320",
+   "chapitre": 41,
+   "ar": "حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو عَوَانَةَ، ح وَحَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ الْمُبَارَكِ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا، أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ، إِلاَّ كَانَ لَهُ بِهِ صَدَقَةٌ ‏\"‏‏.‏ وَقَالَ لَنَا مُسْلِمٌ حَدَّثَنَا أَبَانُ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَنَسٌ، عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
+   "en": "Narrated Anas bin Malik:Allah's Messenger (ﷺ) said, \"There is none amongst the Muslims who plants a tree or sows seeds, and then a bird, or a person or an animal eats from it, but is regarded as a charitable gift for him",
+   "fr": "Rapporté par Anas bin Malik : Le Messager d’Allah (ﷺ) a dit : « Aucun musulman ne plante un arbre ou ne sème des graines, et qu’un oiseau, une personne ou un animal en mange, sans que cela ne soit compté pour lui comme une aumône. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Planter un arbre",
+    "en": "Planting a tree"
+   },
+   "id": "arbre"
+  },
+  {
+   "ref": "bukhari:450",
+   "livre": "bukhari",
+   "numero": "450",
+   "chapitre": 8,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ سُلَيْمَانَ، حَدَّثَنِي ابْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو، أَنَّ بُكَيْرًا، حَدَّثَهُ أَنَّ عَاصِمَ بْنَ عُمَرَ بْنِ قَتَادَةَ حَدَّثَهُ أَنَّهُ، سَمِعَ عُبَيْدَ اللَّهِ الْخَوْلاَنِيَّ، أَنَّهُ سَمِعَ عُثْمَانَ بْنَ عَفَّانَ، يَقُولُ عِنْدَ قَوْلِ النَّاسِ فِيهِ حِينَ بَنَى مَسْجِدَ الرَّسُولِ صلى الله عليه وسلم إِنَّكُمْ أَكْثَرْتُمْ، وَإِنِّي سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ بَنَى مَسْجِدًا ـ قَالَ بُكَيْرٌ حَسِبْتُ أَنَّهُ قَالَ ـ يَبْتَغِي بِهِ وَجْهَ اللَّهِ، بَنَى اللَّهُ لَهُ مِثْلَهُ فِي الْجَنَّةِ ‏\"‏‏.‏",
+   "en": "Narrated 'Ubaidullah Al-Khaulani:I heard `Uthman bin `Affan saying, when people argued too much about his intention to reconstruct the mosque of Allah's Messenger (ﷺ), \"You have talked too much. I heard the Prophet (ﷺ) saying, 'Whoever built a mosque, (Bukair thought that `Asim, another sub-narrator, added, \"Intending Allah's Pleasure\"), Allah would build for him a similar place in Paradise",
+   "fr": "Rapporté par 'Ubaidullah Al-Khaulani : J'ai entendu 'Uthman bin 'Affan dire, alors que les gens discutaient beaucoup au sujet de son intention de reconstruire la mosquée du Messager d'Allah (ﷺ) : « Vous avez trop parlé. J'ai entendu le Prophète (ﷺ) dire : Celui qui construit une mosquée (Bukair pense que 'Asim, un autre rapporteur, a ajouté : dans l'intention de plaire à Allah), Allah lui construira une maison semblable au Paradis. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Construire une mosquée",
+    "en": "Building a mosque"
+   },
+   "id": "mosquee"
+  },
+  {
+   "ref": "bukhari:1410",
+   "livre": "bukhari",
+   "numero": "1410",
+   "chapitre": 24,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُنِيرٍ، سَمِعَ أَبَا النَّضْرِ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ ـ هُوَ ابْنُ عَبْدِ اللَّهِ بْنِ دِينَارٍ ـ عَنْ أَبِيهِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ تَصَدَّقَ بِعَدْلِ تَمْرَةٍ مِنْ كَسْبٍ طَيِّبٍ ـ وَلاَ يَقْبَلُ اللَّهُ إِلاَّ الطَّيِّبَ ـ وَإِنَّ اللَّهَ يَتَقَبَّلُهَا بِيَمِينِهِ، ثُمَّ يُرَبِّيهَا لِصَاحِبِهِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ حَتَّى تَكُونَ مِثْلَ الْجَبَلِ ‏\"‏‏.‏ تَابَعَهُ سُلَيْمَانُ عَنِ ابْنِ دِينَارٍ‏.‏ وَقَالَ وَرْقَاءُ عَنِ ابْنِ دِينَارٍ، عَنْ سَعِيدِ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَرَوَاهُ مُسْلِمُ بْنُ أَبِي مَرْيَمَ وَزَيْدُ بْنُ أَسْلَمَ وَسُهَيْلٌ عَنْ أَبِي صَالِحٍ عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏",
+   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"If one gives in charity what equals one date-fruit from the honestly earned money and Allah accepts only the honestly earned money --Allah takes it in His right (hand) and then enlarges its reward for that person (who has given it), as anyone of you brings up his baby horse, so much so that it becomes as big as a mountain",
+   "fr": "Rapporté par Abu Huraira : Le Messager d’Allah (ﷺ) a dit : « Si quelqu’un fait l’aumône ne serait-ce que d’une datte provenant d’un gain licite – et Allah n’accepte que ce qui est licite – Allah la prend dans Sa main droite et fait grandir sa récompense pour cette personne, comme l’un de vous élève son poulain, jusqu’à ce qu’elle devienne aussi grosse qu’une montagne. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Même la valeur d'une datte",
+    "en": "Even the value of a date"
+   },
+   "id": "datte"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "id": "medecine",
+ "hadiths": [
+  {
+   "ref": "bukhari:5678",
+   "livre": "bukhari",
+   "numero": "5678",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو أَحْمَدَ الزُّبَيْرِيُّ، حَدَّثَنَا عُمَرُ بْنُ سَعِيدِ بْنِ أَبِي حُسَيْنٍ، قَالَ حَدَّثَنِي عَطَاءُ بْنُ أَبِي رَبَاحٍ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً ‏\"‏‏.‏",
+   "en": "Narrated Abu Huraira:The Prophet (ﷺ) said, \"There is no disease that Allah has created, except that He also has created its treatment",
+   "fr": "Rapporté par Abu Huraira : Le Prophète (ﷺ) a dit : « Il n’y a pas de maladie qu’Allah ait créée sans qu’Il ait aussi créé son remède. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Pour chaque maladie, un remède",
+    "en": "For every disease, a treatment"
+   },
+   "id": "remede",
+   "categorie": "principes"
+  },
+  {
+   "ref": "bukhari:5680",
+   "livre": "bukhari",
+   "numero": "5680",
+   "chapitre": 76,
+   "ar": "حَدَّثَنِي الْحُسَيْنُ، حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا مَرْوَانُ بْنُ شُجَاعٍ، حَدَّثَنَا سَالِمٌ الأَفْطَسُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ ـ رضى الله عنهما ـ قَالَ ‏ \"‏ الشِّفَاءُ فِي ثَلاَثَةٍ شَرْبَةِ عَسَلٍ، وَشَرْطَةِ مِحْجَمٍ، وَكَيَّةِ نَارٍ، وَأَنْهَى أُمَّتِي عَنِ الْكَىِّ ‏\"‏‏.‏ رَفَعَ الْحَدِيثَ وَرَوَاهُ الْقُمِّيُّ عَنْ لَيْثٍ عَنْ مُجَاهِدٍ عَنِ ابْنِ عَبَّاسٍ عَنِ النَّبِيِّ صلى الله عليه وسلم فِي الْعَسَلِ وَالْحَجْمِ‏.‏",
+   "en": "Narrated Ibn `Abbas:(The Prophet (ﷺ) said), \"Healing is in three things: A gulp of honey, cupping, and branding with fire (cauterizing).\" But I forbid my followers to use (cauterization) branding with fire",
+   "fr": "Rapporté par Ibn `Abbas : Le Prophète (ﷺ) a dit : « La guérison se trouve dans trois choses : une gorgée de miel, la saignée (cupping) et la cautérisation par le feu. » Mais j’interdis à mes compagnons d’utiliser la cautérisation par le feu",
+   "degres": [],
+   "sujet": {
+    "fr": "La guérison dans trois choses",
+    "en": "Healing in three things"
+   },
+   "id": "trois",
+   "categorie": "principes"
+  },
+  {
+   "ref": "bukhari:5684",
+   "livre": "bukhari",
+   "numero": "5684",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا عَيَّاشُ بْنُ الْوَلِيدِ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَجُلاً، أَتَى النَّبِيَّ صلى الله عليه وسلم فَقَالَ أَخِي يَشْتَكِي بَطْنَهُ‏.‏ فَقَالَ ‏\"‏ اسْقِهِ عَسَلاً ‏\"‏‏.‏ ثُمَّ أَتَى الثَّانِيَةَ فَقَالَ ‏\"‏ اسْقِهِ عَسَلاً ‏\"‏‏.‏ ثُمَّ أَتَاهُ فَقَالَ فَعَلْتُ‏.‏ فَقَالَ ‏\"‏ صَدَقَ اللَّهُ، وَكَذَبَ بَطْنُ أَخِيكَ، اسْقِهِ عَسَلاً ‏\"‏‏.‏ فَسَقَاهُ فَبَرَأَ‏.‏",
+   "en": "Narrated Abu Sa`id Al-Khudri:A man came to the Prophet (ﷺ) and said, \"My brother has some Abdominal trouble.\" The Prophet (ﷺ) said to him \"Let him drink honey.\" The man came for the second time and the Prophet (ﷺ) said to him, 'Let him drink honey.\" He came for the third time and the Prophet (ﷺ) said, \"Let him drink honey.\" He returned again and said, \"I have done that ' The Prophet (ﷺ) then said, \"Allah has said the truth, but your brother's `Abdomen has told a lie. Let him drink honey.\" So he made him drink honey and he was cured",
+   "fr": "Rapporté par Abu Sa`id Al-Khudri : Un homme est venu voir le Prophète (ﷺ) et a dit : « Mon frère a des douleurs au ventre. » Le Prophète (ﷺ) lui a dit : « Qu’il boive du miel. » L’homme est revenu une deuxième fois et le Prophète (ﷺ) lui a dit : « Qu’il boive du miel. » Il est revenu une troisième fois et le Prophète (ﷺ) lui a dit : « Qu’il boive du miel. » L’homme est revenu encore et a dit : « Je l’ai déjà fait. » Le Prophète (ﷺ) a alors dit : « Allah a dit la vérité, mais le ventre de ton frère a menti. Qu’il boive du miel. » Il lui a donc fait boire du miel et il a été guéri",
+   "degres": [],
+   "sujet": {
+    "fr": "Le miel et les maux de ventre",
+    "en": "Honey and stomach trouble"
+   },
+   "id": "miel",
+   "categorie": "miel"
+  },
+  {
+   "ref": "bukhari:5688",
+   "livre": "bukhari",
+   "numero": "5688",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، قَالَ أَخْبَرَنِي أَبُو سَلَمَةَ، وَسَعِيدُ بْنُ الْمُسَيَّبِ، أَنَّ أَبَا هُرَيْرَةَ، أَخْبَرَهُمَا أَنَّهُ، سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ فِي الْحَبَّةِ السَّوْدَاءِ شِفَاءٌ مِنْ كُلِّ دَاءٍ إِلاَّ السَّامَ ‏\"‏‏.‏ قَالَ ابْنُ شِهَابٍ وَالسَّامُ الْمَوْتُ، وَالْحَبَّةُ السَّوْدَاءُ الشُّونِيزُ‏.‏",
+   "en": "Narrated Abu Huraira:I heard Allah's Messenger (ﷺ) saying, \"There is healing in black cumin for all diseases except death",
+   "fr": "Rapporté par Abu Huraira : J’ai entendu le Messager d’Allah (ﷺ) dire : « Il y a un remède dans le cumin noir pour toutes les maladies sauf la mort. »",
+   "degres": [],
+   "sujet": {
+    "fr": "La nigelle (graine noire)",
+    "en": "Black seed (nigella)"
+   },
+   "id": "habba",
+   "categorie": "nigelle"
+  },
+  {
+   "ref": "bukhari:5689",
+   "livre": "bukhari",
+   "numero": "5689",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا حِبَّانُ بْنُ مُوسَى، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا يُونُسُ بْنُ يَزِيدَ، عَنْ عُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّهَا كَانَتْ تَأْمُرُ بِالتَّلْبِينِ لِلْمَرِيضِ وَلِلْمَحْزُونِ عَلَى الْهَالِكِ، وَكَانَتْ تَقُولُ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِنَّ التَّلْبِينَةَ تُجِمُّ فُؤَادَ الْمَرِيضِ، وَتَذْهَبُ بِبَعْضِ الْحُزْنِ ‏\"‏‏.‏",
+   "en": "Narrated 'Urwa:Aisha used to recommend at-Talbina for the sick and for such a person as grieved over a dead person. She used to say, \"I heard Allah's Messenger (ﷺ) saying, 'at-Talbina gives rest to the heart of the patient and makes it active and relieves some of his sorrow and grief",
+   "fr": "Rapporté par 'Urwa : Aisha recommandait l’at-Talbina pour les malades et pour ceux qui étaient tristes après la perte d’un proche. Elle disait : « J’ai entendu le Messager d’Allah (ﷺ) dire : at-Talbina apaise le cœur du malade, lui redonne de l’énergie et soulage une partie de sa tristesse et de son chagrin. »",
+   "degres": [],
+   "sujet": {
+    "fr": "La talbina (bouillie d'orge)",
+    "en": "Talbina (barley porridge)"
+   },
+   "id": "talbina",
+   "categorie": "talbina"
+  },
+  {
+   "ref": "bukhari:5445",
+   "livre": "bukhari",
+   "numero": "5445",
+   "chapitre": 70,
+   "ar": "حَدَّثَنَا جُمْعَةُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا مَرْوَانُ، أَخْبَرَنَا هَاشِمُ بْنُ هَاشِمٍ، أَخْبَرَنَا عَامِرُ بْنُ سَعْدٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ تَصَبَّحَ كُلَّ يَوْمٍ سَبْعَ تَمَرَاتٍ عَجْوَةً لَمْ يَضُرُّهُ فِي ذَلِكَ الْيَوْمِ سُمٌّ وَلاَ سِحْرٌ ‏\"‏‏.‏",
+   "en": "Narrated Sa`d:Allah's Messenger (ﷺ) said, \"He who eats seven 'Ajwa dates every morning, will not be affected by poison or magic on the day he eats them",
+   "fr": "Rapporté par Sa`d : Le Messager d’Allah (ﷺ) a dit : « Celui qui mange sept dattes ‘Ajwa chaque matin ne sera pas touché par le poison ou la magie le jour où il les mange. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Les dattes 'ajwa",
+    "en": "'Ajwa dates"
+   },
+   "id": "ajwa",
+   "categorie": "dattes"
+  },
+  {
+   "ref": "ibnmajah:3319",
+   "livre": "ibnmajah",
+   "numero": "3319",
+   "chapitre": 29,
+   "ar": "حَدَّثَنَا الْحُسَيْنُ بْنُ مَهْدِيٍّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، عَنْ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اِئْتَدِمُوا بِالزَّيْتِ وَادَّهِنُوا بِهِ فَإِنَّهُ مِنْ شَجَرَةٍ مُبَارَكَةٍ ‏\"‏ ‏.‏",
+   "en": "It was narrated from ‘Umar that the Messenger of Allah (ﷺ) said:‘Season (your food) with olive oil and anoint yourselves with it, for it comes from a blessed tree.”",
+   "fr": "Rapporté par ‘Umar : Le Messager d'Allah ﷺ a dit : \"Assaisonnez vos plats avec de l'huile d'olive et enduisez-vous-en, car elle provient d'un arbre béni",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Fouad Abd al-Baqi",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Sahih"
+    }
+   ],
+   "sujet": {
+    "fr": "L'huile d'olive",
+    "en": "Olive oil"
+   },
+   "id": "olive",
+   "categorie": "olive"
+  },
+  {
+   "ref": "bukhari:5692",
+   "livre": "bukhari",
+   "numero": "5692",
+   "chapitre": 0,
+   "ar": "حَدَّثَنَا صَدَقَةُ بْنُ الْفَضْلِ، أَخْبَرَنَا ابْنُ عُيَيْنَةَ، قَالَ سَمِعْتُ الزُّهْرِيَّ، عَنْ عُبَيْدِ اللَّهِ، عَنْ أُمِّ قَيْسٍ بِنْتِ مِحْصَنٍ، قَالَتْ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ عَلَيْكُمْ بِهَذَا الْعُودِ الْهِنْدِيِّ، فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ‏.‏ يُسْتَعَطُ بِهِ مِنَ الْعُذْرَةِ، وَيُلَدُّ بِهِ مِنْ ذَاتِ الْجَنْبِ ‏\"‏‏.‏ وَدَخَلْتُ عَلَى النَّبِيِّ صلى الله عليه وسلم بِابْنٍ لِي لَمْ يَأْكُلِ الطَّعَامَ فَبَالَ عَلَيْهِ، فَدَعَا بِمَاءٍ فَرَشَّ عَلَيْهِ‏.‏",
+   "en": "Narrated Um Qais bint Mihsan:I heard the Prophet (ﷺ) saying, \"Treat with the Indian incense, for it has healing for seven diseases; it is to be sniffed by one having throat trouble, and to be put into one side of the mouth of one suffering from pleurisy.\" Once I went to Allah's Messenger (ﷺ) with a son of mine who would not eat any food, and the boy passed urine on him whereupon he asked for some water and sprinkled it over the place of urine",
+   "fr": "Rapporté par Um Qais bint Mihsan : J’ai entendu le Prophète (ﷺ) dire : « Soignez-vous avec l’encens indien, car il guérit sept maladies. On l’inhale en cas de mal de gorge, et on le place d’un côté de la bouche pour la pleurésie. » Un jour, je suis allée chez le Messager d’Allah (ﷺ) avec mon fils qui ne mangeait rien, et il a uriné sur lui. Le Prophète (ﷺ) a alors demandé de l’eau et en a versé sur l’endroit où il y avait de l’urine",
+   "degres": [],
+   "sujet": {
+    "fr": "Le costus (al-qust al-hindi)",
+    "en": "Costus (al-qust al-hindi)"
+   },
+   "id": "qust",
+   "categorie": "costus"
+  },
+  {
+   "ref": "ibnmajah:3457",
+   "livre": "ibnmajah",
+   "numero": "3457",
+   "chapitre": 31,
+   "ar": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ يُوسُفَ بْنِ سَرْجٍ الْفِرْيَابِيُّ، حَدَّثَنَا عَمْرُو بْنُ بَكْرٍ السَّكْسَكِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ أَبِي عَبْلَةَ، قَالَ سَمِعْتُ أَبَا أُبَىٍّ ابْنَ أُمِّ حَرَامٍ، وَكَانَ، قَدْ صَلَّى مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الْقِبْلَتَيْنِ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏\"‏ عَلَيْكُمْ بِالسَّنَى وَالسَّنُّوتِ فَإِنَّ فِيهِمَا شِفَاءً مِنْ كُلِّ دَاءٍ إِلاَّ السَّامَ ‏.‏ قِيلَ يَا رَسُولَ اللَّهِ وَمَا السَّامُ قَالَ ‏\"‏ الْمَوْتُ ‏\"‏ ‏.‏ قَالَ عَمْرٌو قَالَ ابْنُ أَبِي عَبْلَةَ السَّنُّوتُ الشِّبِتُّ ‏.‏ وَقَالَ آخَرُونَ بَلْ هُوَ الْعَسَلُ الَّذِي يَكُونُ فِي زِقَاقِ السَّمْنِ وَهُوَ قَوْلُ الشَّاعِرِ هُمُ السَّمْنُ بِالسَّنُّوتِ لاَ أَلْسَ فِيهِمُ وَهُمْ يَمْنَعُونَ جَارَهُمْ أَنْ يُقَرَّدَا",
+   "en": "Ibrahim bin Abu ‘Ablah said:“I heard Abu Ubayy bin Umm Haram, who had prayed with the Messenger of Allah (ﷺ) facing both the Qiblah, saying: ‘I heard the Messenger of Allah (ﷺ) say: “You should use senna and the Sannut, for in them there is healing for every disease, except the Sam.” It was said: “O Messenger of Allah, what is the Sam?” He said: “Death.” (One of the narrators) ‘Amr said: “Ibn Abu ‘Ablah said: the ‘Sannut is dill.” Others said: “Rather, it is honey that is kept in a skin (i.e., receptacle) used for ghee.”",
+   "fr": "Rapporté par Ibrahim bin Abu ‘Ablah : J’ai entendu Abu Ubayy bin Umm Haram, qui avait prié avec le Messager d’Allah (ﷺ) en direction des deux Qiblah, dire : « J’ai entendu le Messager d’Allah (ﷺ) dire : “Utilisez le séné et le sannut, car ils sont un remède pour toute maladie, sauf le Sam.” On demanda : “Ô Messager d’Allah, qu’est-ce que le Sam ?” Il répondit : “La mort.” (Un des rapporteurs) ‘Amr a dit : « Ibn Abu ‘Ablah a dit : le ‘sannut’ est de l’aneth. » D’autres ont dit : « C’est plutôt du miel conservé dans une outre utilisée pour le beurre clarifié. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Fouad Abd al-Baqi",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "Le séné (sana)",
+    "en": "Senna (sana)"
+   },
+   "id": "sana",
+   "categorie": "sene"
+  },
+  {
+   "ref": "bukhari:5708",
+   "livre": "bukhari",
+   "numero": "5708",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ الْمَلِكِ، سَمِعْتُ عَمْرَو بْنَ حُرَيْثٍ، قَالَ سَمِعْتُ سَعِيدَ بْنَ زَيْدٍ، قَالَ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الْكَمْأَةُ مِنَ الْمَنِّ، وَمَاؤُهَا شِفَاءٌ لِلْعَيْنِ ‏\"‏‏.‏ قَالَ شُعْبَةُ وَأَخْبَرَنِي الْحَكَمُ بْنُ عُتَيْبَةَ عَنِ الْحَسَنِ الْعُرَنِيِّ عَنْ عَمْرِو بْنِ حُرَيْثٍ عَنْ سَعِيدِ بْنِ زَيْدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ قَالَ شُعْبَةُ لَمَّا حَدَّثَنِي بِهِ الْحَكَمُ لَمْ أُنْكِرْهُ مِنْ حَدِيثِ عَبْدِ الْمَلِكِ‏.‏",
+   "en": "Narrated Sa`id bin Zaid:I heard the Prophet (ﷺ) saying, \"Truffles are like Manna (i.e. they grow naturally without man's care) and their water heals eye diseases",
+   "fr": "Rapporté par Sa`id bin Zaid : J’ai entendu le Prophète (ﷺ) dire : « Les truffes sont comme la manne (elles poussent naturellement sans intervention humaine) et leur eau soigne les maladies des yeux. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Les truffes du désert",
+    "en": "Desert truffles"
+   },
+   "id": "kamaa",
+   "categorie": "truffes"
+  },
+  {
+   "ref": "ibnmajah:3062",
+   "livre": "ibnmajah",
+   "numero": "3062",
+   "chapitre": 25,
+   "ar": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ الْمُؤَمَّلِ إِنَّهُ سَمِعَ أَبَا الزُّبَيْرِ، يَقُولُ سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ ‏\"‏ ‏.‏",
+   "en": "It was narrated that Jabir bin ‘Abdullah said:“I heard the Messenger of Allah (ﷺ) say: ‘The water of Zamzam is for whatever it is drunk for.’”",
+   "fr": "Rapporté par Jabir bin ‘Abdullah : J’ai entendu le Messager d’Allah (ﷺ) dire : “L’eau de Zamzam sert à ce pour quoi on la boit.”",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Muhammad Fouad Abd al-Baqi",
+     "grade": "Sahih"
+    },
+    {
+     "name": "Shuaib Al Arnaut",
+     "grade": "Daif"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Daif"
+    }
+   ],
+   "sujet": {
+    "fr": "L'eau de Zamzam",
+    "en": "Zamzam water"
+   },
+   "id": "zamzam",
+   "categorie": "zamzam"
+  },
+  {
+   "ref": "bukhari:887",
+   "livre": "bukhari",
+   "numero": "887",
+   "chapitre": 11,
+   "ar": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قَالَ أَخْبَرَنَا مَالِكٌ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي ـ أَوْ عَلَى النَّاسِ ـ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ ‏\"‏‏.‏",
+   "en": "Narrated Abu Huraira:Allah's Messenger (ﷺ) said, \"If I had not found it hard for my followers or the people, I would have ordered them to clean their teeth with Siwak for every prayer",
+   "fr": "Rapporté par Abu Huraira : Le Messager d’Allah (ﷺ) a dit : « Si cela n’avait pas été difficile pour mes fidèles ou pour les gens, je leur aurais ordonné de se nettoyer les dents avec le siwak avant chaque prière. »",
+   "degres": [],
+   "sujet": {
+    "fr": "Le siwak",
+    "en": "The siwak"
+   },
+   "id": "siwak",
+   "categorie": "siwak"
+  },
+  {
+   "ref": "bukhari:5736",
+   "livre": "bukhari",
+   "numero": "5736",
+   "chapitre": 76,
+   "ar": "حَدَّثَنِي مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا غُنْدَرٌ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بِشْرٍ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ـ رضى الله عنه ـ أَنَّ نَاسًا مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم أَتَوْا عَلَى حَىٍّ مِنْ أَحْيَاءِ الْعَرَبِ فَلَمْ يَقْرُوهُمْ، فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ لُدِغَ سَيِّدُ أُولَئِكَ فَقَالُوا هَلْ مَعَكُمْ مِنْ دَوَاءٍ أَوْ رَاقٍ فَقَالُوا إِنَّكُمْ لَمْ تَقْرُونَا، وَلاَ نَفْعَلُ حَتَّى تَجْعَلُوا لَنَا جُعْلاً‏.‏ فَجَعَلُوا لَهُمْ قَطِيعًا مِنَ الشَّاءِ، فَجَعَلَ يَقْرَأُ بِأُمِّ الْقُرْآنِ، وَيَجْمَعُ بُزَاقَهُ، وَيَتْفِلُ، فَبَرَأَ، فَأَتَوْا بِالشَّاءِ، فَقَالُوا لاَ نَأْخُذُهُ حَتَّى نَسْأَلَ النَّبِيَّ صلى الله عليه وسلم فَسَأَلُوهُ فَضَحِكَ وَقَالَ ‏ \"‏ وَمَا أَدْرَاكَ أَنَّهَا رُقْيَةٌ، خُذُوهَا، وَاضْرِبُوا لِي بِسَهْمٍ ‏\"‏‏.‏",
+   "en": "Narrated Abu Sa`id Al-Khudri:Some of the companions of the Prophet (ﷺ) came across a tribe amongst the tribes of the Arabs, and that tribe did not entertain them. While they were in that state, the chief of that tribe was bitten by a snake (or stung by a scorpion). They said, (to the companions of the Prophet (ﷺ) ), \"Have you got any medicine with you or anybody who can treat with Ruqya?\" The Prophet's companions said, \"You refuse to entertain us, so we will not treat (your chief) unless you pay us for it.\" So they agreed to pay them a flock of sheep. One of them (the Prophet's companions) started reciting Surat-al-Fatiha and gathering his saliva and spitting it (at the snake-bite). The patient got cured and his people presented the sheep to them, but they said, \"We will not take it unless we ask the Prophet (whether it is lawful).\" When they asked him, he smiled and said, \"How do you know that Surat-al-Fatiha is a Ruqya? Take it (flock of sheep) and assign a share for me",
+   "fr": "Rapporté par Abu Sa`id Al-Khudri : Certains compagnons du Prophète ﷺ sont passés près d’une tribu arabe qui ne les a pas accueillis. Pendant ce temps, le chef de cette tribu a été mordu par un serpent (ou piqué par un scorpion). Ils ont demandé aux compagnons du Prophète ﷺ : « Avez-vous un remède ou quelqu’un qui sait faire une Ruqya ? » Les compagnons ont répondu : « Vous avez refusé de nous recevoir, alors nous ne soignerons votre chef que si vous nous payez. » Ils sont tombés d’accord pour leur donner un troupeau de moutons. L’un des compagnons a commencé à réciter la Sourate Al-Fatiha, a rassemblé sa salive et l’a crachée sur la morsure. Le malade a été guéri et les gens leur ont offert les moutons, mais ils ont dit : « Nous ne les prendrons que si nous demandons au Prophète si c’est permis. » Quand ils lui ont demandé, il a souri et a dit : « Comment saviez-vous que la Sourate Al-Fatiha est une Ruqya ? Prenez le troupeau et gardez-moi une part. »",
+   "degres": [],
+   "sujet": {
+    "fr": "La Fatiha comme ruqya",
+    "en": "Al-Fatiha as ruqya"
+   },
+   "id": "ruqya-fatiha",
+   "categorie": "ruqya"
+  },
+  {
+   "ref": "bukhari:5735",
+   "livre": "bukhari",
+   "numero": "5735",
+   "chapitre": 76,
+   "ar": "حَدَّثَنِي إِبْرَاهِيمُ بْنُ مُوسَى، أَخْبَرَنَا هِشَامٌ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ ـ رضى الله عنها ـ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَنْفُثُ عَلَى نَفْسِهِ فِي الْمَرَضِ الَّذِي مَاتَ فِيهِ بِالْمُعَوِّذَاتِ، فَلَمَّا ثَقُلَ كُنْتُ أَنْفِثُ عَلَيْهِ بِهِنَّ، وَأَمْسَحُ بِيَدِ نَفْسِهِ لِبَرَكَتِهَا‏.‏ فَسَأَلْتُ الزُّهْرِيَّ كَيْفَ يَنْفِثُ قَالَ كَانَ يَنْفِثُ عَلَى يَدَيْهِ، ثُمَّ يَمْسَحُ بِهِمَا وَجْهَهُ‏.‏",
+   "en": "Narrated `Aisha:During the Prophet's fatal illness, he used to recite the Mu'auwidhat (Surat An-Nas and Surat Al- Falaq) and then blow his breath over his body. When his illness was aggravated, I used to recite those two Suras and blow my breath over him and make him rub his body with his own hand for its blessings.\" (Ma`mar asked Az-Zuhri: How did the Prophet (ﷺ) use to blow? Az-Zuhri said: He used to blow on his hands and then passed them over his face",
+   "fr": "Rapporté par `Aisha : Pendant la maladie qui a causé la mort du Prophète ﷺ, il récitait les deux sourates protectrices (Sourate An-Nas et Sourate Al-Falaq), puis soufflait sur son corps. Quand sa maladie s’est aggravée, je récitais ces deux sourates, je soufflais sur lui et je lui faisais passer sa propre main sur son corps pour en recevoir la bénédiction. » (Ma`mar a demandé à Az-Zuhri : Comment le Prophète ﷺ soufflait-il ? Az-Zuhri a répondu : Il soufflait sur ses mains, puis les passait sur son visage)",
+   "degres": [],
+   "sujet": {
+    "fr": "Les deux sourates protectrices",
+    "en": "The two protective surahs"
+   },
+   "id": "ruqya-muawwidhat",
+   "categorie": "ruqya"
+  },
+  {
+   "ref": "bukhari:5696",
+   "livre": "bukhari",
+   "numero": "5696",
+   "chapitre": 76,
+   "ar": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ، أَخْبَرَنَا عَبْدُ اللَّهِ، أَخْبَرَنَا حُمَيْدٌ الطَّوِيلُ، عَنْ أَنَسٍ ـ رضى الله عنه ـ أَنَّهُ سُئِلَ عَنْ أَجْرِ الْحَجَّامِ، فَقَالَ احْتَجَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَجَمَهُ أَبُو طَيْبَةَ، وَأَعْطَاهُ صَاعَيْنِ مِنْ طَعَامٍ، وَكَلَّمَ مَوَالِيَهُ فَخَفَّفُوا عَنْهُ، وَقَالَ ‏\"‏ إِنَّ أَمْثَلَ مَا تَدَاوَيْتُمْ بِهِ الْحِجَامَةُ وَالْقُسْطُ الْبَحْرِيُّ ‏\"‏‏.‏ وَقَالَ ‏\"‏ لاَ تُعَذِّبُوا صِبْيَانَكُمْ بِالْغَمْزِ مِنَ الْعُذْرَةِ، وَعَلَيْكُمْ بِالْقُسْطِ ‏\"‏‏.‏",
+   "en": "Narrated Anas:that he was asked about the wages of the one who cups others. He said, 'Allah's Messenger (ﷺ) was cupped by `Abd Taiba, to whom he gave two Sa of food and interceded for him with his masters who consequently reduced what they used to charge him daily. Then the Prophet (ﷺ) said, \"The best medicines you may treat yourselves with are cupping and sea incense.' He added, \"You should not torture your children by treating tonsillitis by pressing the tonsils or the palate with the finger, but use incense",
+   "fr": "Rapporté par Anas : On lui a demandé ce qu’il pensait de la rémunération de celui qui pratique la saignée. Il a répondu : « Le Messager d’Allah (ﷺ) s’est fait saigner par `Abd Taiba, à qui il a donné deux Sa de nourriture et il a intercédé auprès de ses maîtres, qui ont alors réduit ce qu’ils lui demandaient chaque jour. Ensuite, le Prophète (ﷺ) a dit : “Les meilleurs remèdes que vous pouvez utiliser sont la saignée et l’encens marin.” Il a ajouté : “Ne faites pas souffrir vos enfants en traitant l’angine en appuyant sur les amygdales ou le palais avec le doigt, mais utilisez l’encens.” »",
+   "degres": [],
+   "sujet": {
+    "fr": "Le Prophète ﷺ s'est fait poser des ventouses",
+    "en": "The Prophet ﷺ was cupped"
+   },
+   "id": "hijama-salaire",
+   "categorie": "hijama"
+  },
+  {
+   "ref": "abudawud:3861",
+   "livre": "abudawud",
+   "numero": "3861",
+   "chapitre": 29,
+   "ar": "حَدَّثَنَا أَبُو تَوْبَةَ الرَّبِيعُ بْنُ نَافِعٍ، حَدَّثَنَا سَعِيدُ بْنُ عَبْدِ الرَّحْمَنِ الْجُمَحِيُّ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنِ احْتَجَمَ لِسَبْعَ عَشْرَةَ وَتِسْعَ عَشْرَةَ وَإِحْدَى وَعِشْرِينَ كَانَ شِفَاءً مِنْ كُلِّ دَاءٍ ‏\"‏ ‏.‏",
+   "en": "Narrated Abu Hurayrah: The Prophet (ﷺ) said: If anyone has himself cupped on the 17th, 19th and 21st it will be a remedy for every disease",
+   "fr": "Rapporté par Abu Hurayrah رضي الله عنه : Le Prophète ﷺ a dit : « Si quelqu’un se fait saigner (cupping) le 17e, le 19e ou le 21e (du mois lunaire), cela sera un remède pour toute maladie. »",
+   "degres": [
+    {
+     "name": "Al-Albani",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Muhammad Muhyi Al-Din Abdul Hamid",
+     "grade": "Hasan"
+    },
+    {
+     "name": "Zubair Ali Zai",
+     "grade": "Isnaad Hasan"
+    }
+   ],
+   "sujet": {
+    "fr": "Les jours de la hijama",
+    "en": "The days of cupping"
+   },
+   "id": "hijama-jours",
+   "categorie": "hijama"
+  }
+ ]
+}

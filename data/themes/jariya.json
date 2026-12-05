@@ -1,0 +1,83 @@
+{
+ "id": "jariya",
+ "description": "Hadiths sur l'aumône continue (sadaqa jariya). Seuls le choix et le sujet sont éditoriaux.",
+ "hadiths": [
+  {
+   "id": "trois-actes",
+   "ref": "muslim:4223",
+   "sujet": {
+    "fr": "Trois choses qui continuent après la mort",
+    "en": "Three things that continue after death"
+   },
+   "contient": [
+    "three"
+   ]
+  },
+  {
+   "id": "sept-actes",
+   "ref": "ibnmajah:242",
+   "sujet": {
+    "fr": "Ce qui atteint le croyant après sa mort",
+    "en": "What reaches the believer after death"
+   },
+   "contient": [
+    "after his death"
+   ]
+  },
+  {
+   "id": "eau",
+   "ref": "abudawud:1681",
+   "sujet": {
+    "fr": "La meilleure aumône : l'eau",
+    "en": "The best charity: water"
+   },
+   "contient": [
+    "Water"
+   ]
+  },
+  {
+   "id": "chien",
+   "ref": "bukhari:2363",
+   "sujet": {
+    "fr": "L'homme qui donna à boire à un chien",
+    "en": "The man who gave water to a dog"
+   },
+   "contient": [
+    "dog"
+   ]
+  },
+  {
+   "id": "arbre",
+   "ref": "bukhari:2320",
+   "sujet": {
+    "fr": "Planter un arbre",
+    "en": "Planting a tree"
+   },
+   "contient": [
+    "plants a tree"
+   ]
+  },
+  {
+   "id": "mosquee",
+   "ref": "bukhari:450",
+   "sujet": {
+    "fr": "Construire une mosquée",
+    "en": "Building a mosque"
+   },
+   "contient": [
+    "mosque"
+   ]
+  },
+  {
+   "id": "datte",
+   "ref": "bukhari:1410",
+   "sujet": {
+    "fr": "Même la valeur d'une datte",
+    "en": "Even the value of a date"
+   },
+   "contient": [
+    "date-fruit"
+   ]
+  }
+ ]
+}

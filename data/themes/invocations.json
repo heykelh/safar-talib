@@ -1,0 +1,666 @@
+{
+ "id": "invocations",
+ "description": "Invocations par situation, sur le modèle du sommaire de Hisn al-Muslim (Sa'id al-Qahtani). Seuls le choix, la situation et les bornes de l'extrait sont éditoriaux : le texte vient des recueils.",
+ "hadiths": [
+  {
+   "id": "reveil",
+   "categorie": "quotidien",
+   "ref": "bukhari:6312",
+   "sujet": {
+    "fr": "Au réveil",
+    "en": "Upon waking up"
+   },
+   "contient": [
+    "got up"
+   ],
+   "extrait": {
+    "debut": "الحمد لله الذي أحيانا",
+    "fin": "النشور"
+   }
+  },
+  {
+   "id": "dormir",
+   "categorie": "quotidien",
+   "ref": "bukhari:6312",
+   "sujet": {
+    "fr": "Avant de dormir",
+    "en": "Before sleeping"
+   },
+   "contient": [
+    "went to bed"
+   ],
+   "extrait": {
+    "debut": "باسمك أموت",
+    "fin": "وأحيا"
+   }
+  },
+  {
+   "id": "dormir-lit",
+   "categorie": "quotidien",
+   "ref": "bukhari:6320",
+   "sujet": {
+    "fr": "En se couchant dans son lit",
+    "en": "Lying down in bed"
+   },
+   "contient": [
+    "bed"
+   ],
+   "extrait": {
+    "debut": "باسمك رب وضعت جنبي",
+    "fin": "الصالحين"
+   }
+  },
+  {
+   "id": "dormir-sourates",
+   "categorie": "quotidien",
+   "ref": "bukhari:5017",
+   "sujet": {
+    "fr": "Les trois dernières sourates avant de dormir",
+    "en": "The last three surahs before sleeping"
+   },
+   "contient": [
+    "Surat Al-Ikhlas"
+   ]
+  },
+  {
+   "id": "toilettes-entree",
+   "categorie": "quotidien",
+   "ref": "bukhari:142",
+   "sujet": {
+    "fr": "En entrant aux toilettes",
+    "en": "Entering the toilet"
+   },
+   "contient": [
+    "call of nature"
+   ],
+   "extrait": {
+    "debut": "اللهم إني أعوذ بك من الخبث",
+    "fin": "والخبائث"
+   }
+  },
+  {
+   "id": "toilettes-sortie",
+   "categorie": "quotidien",
+   "ref": "abudawud:30",
+   "sujet": {
+    "fr": "En sortant des toilettes",
+    "en": "Leaving the toilet"
+   },
+   "contient": [
+    "privy"
+   ],
+   "extrait": {
+    "debut": "غفرانك",
+    "fin": "غفرانك"
+   }
+  },
+  {
+   "id": "vetement",
+   "categorie": "quotidien",
+   "ref": "abudawud:4023",
+   "sujet": {
+    "fr": "En s'habillant",
+    "en": "Getting dressed"
+   },
+   "contient": [
+    "garment"
+   ],
+   "extrait": {
+    "debut": "الحمد لله الذي كساني",
+    "fin": "ولا قوة"
+   }
+  },
+  {
+   "id": "sortir",
+   "categorie": "quotidien",
+   "ref": "abudawud:5095",
+   "sujet": {
+    "fr": "En sortant de chez soi",
+    "en": "Leaving home"
+   },
+   "contient": [
+    "goes out of his house"
+   ],
+   "extrait": {
+    "debut": "بسم الله توكلت على الله",
+    "fin": "إلا بالله"
+   }
+  },
+  {
+   "id": "manger-oubli",
+   "categorie": "quotidien",
+   "ref": "abudawud:3767",
+   "sujet": {
+    "fr": "Si l'on a oublié de dire « Bismillah » en mangeant",
+    "en": "If you forgot to say Bismillah when eating"
+   },
+   "contient": [
+    "forgets"
+   ],
+   "extrait": {
+    "debut": "بسم الله أوله",
+    "fin": "وآخره"
+   }
+  },
+  {
+   "id": "manger-apres",
+   "categorie": "quotidien",
+   "ref": "abudawud:4023",
+   "sujet": {
+    "fr": "Après avoir mangé",
+    "en": "After eating"
+   },
+   "contient": [
+    "fed me"
+   ],
+   "extrait": {
+    "debut": "الحمد لله الذي أطعمني",
+    "fin": "ولا قوة"
+   }
+  },
+  {
+   "id": "mosquee-entree",
+   "categorie": "priere",
+   "ref": "muslim:1652",
+   "sujet": {
+    "fr": "En entrant à la mosquée",
+    "en": "Entering the mosque"
+   },
+   "contient": [
+    "mosque"
+   ],
+   "extrait": {
+    "debut": "اللهم افتح لي",
+    "fin": "رحمتك"
+   }
+  },
+  {
+   "id": "mosquee-sortie",
+   "categorie": "priere",
+   "ref": "muslim:1652",
+   "sujet": {
+    "fr": "En sortant de la mosquée",
+    "en": "Leaving the mosque"
+   },
+   "contient": [
+    "mosque"
+   ],
+   "extrait": {
+    "debut": "اللهم إني أسألك من فضلك",
+    "fin": "فضلك"
+   }
+  },
+  {
+   "id": "adhan",
+   "categorie": "priere",
+   "ref": "bukhari:611",
+   "sujet": {
+    "fr": "En entendant l'appel à la prière",
+    "en": "Hearing the call to prayer"
+   },
+   "contient": [
+    "Mu'adh-dhin"
+   ]
+  },
+  {
+   "id": "apres-adhan",
+   "categorie": "priere",
+   "ref": "bukhari:614",
+   "sujet": {
+    "fr": "Après l'appel à la prière",
+    "en": "After the call to prayer"
+   },
+   "contient": [
+    "Adhan"
+   ],
+   "extrait": {
+    "debut": "اللهم رب هذه الدعوة التامة",
+    "fin": "وعدته"
+   }
+  },
+  {
+   "id": "apres-priere",
+   "categorie": "priere",
+   "ref": "muslim:1352",
+   "sujet": {
+    "fr": "Après la prière : tasbih, tahmid, takbir",
+    "en": "After the prayer: tasbih, tahmid, takbir"
+   },
+   "contient": [
+    "thirty-three"
+   ]
+  },
+  {
+   "id": "istikhara",
+   "categorie": "priere",
+   "ref": "bukhari:1166",
+   "sujet": {
+    "fr": "Pour demander conseil à Allah (istikhara)",
+    "en": "Seeking Allah's guidance (istikhara)"
+   },
+   "contient": [
+    "Istikhara"
+   ]
+  },
+  {
+   "id": "matin-soir-bismillah",
+   "categorie": "matin-soir",
+   "ref": "abudawud:5088",
+   "sujet": {
+    "fr": "Matin et soir : la protection",
+    "en": "Morning and evening: protection"
+   },
+   "contient": [
+    "three times"
+   ],
+   "extrait": {
+    "debut": "بسم الله الذي لا يضر",
+    "fin": "العليم"
+   }
+  },
+  {
+   "id": "matin-soir-bika",
+   "categorie": "matin-soir",
+   "ref": "abudawud:5068",
+   "sujet": {
+    "fr": "Matin et soir : « Par Toi nous entrons dans le matin »",
+    "en": "Morning and evening: \"By You we enter the morning\""
+   },
+   "contient": [
+    "morning"
+   ],
+   "extrait": {
+    "debut": "اللهم بك أصبحنا",
+    "fin": "النشور"
+   }
+  },
+  {
+   "id": "sayyid-istighfar",
+   "categorie": "matin-soir",
+   "ref": "bukhari:6306",
+   "sujet": {
+    "fr": "Le maître de la demande de pardon",
+    "en": "The master of seeking forgiveness"
+   },
+   "contient": [
+    "superior"
+   ],
+   "extrait": {
+    "debut": "اللهم أنت ربي",
+    "fin": "الذنوب إلا أنت"
+   }
+  },
+  {
+   "id": "ayat-kursi",
+   "categorie": "matin-soir",
+   "ref": "bukhari:5010",
+   "sujet": {
+    "fr": "Le verset du Trône avant de dormir",
+    "en": "The Verse of the Throne before sleeping"
+   },
+   "contient": [
+    "Kursi"
+   ]
+  },
+  {
+   "id": "angoisse",
+   "categorie": "epreuves",
+   "ref": "bukhari:6369",
+   "sujet": {
+    "fr": "Contre les soucis et la tristesse",
+    "en": "Against worry and grief"
+   },
+   "contient": [
+    "worry and grief"
+   ],
+   "extrait": {
+    "debut": "اللهم إني أعوذ بك من الهم",
+    "fin": "الرجال"
+   }
+  },
+  {
+   "id": "detresse",
+   "categorie": "epreuves",
+   "ref": "bukhari:6346",
+   "sujet": {
+    "fr": "Dans la détresse",
+    "en": "In distress"
+   },
+   "contient": [
+    "distress"
+   ],
+   "extrait": {
+    "debut": "لا إله إلا الله العظيم الحليم",
+    "fin": "الكريم"
+   }
+  },
+  {
+   "id": "calamite",
+   "categorie": "epreuves",
+   "ref": "muslim:2126",
+   "sujet": {
+    "fr": "Quand un malheur arrive",
+    "en": "When struck by a calamity"
+   },
+   "contient": [
+    "calamity"
+   ],
+   "extrait": {
+    "debut": "إنا لله وإنا إليه راجعون",
+    "fin": "منها"
+   }
+  },
+  {
+   "id": "colere",
+   "categorie": "epreuves",
+   "ref": "bukhari:3282",
+   "sujet": {
+    "fr": "Contre la colère",
+    "en": "Against anger"
+   },
+   "contient": [
+    "angry"
+   ],
+   "extrait": {
+    "debut": "أعوذ بالله من الشيطان",
+    "fin": "الشيطان"
+   }
+  },
+  {
+   "id": "douleur",
+   "categorie": "epreuves",
+   "ref": "muslim:5737",
+   "sujet": {
+    "fr": "Quand on a mal quelque part",
+    "en": "When feeling pain"
+   },
+   "contient": [
+    "pain"
+   ],
+   "extrait": {
+    "debut": "أعوذ بالله وقدرته",
+    "fin": "وأحاذر"
+   }
+  },
+  {
+   "id": "dette",
+   "categorie": "epreuves",
+   "ref": "tirmidhi:3563",
+   "sujet": {
+    "fr": "Pour une dette",
+    "en": "For a debt"
+   },
+   "contient": [
+    "debt"
+   ],
+   "extrait": {
+    "debut": "اللهم اكفني بحلالك",
+    "fin": "سواك"
+   }
+  },
+  {
+   "id": "frayeur",
+   "categorie": "epreuves",
+   "ref": "abudawud:3893",
+   "sujet": {
+    "fr": "Quand on a peur la nuit",
+    "en": "When frightened at night"
+   },
+   "contient": [
+    "alarm"
+   ],
+   "extrait": {
+    "debut": "أعوذ بكلمات الله التامة من غضبه",
+    "fin": "يحضرون"
+   }
+  },
+  {
+   "id": "malade",
+   "categorie": "social",
+   "ref": "bukhari:5675",
+   "sujet": {
+    "fr": "En rendant visite à un malade",
+    "en": "Visiting a sick person"
+   },
+   "contient": [
+    "patient"
+   ],
+   "extrait": {
+    "debut": "أذهب الباس",
+    "fin": "سقما"
+   }
+  },
+  {
+   "id": "afflige",
+   "categorie": "social",
+   "ref": "tirmidhi:3432",
+   "sujet": {
+    "fr": "En voyant quelqu'un dans l'épreuve",
+    "en": "Seeing someone afflicted"
+   },
+   "contient": [
+    "afflicted"
+   ],
+   "extrait": {
+    "debut": "الحمد لله الذي عافاني",
+    "fin": "تفضيلا"
+   }
+  },
+  {
+   "id": "eternuement",
+   "categorie": "social",
+   "ref": "bukhari:6224",
+   "sujet": {
+    "fr": "Quand on éternue",
+    "en": "When sneezing"
+   },
+   "contient": [
+    "sneezes"
+   ]
+  },
+  {
+   "id": "mariage",
+   "categorie": "social",
+   "ref": "tirmidhi:1091",
+   "sujet": {
+    "fr": "Pour féliciter des mariés",
+    "en": "Congratulating newlyweds"
+   },
+   "contient": [
+    "newlywed"
+   ],
+   "extrait": {
+    "debut": "بارك الله لك",
+    "fin": "في خير"
+   }
+  },
+  {
+   "id": "remerciement",
+   "categorie": "social",
+   "ref": "tirmidhi:2035",
+   "sujet": {
+    "fr": "Pour remercier quelqu'un",
+    "en": "Thanking someone"
+   },
+   "contient": [
+    "reward you"
+   ],
+   "extrait": {
+    "debut": "جزاك الله خيرا",
+    "fin": "خيرا"
+   }
+  },
+  {
+   "id": "fin-seance",
+   "categorie": "social",
+   "ref": "tirmidhi:3433",
+   "sujet": {
+    "fr": "À la fin d'une réunion",
+    "en": "At the end of a gathering"
+   },
+   "contient": [
+    "sitting"
+   ],
+   "extrait": {
+    "debut": "سبحانك اللهم وبحمدك",
+    "fin": "وأتوب إليك"
+   }
+  },
+  {
+   "id": "enfants",
+   "categorie": "social",
+   "ref": "bukhari:3371",
+   "sujet": {
+    "fr": "Pour protéger ses enfants",
+    "en": "Protecting one's children"
+   },
+   "contient": [
+    "Al-Hasan"
+   ],
+   "extrait": {
+    "debut": "أعوذ بكلمات الله التامة من كل",
+    "fin": "لامة"
+   }
+  },
+  {
+   "id": "defunt",
+   "categorie": "social",
+   "ref": "muslim:2232",
+   "sujet": {
+    "fr": "Prière pour un défunt",
+    "en": "Prayer for the deceased"
+   },
+   "contient": [
+    "dead body"
+   ],
+   "extrait": {
+    "debut": "اللهم اغفر له وارحمه",
+    "fin": "واعف عنه"
+   }
+  },
+  {
+   "id": "cimetiere",
+   "categorie": "social",
+   "ref": "muslim:584",
+   "sujet": {
+    "fr": "En visitant les tombes",
+    "en": "Visiting the graves"
+   },
+   "contient": [
+    "graveyard"
+   ],
+   "extrait": {
+    "debut": "السلام عليكم دار قوم مؤمنين",
+    "fin": "لاحقون"
+   }
+  },
+  {
+   "id": "voyage",
+   "categorie": "voyage",
+   "ref": "abudawud:2599",
+   "sujet": {
+    "fr": "Au départ d'un voyage",
+    "en": "Setting out on a journey"
+   },
+   "contient": [
+    "journey"
+   ],
+   "extrait": {
+    "debut": "سبحان الذي سخر لنا",
+    "fin": "لمنقلبون"
+   }
+  },
+  {
+   "id": "retour",
+   "categorie": "voyage",
+   "ref": "bukhari:6385",
+   "sujet": {
+    "fr": "Au retour de voyage",
+    "en": "Returning from a journey"
+   },
+   "contient": [
+    "returned"
+   ],
+   "extrait": {
+    "debut": "آيبون تائبون",
+    "fin": "حامدون"
+   }
+  },
+  {
+   "id": "pluie",
+   "categorie": "nature",
+   "ref": "bukhari:1032",
+   "sujet": {
+    "fr": "Quand il pleut",
+    "en": "When it rains"
+   },
+   "contient": [
+    "rain"
+   ],
+   "extrait": {
+    "debut": "صيبا نافعا",
+    "fin": "نافعا"
+   }
+  },
+  {
+   "id": "vent",
+   "categorie": "nature",
+   "ref": "abudawud:5097",
+   "sujet": {
+    "fr": "Quand le vent souffle",
+    "en": "When the wind blows"
+   },
+   "contient": [
+    "wind"
+   ]
+  },
+  {
+   "id": "croissant",
+   "categorie": "nature",
+   "ref": "tirmidhi:3451",
+   "sujet": {
+    "fr": "En voyant le croissant de lune",
+    "en": "Seeing the new crescent"
+   },
+   "contient": [
+    "crescent"
+   ],
+   "extrait": {
+    "debut": "اللهم أهلله علينا",
+    "fin": "ربي وربك الله"
+   }
+  },
+  {
+   "id": "iftar",
+   "categorie": "ramadan",
+   "ref": "abudawud:2357",
+   "sujet": {
+    "fr": "En rompant le jeûne",
+    "en": "Breaking the fast"
+   },
+   "contient": [
+    "broke his fast"
+   ],
+   "extrait": {
+    "debut": "ذهب الظمأ",
+    "fin": "إن شاء الله"
+   }
+  },
+  {
+   "id": "qadr",
+   "categorie": "ramadan",
+   "ref": "tirmidhi:3513",
+   "sujet": {
+    "fr": "La Nuit du Destin",
+    "en": "The Night of Decree"
+   },
+   "contient": [
+    "pardon"
+   ],
+   "extrait": {
+    "debut": "اللهم إنك عفو",
+    "fin": "فاعف عني"
+   }
+  }
+ ]
+}

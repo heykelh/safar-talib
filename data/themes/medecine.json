@@ -1,0 +1,198 @@
+{
+ "id": "medecine",
+ "description": "Hadiths du livre de la médecine et du thème des remèdes. Seuls le choix et le sujet sont éditoriaux.",
+ "hadiths": [
+  {
+   "id": "remede",
+   "ref": "bukhari:5678",
+   "sujet": {
+    "fr": "Pour chaque maladie, un remède",
+    "en": "For every disease, a treatment"
+   },
+   "contient": [
+    "treatment"
+   ],
+   "categorie": "principes"
+  },
+  {
+   "id": "trois",
+   "ref": "bukhari:5680",
+   "sujet": {
+    "fr": "La guérison dans trois choses",
+    "en": "Healing in three things"
+   },
+   "contient": [
+    "Healing"
+   ],
+   "categorie": "principes"
+  },
+  {
+   "id": "miel",
+   "ref": "bukhari:5684",
+   "sujet": {
+    "fr": "Le miel et les maux de ventre",
+    "en": "Honey and stomach trouble"
+   },
+   "contient": [
+    "honey"
+   ],
+   "categorie": "miel"
+  },
+  {
+   "id": "habba",
+   "ref": "bukhari:5688",
+   "sujet": {
+    "fr": "La nigelle (graine noire)",
+    "en": "Black seed (nigella)"
+   },
+   "contient": [
+    "black cumin"
+   ],
+   "categorie": "nigelle"
+  },
+  {
+   "id": "talbina",
+   "ref": "bukhari:5689",
+   "sujet": {
+    "fr": "La talbina (bouillie d'orge)",
+    "en": "Talbina (barley porridge)"
+   },
+   "contient": [
+    "Talbina"
+   ],
+   "categorie": "talbina"
+  },
+  {
+   "id": "ajwa",
+   "ref": "bukhari:5445",
+   "sujet": {
+    "fr": "Les dattes 'ajwa",
+    "en": "'Ajwa dates"
+   },
+   "contient": [
+    "Ajwa"
+   ],
+   "categorie": "dattes"
+  },
+  {
+   "id": "olive",
+   "ref": "ibnmajah:3319",
+   "sujet": {
+    "fr": "L'huile d'olive",
+    "en": "Olive oil"
+   },
+   "contient": [
+    "olive oil"
+   ],
+   "categorie": "olive"
+  },
+  {
+   "id": "qust",
+   "ref": "bukhari:5692",
+   "sujet": {
+    "fr": "Le costus (al-qust al-hindi)",
+    "en": "Costus (al-qust al-hindi)"
+   },
+   "contient": [
+    "Indian incense"
+   ],
+   "categorie": "costus"
+  },
+  {
+   "id": "sana",
+   "ref": "ibnmajah:3457",
+   "sujet": {
+    "fr": "Le séné (sana)",
+    "en": "Senna (sana)"
+   },
+   "contient": [
+    "senna"
+   ],
+   "categorie": "sene"
+  },
+  {
+   "id": "kamaa",
+   "ref": "bukhari:5708",
+   "sujet": {
+    "fr": "Les truffes du désert",
+    "en": "Desert truffles"
+   },
+   "contient": [
+    "Truffles"
+   ],
+   "categorie": "truffes"
+  },
+  {
+   "id": "zamzam",
+   "ref": "ibnmajah:3062",
+   "sujet": {
+    "fr": "L'eau de Zamzam",
+    "en": "Zamzam water"
+   },
+   "contient": [
+    "Zamzam"
+   ],
+   "categorie": "zamzam"
+  },
+  {
+   "id": "siwak",
+   "ref": "bukhari:887",
+   "sujet": {
+    "fr": "Le siwak",
+    "en": "The siwak"
+   },
+   "contient": [
+    "Siwak"
+   ],
+   "categorie": "siwak"
+  },
+  {
+   "id": "ruqya-fatiha",
+   "ref": "bukhari:5736",
+   "sujet": {
+    "fr": "La Fatiha comme ruqya",
+    "en": "Al-Fatiha as ruqya"
+   },
+   "contient": [
+    "tribe"
+   ],
+   "categorie": "ruqya"
+  },
+  {
+   "id": "ruqya-muawwidhat",
+   "ref": "bukhari:5735",
+   "sujet": {
+    "fr": "Les deux sourates protectrices",
+    "en": "The two protective surahs"
+   },
+   "contient": [
+    "Mu'auwidhat"
+   ],
+   "categorie": "ruqya"
+  },
+  {
+   "id": "hijama-salaire",
+   "ref": "bukhari:5696",
+   "sujet": {
+    "fr": "Le Prophète ﷺ s'est fait poser des ventouses",
+    "en": "The Prophet ﷺ was cupped"
+   },
+   "contient": [
+    "cupped"
+   ],
+   "categorie": "hijama"
+  },
+  {
+   "id": "hijama-jours",
+   "ref": "abudawud:3861",
+   "sujet": {
+    "fr": "Les jours de la hijama",
+    "en": "The days of cupping"
+   },
+   "contient": [
+    "17th"
+   ],
+   "categorie": "hijama"
+  }
+ ]
+}

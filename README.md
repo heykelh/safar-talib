@@ -79,6 +79,12 @@ Les rappels (dhikr du matin et du soir, bonne action du jour, vendredi) sont des
 
 Coûts : Google Play 25 $ une seule fois ; Apple 99 $ par an. Le site web, lui, reste gratuit.
 
+## Invocations, dhikr, sadaqa jariya, médecine prophétique
+
+- `data/themes/invocations.json`, `adhkar.json`, `jariya.json`, `medecine.json` : choix des hadiths (référence + mot-clé de contrôle + extrait arabe facultatif `debut`/`fin`). `python pipeline/bibliotheque.py` vérifie chaque hadith, découpe l'extrait et calcule sa phonétique.
+- `web/src/contenu/invocations.ts` (invocations du Coran), `puits.ts` (guide des puits, idées de sadaqa jariya), `medecine.ts` (fiches, hijama) : contenu éditorial à faire relire, avec sources.
+- Pages : `/invocations/`, `/dhikr/`, `/sadaqa-jariya/`, `/medecine-prophetique/`.
+
 ## Modifier la carte
 
 La carte est déjà générée (`web/src/data/carte.json`). Pour ajouter une ville ou changer le dessin : modifier `web/src/contenu/lieux.json` (coordonnées) et `web/src/contenu/villes.ts` (contenu), puis lancer `pnpm carte` (environ une minute). Le test `pnpm test` vérifie que chaque ville a sa place sur la carte.

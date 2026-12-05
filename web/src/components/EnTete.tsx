@@ -25,7 +25,7 @@ function useOnglets(langue: Langue) {
       id: "apprendre",
       libelle: t.menuApprendre,
       href: chemin(langue, "/apprendre/"),
-      actif: ["/apprendre", "/hadiths", "/nawawi", "/ramadan", "/omra-hajj", "/preche", "/charte"].some((x) => actuel.includes(x)),
+      actif: ["/apprendre", "/hadiths", "/nawawi", "/ramadan", "/omra-hajj", "/preche", "/charte", "/invocations", "/dhikr", "/sadaqa-jariya", "/medecine-prophetique"].some((x) => actuel.includes(x)),
     },
     { id: "quete", libelle: t.menuQuete, href: chemin(langue, "/quete/"), actif: actuel.includes("/quete") },
     { id: "carnet", libelle: t.menuCarnet, href: chemin(langue, "/carnet/"), actif: actuel.includes("/carnet") },

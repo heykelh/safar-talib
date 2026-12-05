@@ -21,6 +21,7 @@ Ces règles donnent une aide à la lecture : elles ne remplacent pas l'apprentis
 
 from __future__ import annotations
 
+import re
 import unicodedata
 
 # ---------- Signes du mushaf (codes écrits en clair) ----------
@@ -211,7 +212,7 @@ def transcrire_verset(texte: str, debut_sourate: bool = False) -> list[list[str]
                             mot.append("a")  # « Allâh », « alladhî »
                         i += 1
                         continue
-                if lam is not None and lam.base == LAM and SOUKOUN in lam.marques:
+                if lam is not None and lam.base == LAM and (SOUKOUN in lam.marques or (lam.nue and apres is not None and not apres.shadda)):
                     mot += (["a"] if debut else []) + ["l", "-"]  # article devant une lettre lunaire
                     i += 2
                     continue
@@ -357,7 +358,7 @@ def rendre(mots: list[list[str]], langue: str) -> str:
     phrase = " ".join(r for r in resultat if r)
     # nom d'Allah en majuscule
     for forme in ("llāh", "llâh"):
-        phrase = phrase.replace(f"a{forme}", f"A{forme}")
+        phrase = re.sub(rf"(^|\s)a{forme}", rf"\1A{forme}", phrase)
     return phrase[:1].upper() + phrase[1:]
 
 
@@ -401,3 +402,62 @@ def squelette_publie(texte: str) -> list[str]:
         if sym and (not res or res[-1] != sym):
             res.append(sym)
     return res
+
+
+# ---------- Texte arabe « standard » (hadiths, invocations) ----------
+# Dans les recueils de hadiths, le soukoun est U+0652 (et non le petit zéro « muet » du mushaf),
+# et l'alif de liaison est un alif nu en début de mot. On convertit vers les conventions du mushaf
+# avant d'appliquer les mêmes règles.
+
+PONCTUATION = set("\u060C\u061B\u061F\u06D4.,;:!?\"'()[]{}«»\u200F\u200E")
+ALIF_HAMZA_HAUT, ALIF_HAMZA_BAS, ALIF_MADDA = chr(0x0623), chr(0x0625), chr(0x0622)
+
+
+# squelette du mot -> position de la lettre qui porte le « a » long non écrit
+MOTS_ALIF_CACHE = {"هذا": 0, "هذه": 0, "هذان": 0, "هؤلاء": 0, "ذلك": 0, "ذلكم": 0, "لكن": 0, "اله": 1, "الهه": 1, "الرحمن": 4}
+PREFIXES = {WAW, chr(0x0641), chr(0x0628), chr(0x0643), LAM}  # wa, fa, bi, ka, li
+
+
+def vers_mushaf(texte: str) -> str:
+    texte = "".join(c for c in texte if c not in PONCTUATION)
+    texte = (
+        texte.replace(ALIF_HAMZA_HAUT, ALIF + HAMZA_HAUT)
+        .replace(ALIF_HAMZA_BAS, ALIF + HAMZA_BAS)
+        .replace(ALIF_MADDA, HAMZA + FATHA + ALIF)
+        .replace(chr(0x0626), YA + HAMZA_HAUT)
+        .replace(chr(0x0624), WAW + HAMZA_HAUT)
+    )
+    texte = texte.replace(chr(0x0652), SOUKOUN)
+    mots = []
+    for mot in texte.split():
+        lettres = decouper(mot)
+        # « lâ » : les signes sont écrits sur l'alif dans les recueils ; ils appartiennent au lam
+        for i in range(len(lettres) - 1):
+            if lettres[i].base == LAM and lettres[i + 1].base == ALIF and not lettres[i].marques and lettres[i + 1].marques & ({FATHA, SHADDA} | set(TANWIN)) and not lettres[i + 1].marques & {HAMZA_HAUT, HAMZA_BAS}:
+                lettres[i].marques, lettres[i + 1].marques = lettres[i + 1].marques, set()
+        # mots courants écrits sans alif de prolongation dans l'orthographe usuelle (hādhā, dhālika, ilāh...)
+        squelette = "".join(l.base for l in lettres if l.base not in (HAMZA,))
+        for prefixe in ("", WAW, chr(0x0641), chr(0x0628), LAM, chr(0x0643)):
+            if prefixe and not squelette.startswith(prefixe):
+                continue
+            reste = squelette[len(prefixe):]
+            cible = MOTS_ALIF_CACHE.get(reste)
+            if cible is not None:
+                l = lettres[len(prefixe) + cible]
+                if FATHA in l.marques and ALIF_SUSCRIT not in l.marques:
+                    l.marques.add(ALIF_SUSCRIT)
+                break
+        # alif de liaison : alif nu en début de mot, ou juste après un préfixe (wa, fa, bi, ka, li)
+        for i, l in enumerate(lettres):
+            if l.base == ALIF and not l.marques and (i == 0 or (i == 1 and lettres[0].base in PREFIXES and lettres[0].voyelle())) and i + 1 < len(lettres):
+                suivante = lettres[i + 1]
+                # un alif de liaison est suivi d'une consonne sans voyelle (ou de l'article) ;
+                # un alif de prolongation (« bâraka », « kâna ») est suivi d'une consonne voyellée
+                if i == 0 or SOUKOUN in suivante.marques or suivante.base == LAM:
+                    l.base = ALIF_WASLA
+        mots.append("".join(l.base + "".join(sorted(l.marques)) for l in lettres))
+    return " ".join(mots)
+
+
+def phonetique_standard(texte: str) -> dict[str, str]:
+    return phonetique(vers_mushaf(texte), False)

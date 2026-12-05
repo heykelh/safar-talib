@@ -18,6 +18,9 @@ const CLES = {
   activites: "safar-talib:activites:v1",
   ramadan: "safar-talib:ramadan",
   parcours: "safar-talib:parcours",
+  favoris: "safar-talib:favoris",
+  compteur: "safar-talib:compteur",
+  jariya: "safar-talib:jariya",
 } as const;
 
 export interface Acte {
@@ -182,7 +185,7 @@ export function useAffichageCoran(langue: "fr" | "en") {
 
 // ---------- Activités : chaque apprentissage rapporte des points à la Quête (score et niveau communs) ----------
 
-export type TypeActivite = "chapitre" | "theme" | "etape" | "ramadan" | "preche" | "verset" | "ville" | "defi";
+export type TypeActivite = "chapitre" | "theme" | "etape" | "ramadan" | "preche" | "verset" | "ville" | "defi" | "invocation" | "dhikr" | "fiche";
 
 /** Points gagnés la première fois qu'une activité est faite (refaire ne rapporte plus). */
 export const POINTS_ACTIVITE: Record<TypeActivite, number> = {
@@ -194,6 +197,9 @@ export const POINTS_ACTIVITE: Record<TypeActivite, number> = {
   verset: 1,
   ville: 25,
   defi: 30,
+  invocation: 10,
+  dhikr: 15,
+  fiche: 5,
 };
 
 export interface Activites {
@@ -285,4 +291,59 @@ export function useParcours() {
   );
   const recommencer = useCallback((prefixe: string) => setEtapes(lire<string[]>(CLES.parcours, []).filter((e) => !e.startsWith(prefixe))), [setEtapes]);
   return { etapes, franchir, recommencer };
+}
+
+/** Invocations mises en favori. */
+export function useFavoris() {
+  const [favoris, setFavoris] = useStockage<string[]>(CLES.favoris, []);
+  const basculer = useCallback(
+    (id: string) => {
+      const actuel = lire<string[]>(CLES.favoris, []);
+      setFavoris(actuel.includes(id) ? actuel.filter((x) => x !== id) : [...actuel, id]);
+    },
+    [setFavoris],
+  );
+  return { favoris, basculer };
+}
+
+/** Compteur de dhikr : total par formule, et total du jour. */
+export interface Compteurs {
+  total: Record<string, number>;
+  jour: { date: string; n: number };
+}
+export function useCompteurDhikr() {
+  const [c, setC] = useStockage<Compteurs>(CLES.compteur, { total: {}, jour: { date: "", n: 0 } });
+  const ajouter = useCallback(
+    (id: string) => {
+      const actuel = lire<Compteurs>(CLES.compteur, { total: {}, jour: { date: "", n: 0 } });
+      const jour = aujourdhui();
+      setC({
+        total: { ...actuel.total, [id]: (actuel.total[id] ?? 0) + 1 },
+        jour: { date: jour, n: actuel.jour.date === jour ? actuel.jour.n + 1 : 1 },
+      });
+    },
+    [setC],
+  );
+  return { compteurs: c, ajouter };
+}
+
+/** Sadaqa jariya : intentions et actions notées par la personne (privé). */
+export interface ActionJariya {
+  id: string;
+  type: string;
+  note: string;
+  date: string;
+}
+export function useJariya() {
+  const [actions, setActions] = useStockage<ActionJariya[]>(CLES.jariya, []);
+  const ajouter = useCallback(
+    (type: string, note: string) => {
+      const actuel = lire<ActionJariya[]>(CLES.jariya, []);
+      setActions([...actuel, { id: `${Date.now()}`, type, note: note.slice(0, 200), date: new Date().toISOString() }]);
+      noterJour("acte");
+    },
+    [setActions],
+  );
+  const retirer = useCallback((id: string) => setActions(lire<ActionJariya[]>(CLES.jariya, []).filter((a) => a.id !== id)), [setActions]);
+  return { actions, ajouter, retirer };
 }
